@@ -1,4 +1,4 @@
-import { bD as isRTL, bE as createGesture, bF as clamp } from './breadCrumb.js';
+import { bE as isRTL, bF as createGesture, bG as clamp } from './breadCrumb.js';
 
 /*!
  * (C) Ionic http://ionicframework.com - MIT License

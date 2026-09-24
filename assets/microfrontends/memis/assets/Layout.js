@@ -1,6 +1,6 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/LocalForageService.js","assets/_commonjsHelpers.js","assets/index2.js","assets/index.es.js"])))=>i.map(i=>d[i]);
 import { importShared } from './__federation_fn_import.js';
-import { u as useLocation, g as useNavigate, i as icons, j as jsxRuntimeExports, I as IonMenuToggle, h as IonItem, k as IonIcon, l as IonLabel, _ as __vitePreload, m as IonRefresher, n as IonRefresherContent, o as isPlatform, M as MEMISContext, p as IonMenu, q as IonHeader, t as IonToolbar, v as IonTitle, L as Link$1, w as IonContent, x as IonList, y as home, z as IonAccordionGroup, A as IonAccordion, C as albumsOutline, e as setActiveProgramCookie, E as IonButtons, F as IonMenuButton, G as IonButton, H as mailOutline, J as notificationsOutline, K as IonBadge, N as personCircleOutline, Q as logOutOutline, R as showToast, V as Outlet, f as clearMemisStorage, W as closeOutline, X as chevronDownOutline, Y as searchOutline, Z as checkmarkOutline, $ as closeCircle, a0 as IonGrid, a1 as IonRow, a2 as IonCol, a3 as chevronUpOutline, a4 as IonInput, a5 as IonRadioGroup, a6 as IonRadio, a7 as IonCard, a8 as IonCardContent, a9 as warningOutline, aa as constructOutline, ab as arrowForward, ac as chevronForwardOutline, ad as IonPage, S as SuspenseLoader, ae as metadataInit, r as renderListByUserRole, af as hardwareChipOutline, ag as settingsOutline, ah as addOutline, ai as y$3, s as sendNotification, aj as IonSpinner, ak as close, d as documentText, al as imageOutline, am as document$1, an as IonText, ao as alertCircleOutline, ap as arrowBackCircleOutline, aq as chevronBackOutline, ar as saveOutline, as as IonLoading, at as IonCheckbox, au as IonPopover, av as IonDatetime, aw as IonTextarea, ax as IonCardHeader, ay as IonCardTitle, az as useSearchParams, aA as ellipsisVertical, aB as arrowUp, aC as arrowDown, aD as removeOutline, aE as IonSearchbar, aF as filterOutline, aG as qrCodeOutline, aH as IonModal, aI as IonSelect, aJ as IonSelectOption, aK as api, aL as businessOutline, aM as getAllOptionSetsFromCache, aN as calendarOutline, aO as locationOutline, aP as personOutline, aQ as timeOutline, aR as usePermissions, aS as removeCircleOutline, aT as addCircleOutline, aU as useDataStore, aV as IonInputPasswordToggle, aW as checkmarkDoneOutline, aX as createOutline, aY as IonBreadcrumbs, aZ as IonBreadcrumb, a_ as chevronForward, a$ as useParams, b0 as IonAvatar, b1 as IonActionSheet, P as PROGRAMS_FIELDS, b2 as IonFooter, b3 as downloadOutline, b4 as eyeOutline, b5 as printOutline, b6 as IonCardSubtitle, b7 as PROGRAM_STAGES_FIELDS, b8 as informationCircleOutline, b9 as homeOutline, ba as arrowBackOutline, bb as trash, bc as IonAlert, bd as addCircle, be as refresh, bf as orgUnitGroupsInit, bg as useIonToast, bh as IonToggle, bi as IonTabs, bj as IonTabBar, bk as IonTabButton, bl as settings, bm as lockClosed, bn as documentLock, bo as business, bp as informationCircle, bq as barChart, br as IonTab, bs as checkmarkCircleOutline, bt as chatbubbleOutline, bu as analyticsOutline, bv as lockClosedOutline, bw as refreshOutline, bx as peopleOutline, by as add$1, bz as IonToast, bA as Routes, bB as Route, bC as Navigate } from './breadCrumb.js';
+import { u as useLocation, g as useNavigate, i as icons, j as jsxRuntimeExports, I as IonMenuToggle, h as IonItem, k as IonIcon, l as IonLabel, _ as __vitePreload, m as IonRefresher, n as IonRefresherContent, o as isPlatform, M as MEMISContext, p as IonMenu, q as IonHeader, t as IonToolbar, v as IonTitle, L as Link$1, w as IonContent, x as IonList, y as home, z as IonAccordionGroup, A as IonAccordion, C as albumsOutline, e as setActiveProgramCookie, E as IonButtons, F as IonMenuButton, G as IonButton, H as mailOutline, J as notificationsOutline, K as IonBadge, N as personCircleOutline, Q as reloadCircle, R as logOutOutline, V as showToast, W as Outlet, f as clearMemisStorage, X as closeOutline, Y as chevronDownOutline, Z as searchOutline, $ as checkmarkOutline, a0 as closeCircle, a1 as IonGrid, a2 as IonRow, a3 as IonCol, a4 as chevronUpOutline, a5 as IonInput, a6 as IonRadioGroup, a7 as IonRadio, O as ORGANISATION_UNITS_DESCENDANTS, a8 as IonCard, a9 as IonCardContent, aa as warningOutline, ab as constructOutline, ac as arrowForward, ad as chevronForwardOutline, ae as IonPage, S as SuspenseLoader, af as metadataInit, r as renderListByUserRole, ag as hardwareChipOutline, ah as settingsOutline, ai as addOutline, aj as y$3, s as sendNotification, ak as IonSpinner, al as close, d as documentText, am as imageOutline, an as document$1, ao as IonText, ap as alertCircleOutline, aq as arrowBackCircleOutline, ar as chevronBackOutline, as as saveOutline, at as IonLoading, au as IonCheckbox, av as IonPopover, aw as IonDatetime, ax as IonTextarea, ay as IonCardHeader, az as IonCardTitle, aA as useSearchParams, aB as createOutline, aC as ellipsisVertical, aD as arrowUp, aE as arrowDown, aF as removeOutline, aG as IonSearchbar, aH as filterOutline, aI as qrCodeOutline, aJ as IonModal, aK as IonSelect, aL as IonSelectOption, aM as api, aN as businessOutline, aO as getAllOptionSetsFromCache, aP as calendarOutline, aQ as locationOutline, aR as personOutline, aS as timeOutline, aT as usePermissions, aU as removeCircleOutline, aV as addCircleOutline, aW as useDataStore, aX as IonInputPasswordToggle, aY as checkmarkDoneOutline, aZ as IonBreadcrumbs, a_ as IonBreadcrumb, a$ as chevronForward, b0 as useParams, b1 as IonAvatar, b2 as IonActionSheet, P as PROGRAMS_FIELDS, b3 as IonFooter, b4 as downloadOutline, b5 as eyeOutline, b6 as printOutline, b7 as IonCardSubtitle, b8 as PROGRAM_STAGES_FIELDS, b9 as informationCircleOutline, ba as homeOutline, bb as arrowBackOutline, bc as trash, bd as IonAlert, be as addCircle, bf as refresh, bg as orgUnitGroupsInit, bh as useIonToast, bi as IonToggle, bj as IonTabs, bk as IonTabBar, bl as IonTabButton, bm as settings, bn as lockClosed, bo as documentLock, bp as business, bq as informationCircle, br as barChart, bs as IonTab, bt as checkmarkCircleOutline, bu as chatbubbleOutline, bv as analyticsOutline, bw as lockClosedOutline, bx as refreshOutline, by as peopleOutline, bz as add$1, bA as IonToast, bB as Routes, bC as Route, bD as Navigate } from './breadCrumb.js';
 import dataStore, { qrConfigService } from './index2.js';
 import { c as commonjsRequire$1, L as LocalForageServiceInstance } from './LocalForageService.js';
 import { a as getAugmentedNamespace$2, c as commonjsGlobal$2, g as getDefaultExportFromCjs$3 } from './_commonjsHelpers.js';
@@ -734,7 +734,7 @@ registerPlugin('App', {
     web: () => __vitePreload(() => import('./web.js'),true              ?[]:void 0).then(m => new m.AppWeb()),
 });
 
-const {useEffect: useEffect$1G} = await importShared('react');
+const {useEffect: useEffect$1K} = await importShared('react');
 
 await importShared('react');
 const RefresherWrapper = ({ onRefresh, children }) => {
@@ -8343,23 +8343,23 @@ const dataSetsInit = async (forceRefresh = false) => {
   }
 };
 
-const React$Y = await importShared('react');
-const {useContext: useContext$J,useEffect: useEffect$1F,useRef: useRef$u,useState: useState$1E,useMemo: useMemo$Y,Suspense} = React$Y;
+const React$$ = await importShared('react');
+const {useContext: useContext$K,useEffect: useEffect$1J,useRef: useRef$u,useState: useState$1H,useMemo: useMemo$Z,Suspense} = React$$;
 const MainLayout = ({ menuItems, children }) => {
   const navigate = useNavigate();
-  const [hasAccess, setHasAccess] = useState$1E(null);
+  const [hasAccess, setHasAccess] = useState$1H(null);
   Capacitor.isNativePlatform();
   const isMobile = isPlatform("ios") || isPlatform("android");
   const isWeb = isPlatform("mobileweb") || isPlatform("desktop");
-  const [user, setUser] = useState$1E(null);
+  const [user, setUser] = useState$1H(null);
   const { search } = useLocation();
-  const [superuser, setSuperUser] = useState$1E(null);
-  const [showNotifications, setShowNotifications] = useState$1E(false);
-  const [notifications, setNotifications] = useState$1E([]);
-  const [unReadNotifications, setUnReadNotifications] = useState$1E([]);
-  const [messageCount, setMessageCount] = useState$1E(0);
-  const [showDropdown, setShowDropdown] = useState$1E(false);
-  const [userOrgUnit, setUserOrgUnits] = useState$1E("");
+  const [superuser, setSuperUser] = useState$1H(null);
+  const [showNotifications, setShowNotifications] = useState$1H(false);
+  const [notifications, setNotifications] = useState$1H([]);
+  const [unReadNotifications, setUnReadNotifications] = useState$1H([]);
+  const [messageCount, setMessageCount] = useState$1H(0);
+  const [showDropdown, setShowDropdown] = useState$1H(false);
+  const [userOrgUnit, setUserOrgUnits] = useState$1H("");
   const notificationsRef = useRef$u(null);
   const dropdownRef = useRef$u(null);
   function bridgeSessionExpired() {
@@ -8458,13 +8458,13 @@ const MainLayout = ({ menuItems, children }) => {
     loading: menuLoading = false,
     refresh: refreshMenu,
     menuError
-  } = useContext$J(MEMISContext.MenuContext) || {};
-  const { isLoading } = useContext$J(MEMISContext.DashboardContext);
+  } = useContext$K(MEMISContext.MenuContext) || {};
+  const { isLoading } = useContext$K(MEMISContext.DashboardContext);
   const {
     programs = [],
     loading: programsLoading = false,
     refresh: refreshPrograms
-  } = useContext$J(MEMISContext.ProgramContext) || {};
+  } = useContext$K(MEMISContext.ProgramContext) || {};
   const getMessages = async () => {
     try {
       const data = await dataStore.get(
@@ -8520,7 +8520,7 @@ const MainLayout = ({ menuItems, children }) => {
       console.log("Error handling notification click", err);
     }
   };
-  useEffect$1F(() => {
+  useEffect$1J(() => {
     const handleOutside = (e) => {
       if (notificationsRef.current && !notificationsRef.current.contains(e.target))
         setShowNotifications(false);
@@ -8558,10 +8558,10 @@ const MainLayout = ({ menuItems, children }) => {
       bridgeSessionExpired();
     }
   };
-  useEffect$1F(() => {
+  useEffect$1J(() => {
     getUser();
   }, []);
-  useEffect$1F(() => {
+  useEffect$1J(() => {
     const intervalId = setInterval(() => {
       getMessages();
     }, 6e4);
@@ -8583,7 +8583,7 @@ const MainLayout = ({ menuItems, children }) => {
       }
     }
   }
-  useEffect$1F(() => {
+  useEffect$1J(() => {
     const loadUser = async () => {
       try {
         await dataSetsInit();
@@ -8600,7 +8600,7 @@ const MainLayout = ({ menuItems, children }) => {
     };
     loadUser();
   }, []);
-  useEffect$1F(() => {
+  useEffect$1J(() => {
     const loadAccess = async () => {
       try {
         const res = await canAccessSettings();
@@ -8870,6 +8870,20 @@ const MainLayout = ({ menuItems, children }) => {
                   button: true,
                   lines: "none",
                   onClick: async () => {
+                    window.location.reload();
+                  },
+                  children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx(IonIcon, { icon: reloadCircle, slot: "start" }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx(IonLabel, { children: "Reload App" })
+                  ]
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                IonItem,
+                {
+                  button: true,
+                  lines: "none",
+                  onClick: async () => {
                     try {
                       await logoutAndBroadcast();
                     } catch (err) {
@@ -8898,10 +8912,10 @@ const MainLayout = ({ menuItems, children }) => {
   ] });
 };
 
-const React$X = await importShared('react');
-const {useContext: useContext$I,useEffect: useEffect$1E,useMemo: useMemo$X} = React$X;
+const React$_ = await importShared('react');
+const {useContext: useContext$J,useEffect: useEffect$1I,useMemo: useMemo$Y} = React$_;
 const WithRoleBasedLayout = () => {
-  const { menuModel, loading } = useContext$I(MEMISContext.MenuContext);
+  const { menuModel, loading } = useContext$J(MEMISContext.MenuContext);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(MainLayout, { menuItems: menuModel, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(Outlet, {}),
     " "
@@ -19242,7 +19256,7 @@ class TimeSeriesScale extends TimeScale {
     }
 }
 
-const {forwardRef: forwardRef$1,useRef: useRef$t,useEffect: useEffect$1D} = await importShared('react');
+const {forwardRef: forwardRef$1,useRef: useRef$t,useEffect: useEffect$1H} = await importShared('react');
 
 const defaultDatasetIdKey = 'label';
 function reforwardRef(ref, value) {
@@ -19310,7 +19324,7 @@ function ChartComponent(props, ref) {
             chartRef.current = null;
         }
     };
-    useEffect$1D(()=>{
+    useEffect$1H(()=>{
         if (!redraw && chartRef.current && options) {
             setOptions(chartRef.current, options);
         }
@@ -19318,7 +19332,7 @@ function ChartComponent(props, ref) {
         redraw,
         options
     ]);
-    useEffect$1D(()=>{
+    useEffect$1H(()=>{
         if (!redraw && chartRef.current) {
             setLabels(chartRef.current.config.data, data.labels);
         }
@@ -19326,7 +19340,7 @@ function ChartComponent(props, ref) {
         redraw,
         data.labels
     ]);
-    useEffect$1D(()=>{
+    useEffect$1H(()=>{
         if (!redraw && chartRef.current && data.datasets) {
             setDatasets(chartRef.current.config.data, data.datasets, datasetIdKey);
         }
@@ -19334,7 +19348,7 @@ function ChartComponent(props, ref) {
         redraw,
         data.datasets
     ]);
-    useEffect$1D(()=>{
+    useEffect$1H(()=>{
         if (!chartRef.current) return;
         if (redraw) {
             destroyChart();
@@ -19349,14 +19363,14 @@ function ChartComponent(props, ref) {
         data.datasets,
         updateMode
     ]);
-    useEffect$1D(()=>{
+    useEffect$1H(()=>{
         if (!chartRef.current) return;
         destroyChart();
         setTimeout(renderChart);
     }, [
         type
     ]);
-    useEffect$1D(()=>{
+    useEffect$1H(()=>{
         renderChart();
         return ()=>destroyChart();
     }, []);
@@ -19384,14 +19398,14 @@ const Doughnut = /* #__PURE__ */ createTypedChart('doughnut', DoughnutController
 await importShared('react');
 Chart$1.register(ArcElement, plugin_tooltip, plugin_legend);
 
-const React$W = await importShared('react');
-const {useContext: useContext$H,useEffect: useEffect$1C,useState: useState$1D} = React$W;
+const React$Z = await importShared('react');
+const {useContext: useContext$I,useEffect: useEffect$1G,useState: useState$1G} = React$Z;
 
-const React$V = await importShared('react');
-const {useEffect: useEffect$1B} = React$V;
+const React$Y = await importShared('react');
+const {useEffect: useEffect$1F} = React$Y;
 
-const React$U = await importShared('react');
-const {useState: useState$1C,useEffect: useEffect$1A,useMemo: useMemo$W,useCallback: useCallback$q} = React$U;
+const React$X = await importShared('react');
+const {useState: useState$1F,useEffect: useEffect$1E,useMemo: useMemo$X,useCallback: useCallback$q} = React$X;
 
 const {createPortal: createPortal$4} = await importShared('react-dom');
 const CHIP_OVERFLOW_THRESHOLD = 3;
@@ -19408,10 +19422,10 @@ const SearchableSelect = ({
   closeOnSignal,
   maxSelections
 }) => {
-  const [isOpen, setIsOpen] = useState$1C(false);
-  const [searchTerm, setSearchTerm] = useState$1C("");
-  const [selectedItems, setSelectedItems] = useState$1C([]);
-  useEffect$1A(() => {
+  const [isOpen, setIsOpen] = useState$1F(false);
+  const [searchTerm, setSearchTerm] = useState$1F("");
+  const [selectedItems, setSelectedItems] = useState$1F([]);
+  useEffect$1E(() => {
     const load = () => {
       try {
         if (value == null) {
@@ -19435,13 +19449,13 @@ const SearchableSelect = ({
     };
     load();
   }, [value, multiple, itemValueField, data, selectedItems]);
-  useEffect$1A(() => {
+  useEffect$1E(() => {
     if (closeOnSignal) {
       setIsOpen(false);
       setSearchTerm("");
     }
   }, [closeOnSignal]);
-  const filteredData = useMemo$W(() => {
+  const filteredData = useMemo$X(() => {
     try {
       const term = searchTerm?.toLowerCase();
       return data?.filter(
@@ -20091,7 +20105,7 @@ const getDateRangeFromPeriod = (period) => {
   }
 };
 
-const {useEffect: useEffect$1z,useMemo: useMemo$V,useState: useState$1B} = await importShared('react');
+const {useEffect: useEffect$1D,useMemo: useMemo$W,useState: useState$1E} = await importShared('react');
 const RELATIVE_PERIODS = [
   { id: "THIS_MONTH", label: "This Month" },
   { id: "LAST_MONTH", label: "Last Month" },
@@ -20108,17 +20122,17 @@ const FilterFields = ({
   onClear,
   setIsLoading
 }) => {
-  const [departments, setDepartments] = useState$1B([]);
-  const [equipmentList, setEquipmentList] = useState$1B([]);
-  const [showFacilityFility, setShowFacilityFilter] = useState$1B(true);
-  const [showPeriodModal, setShowPeriodModal] = useState$1B(false);
-  const [periodTab, setPeriodTab] = useState$1B("RELATIVE");
-  const [tempPeriod, setTempPeriod] = useState$1B(filters.period);
-  const [tempStartDate, setTempStartDate] = useState$1B(filters.startDate);
-  const [tempEndDate, setTempEndDate] = useState$1B(filters.endDate);
-  const [isMobile, setIsMobile] = useState$1B(window.innerWidth < 768);
-  const [showMobileFilters, setShowMobileFilters] = useState$1B(false);
-  useEffect$1z(() => {
+  const [departments, setDepartments] = useState$1E([]);
+  const [equipmentList, setEquipmentList] = useState$1E([]);
+  const [showFacilityFility, setShowFacilityFilter] = useState$1E(true);
+  const [showPeriodModal, setShowPeriodModal] = useState$1E(false);
+  const [periodTab, setPeriodTab] = useState$1E("RELATIVE");
+  const [tempPeriod, setTempPeriod] = useState$1E(filters.period);
+  const [tempStartDate, setTempStartDate] = useState$1E(filters.startDate);
+  const [tempEndDate, setTempEndDate] = useState$1E(filters.endDate);
+  const [isMobile, setIsMobile] = useState$1E(window.innerWidth < 768);
+  const [showMobileFilters, setShowMobileFilters] = useState$1E(false);
+  useEffect$1D(() => {
     const handleResize = () => {
       setIsMobile(window.innerWidth < 768);
     };
@@ -20127,25 +20141,48 @@ const FilterFields = ({
       window.removeEventListener("resize", handleResize);
     };
   }, []);
-  useEffect$1z(() => {
+  useEffect$1D(() => {
     const load = async () => {
-      const [orgUnits, optionSets] = await Promise.all([
+      const [orgUnits, optionSets, userData, store] = await Promise.all([
         LocalForageServiceInstance.getItem("userOrganisationUnits", "userOrgUnits"),
-        LocalForageServiceInstance.getItem("optionSets", "metadata")
+        LocalForageServiceInstance.getItem("optionSets", "metadata"),
+        LocalForageServiceInstance.getItem(
+          "userRes",
+          "user"
+        ),
+        LocalForageServiceInstance.getItem(
+          "dataStore",
+          "dataStore"
+        )
       ]);
-      const sortedUnits = [...orgUnits || []].sort(
-        (a, b) => a?.level - b?.level
+      let sortedUnits = [];
+      const isHospAdmin = store?.dashboardFilters?.configurations?.useChildrenOrgs?.some(
+        (ff) => ff?.userLowerOrg && ff?.role?.some(
+          (role) => userData?.userRoles?.some(
+            (ur) => ur?.id === role?.id
+          )
+        )
       );
+      const orgUnit = userData?.organisationUnits?.sort((a, b) => a?.level - b?.level);
+      const hAdmin = orgUnit?.[1]?.id || "";
+      if (isHospAdmin !== null || isHospAdmin !== void 0) {
+        const descendants = await dataStore.get(
+          `organisationUnits/${hAdmin}/descendants?${ORGANISATION_UNITS_DESCENDANTS}`
+        );
+        sortedUnits = [...descendants?.data?.organisationUnits || []].sort(
+          (a, b) => a?.level - b?.level
+        );
+        setDepartments(sortedUnits);
+      } else {
+        sortedUnits = [...orgUnits || []].sort(
+          (a, b) => a?.level - b?.level
+        );
+      }
       setDepartments(sortedUnits);
       const equipmentOptions = optionSets?.find(
         (opt) => opt?.id === "VuKFOqg584G"
       );
-      const dataStore = await LocalForageServiceInstance.getItem(
-        "dataStore",
-        "dataStore"
-      );
-      const userData = await LocalForageServiceInstance.getItem("userRes", "user");
-      const hideFacility = dataStore?.dashboardFilters?.configurations?.facility?.find(
+      const hideFacility = store?.dashboardFilters?.configurations?.facility?.find(
         (ff) => userData?.userRoles?.some((ur) => ur?.id === ff?.role?.id)
       );
       const showFilter = hideFacility === null || hideFacility === void 0 ? true : hideFacility?.showFilter;
@@ -20157,10 +20194,10 @@ const FilterFields = ({
   const clearFilters = () => {
     if (onClear) onClear();
   };
-  const hasActiveFilters = useMemo$V(() => {
+  const hasActiveFilters = useMemo$W(() => {
     return filters.equipment !== "" || filters.department !== defaultDepartment || filters.period !== "NONE";
   }, [filters, defaultDepartment]);
-  useEffect$1z(() => {
+  useEffect$1D(() => {
     if (showPeriodModal) {
       setTempPeriod(filters.period);
       setTempStartDate(filters.startDate);
@@ -20517,7 +20554,8 @@ const DonutChartTemplate = ({
   );
 };
 
-await importShared('react');
+const React$W = await importShared('react');
+const {useEffect: useEffect$1C} = React$W;
 function GeneralDashboard({ dashboardData, selectedFilters }) {
   const navigate = useNavigate();
   return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "dashboard-layout", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("main", { className: "dashboard-main", children: [
@@ -21038,7 +21076,7 @@ const EquipmentStats = {
   },
 };
 
-const {useContext: useContext$G,useEffect: useEffect$1y,useMemo: useMemo$U,useState: useState$1A} = await importShared('react');
+const {useContext: useContext$H,useEffect: useEffect$1B,useMemo: useMemo$V,useState: useState$1D} = await importShared('react');
 const DEFAULT_FILTERS = {
   startDate: "",
   endDate: "",
@@ -21047,30 +21085,34 @@ const DEFAULT_FILTERS = {
   period: "NONE"
 };
 const Dashboard = () => {
-  const { dashboardConfigs, isLoading, reload, setIsLoading } = useContext$G(
+  const { dashboardConfigs, isLoading, reload, setIsLoading } = useContext$H(
     MEMISContext.DashboardContext
   );
-  const { user } = useContext$G(MEMISContext.UserRolesContext);
+  const { user } = useContext$H(MEMISContext.UserRolesContext);
   const {
     setActiveLink,
     loading: menuLoading = false,
     refresh: refreshMenu,
     menuError
-  } = useContext$G(MEMISContext.MenuContext) || {};
+  } = useContext$H(MEMISContext.MenuContext) || {};
   const {
     programs = [],
     loading: programsLoading = false,
     refresh: refreshPrograms
-  } = useContext$G(MEMISContext.ProgramContext) || {};
-  const [isLoadingFromFilters, setIsLoadingFromFilters] = useState$1A(false);
-  const [defaultDepartment, setDefaultDepartment] = useState$1A("");
-  const [dashboardData, setDashboardData] = useState$1A({});
-  const [selectedFilters, setSelectedFilters] = useState$1A(DEFAULT_FILTERS);
-  useEffect$1y(() => {
+  } = useContext$H(MEMISContext.ProgramContext) || {};
+  const [isLoadingFromFilters, setIsLoadingFromFilters] = useState$1D(false);
+  const [defaultDepartment, setDefaultDepartment] = useState$1D("");
+  const [dashboardData, setDashboardData] = useState$1D({});
+  const [selectedFilters, setSelectedFilters] = useState$1D(DEFAULT_FILTERS);
+  useEffect$1B(() => {
     const loadDefaultDepartment = async () => {
       const orgUnits = await LocalForageServiceInstance.getItem(
         "userOrganisationUnits",
         "userOrgUnits"
+      );
+      const userData = await LocalForageServiceInstance.getItem(
+        "userRes",
+        "user"
       );
       const optionSets = await LocalForageServiceInstance.getItem(
         "optionSets",
@@ -21080,15 +21122,22 @@ const Dashboard = () => {
         await metadataInit(true);
       }
       const sorted = [...orgUnits || []].sort((a, b) => a.level - b.level);
+      const isHospAdmin = userData?.userRoles?.find((role) => role?.id === "lZf03hJRqlC");
+      const orgUnit = userData?.organisationUnits?.sort((a, b) => a?.level - b?.level);
       const dept = sorted?.[0]?.id || "";
-      setDefaultDepartment(dept);
+      const hAdmin = orgUnit?.[1]?.id || "";
+      if (isHospAdmin !== null) {
+        setDefaultDepartment(hAdmin);
+      } else {
+        setDefaultDepartment(dept);
+      }
       if (selectedFilters?.period && (!selectedFilters.startDate || !selectedFilters.endDate)) {
         const range = getDateRangeFromPeriod(selectedFilters.period);
         setSelectedFilters((prev) => ({
           ...prev,
           startDate: range?.startDate,
           endDate: range?.endDate,
-          department: dept
+          department: isHospAdmin !== null ? hAdmin : dept
         }));
       } else {
         setSelectedFilters({ ...DEFAULT_FILTERS, department: dept });
@@ -21120,14 +21169,14 @@ const Dashboard = () => {
       period: "NONE"
     });
   };
-  useMemo$U(() => {
+  useMemo$V(() => {
     return dashboardConfigs?.some(
       (d) => d.access?.some(
         (acc) => user?.userRoles?.some((ur) => ur?.id === acc?.id)
       )
     );
   }, [dashboardConfigs, user]);
-  useEffect$1y(() => {
+  useEffect$1B(() => {
     setIsLoadingFromFilters(true);
     setTimeout(() => {
       setIsLoadingFromFilters(false);
@@ -21201,7 +21250,7 @@ const Dashboard = () => {
         data?.data?.trackedEntities,
         [
           { key: "FULLY_FUNCTIONAL", attribute: "KFZ35H4ZHrk" },
-          { key: "UNDER_REPAIR", attribute: "KFZ35H4ZHrk" },
+          { key: "UNDER_REPAIR", attribute: "rXIdO0bLQvD" },
           { key: "NON_FUNCTIONAL", attribute: "KFZ35H4ZHrk" }
         ]
       );
@@ -21397,7 +21446,7 @@ const Dashboard = () => {
           percentage: totalEquipment ? (byStatus?.FULLY_FUNCTIONAL / totalEquipment * 100).toFixed(1) : 0,
           color: "#138a36",
           icon: checkmarkOutline,
-          link: "/memis/program/X8V6omQYuW0?status=FULLY_FUNCTIONAL"
+          link: "/memis/program/X8V6omQYuW0?status=FULLY_FUNCTIONAL&statusKey=KFZ35H4ZHrk"
         },
         {
           title: "Under Maintenance",
@@ -21406,7 +21455,7 @@ const Dashboard = () => {
           percentage: totalEquipment ? (byStatus?.UNDER_REPAIR / totalEquipment * 100).toFixed(1) : 0,
           color: "#d89b00",
           icon: constructOutline,
-          link: "/memis/program/X8V6omQYuW0?status=UNDER_REPAIR"
+          link: "/memis/program/X8V6omQYuW0?status=UNDER_REPAIR&statusKey=rXIdO0bLQvD"
         },
         {
           title: "Not Functional",
@@ -21417,7 +21466,7 @@ const Dashboard = () => {
           percentage: totalEquipment ? (byStatus?.NON_FUNCTIONAL / totalEquipment * 100).toFixed(1) : 0,
           color: "#df3b2f",
           icon: closeOutline,
-          link: "/memis/program/X8V6omQYuW0?status=NON_FUNCTIONAL"
+          link: "/memis/program/X8V6omQYuW0?status=NON_FUNCTIONAL&statusKey=KFZ35H4ZHrk"
         },
         {
           title: "Spare Parts",
@@ -21443,7 +21492,7 @@ const Dashboard = () => {
       setIsLoading(false);
     }
   };
-  useEffect$1y(() => {
+  useEffect$1B(() => {
     const today = /* @__PURE__ */ new Date();
     const format = (date) => date.toISOString().split("T")[0];
     const defaultStart = new Date(today.getFullYear(), today.getMonth(), 1);
@@ -21519,8 +21568,8 @@ const getUsersForAssignment = async () => {
   }
 };
 
-const React$T = await importShared('react');
-const {useEffect: useEffect$1x,useState: useState$1z} = React$T;
+const React$V = await importShared('react');
+const {useEffect: useEffect$1A,useState: useState$1C} = React$V;
 function OrganisationUnitsWidget({
   programOrgUnits = [],
   selectedOrganisationUnit,
@@ -21535,8 +21584,8 @@ function OrganisationUnitsWidget({
   searchParams.get("q");
   searchParams.get("stage");
   searchParams.get("equipmentId");
-  const [facility, setFacility] = useState$1z("Facility");
-  const [orgUnitName, setOrgUnitName] = useState$1z("");
+  const [facility, setFacility] = useState$1C("Facility");
+  const [orgUnitName, setOrgUnitName] = useState$1C("");
   const getTEI = async (teiOu2) => {
     try {
       await dataStore.get(`tracker/trackedEntities/${teiOu2}`).then(async (res) => {
@@ -21551,7 +21600,7 @@ function OrganisationUnitsWidget({
       console.log("Failed to fetch TEI data:", error);
     }
   };
-  useEffect$1x(() => {
+  useEffect$1A(() => {
     if (!Array.isArray(programOrgUnits) || programOrgUnits?.length === 0 || !dataStoreData) {
       return;
     }
@@ -21748,21 +21797,21 @@ const ComponentsField = ({
   ] });
 };
 
-const {useEffect: useEffect$1w,useMemo: useMemo$T,useState: useState$1y} = await importShared('react');
+const {useEffect: useEffect$1z,useMemo: useMemo$U,useState: useState$1B} = await importShared('react');
 
 function useSectionVisibilityConfig(programId) {
-    const [tick, setTick] = useState$1y(0);
-    const [config, setConfig] = useState$1y(null);
+    const [tick, setTick] = useState$1B(0);
+    const [config, setConfig] = useState$1B(null);
 
     // Listen for external updates
-    useEffect$1w(() => {
+    useEffect$1z(() => {
         const onUpdate = () => setTick((n) => n + 1);
         window.addEventListener("memis:sectionVisibility:updated", onUpdate);
         return () => window.removeEventListener("memis:sectionVisibility:updated", onUpdate);
     }, []);
 
     // Fetch data asynchronously
-    useEffect$1w(() => {
+    useEffect$1z(() => {
         let mounted = true;
         const fetchConfig = async () => {
             try {
@@ -21780,7 +21829,7 @@ function useSectionVisibilityConfig(programId) {
     }, [tick]);
 
     // Derive visibility rules for the current program
-    const visibilityRules = useMemo$T(() => {
+    const visibilityRules = useMemo$U(() => {
         if (!programId || !config) return null;
 
         try {
@@ -21836,7 +21885,7 @@ function useSectionVisibilityConfig(programId) {
     return visibilityRules;
 }
 
-const {useMemo: useMemo$S} = await importShared('react');
+const {useMemo: useMemo$T} = await importShared('react');
 
 
 const A$b = (x) => (Array.isArray(x) ? x : []);
@@ -21916,20 +21965,20 @@ function useProgramRules({
     formData = {},
     isAddFlow = false,
 }) {
-    const isReportsProgram = useMemo$S(() => {
+    const isReportsProgram = useMemo$T(() => {
         if (!program) return false;
         const programId = program?.id || "";
         const name = normalizeText(program?.name || program?.displayName);
         return programId === "C0ZvPkEFpLt" || name === "reports";
     }, [program]);
 
-    const programRulesList = useMemo$S(() => {
+    const programRulesList = useMemo$T(() => {
         if (Array.isArray(externalRules) && externalRules.length) return externalRules;
         if (Array.isArray(program?.programRules)) return program.programRules;
         return [];
     }, [externalRules, program]);
 
-    const programRuleVariables = useMemo$S(
+    const programRuleVariables = useMemo$T(
         () => A$b(program?.programRuleVariables),
         [program]
     );
@@ -21941,7 +21990,7 @@ function useProgramRules({
         return normalizeText(rule.program.name) === normalizeText(program.name);
     };
 
-    const reviewRule = useMemo$S(
+    const reviewRule = useMemo$T(
         () =>
             programRulesList.find((rule) => {
                 if (!matchesProgram(rule)) return false;
@@ -21954,7 +22003,7 @@ function useProgramRules({
         [programRulesList, program]
     );
 
-    const assignRule = useMemo$S(
+    const assignRule = useMemo$T(
         () =>
             programRulesList.find((rule) => {
                 if (!matchesProgram(rule)) return false;
@@ -21967,12 +22016,12 @@ function useProgramRules({
         [programRulesList, program]
     );
 
-    const fieldMetaById = useMemo$S(
+    const fieldMetaById = useMemo$T(
         () => buildFieldMetaById(sections),
         [sections]
     );
 
-    const referencedVariableNames = useMemo$S(() => {
+    const referencedVariableNames = useMemo$T(() => {
         const names = new Set();
         [reviewRule, assignRule].forEach((rule) => {
             extractVariableNames(rule?.condition).forEach((name) =>
@@ -21982,7 +22031,7 @@ function useProgramRules({
         return Array.from(names);
     }, [reviewRule, assignRule]);
 
-    const reportTypeVariable = useMemo$S(
+    const reportTypeVariable = useMemo$T(
         () =>
             referencedVariableNames
                 .map((name) =>
@@ -22005,14 +22054,14 @@ function useProgramRules({
         : undefined;
     const normalizedReportType = normalizeText(reportTypeLabel || reportTypeValue);
 
-    const reviewTriggerSet = useMemo$S(
+    const reviewTriggerSet = useMemo$T(
         () => (reviewRule?.condition ? extractComparisonValues(reviewRule.condition) : new Set()),
         [reviewRule]
     );
 
     const requiresReview = Boolean(normalizedReportType) && reviewTriggerSet.has(normalizedReportType) && isReportsProgram;
 
-    const approverAssignments = useMemo$S(
+    const approverAssignments = useMemo$T(
         () => (assignRule?.condition ? parseAssignPairs(assignRule.condition) : {}),
         [assignRule]
     );
@@ -22021,12 +22070,12 @@ function useProgramRules({
         ? approverAssignments[normalizedReportType]
         : undefined;
 
-    const autoAssignedApprovers = useMemo$S(
+    const autoAssignedApprovers = useMemo$T(
         () => new Set(Object.values(approverAssignments).filter(Boolean)),
         [approverAssignments]
     );
 
-    const assignAction = useMemo$S(() => {
+    const assignAction = useMemo$T(() => {
         if (!assignRule) return null;
         return (
             A$b(assignRule.programRuleActions).find(
@@ -22039,7 +22088,7 @@ function useProgramRules({
 
     const approvingOfficerFieldId = assignAction?.dataElement?.id || null;
 
-    const approvingSectionId = useMemo$S(() => {
+    const approvingSectionId = useMemo$T(() => {
         if (!approvingOfficerFieldId) return null;
         for (const section of sections) {
             const hasField = A$b(section?.fields).some((field) => {
@@ -22088,7 +22137,7 @@ const DE_TRANSFER_TO_LOCATION = "Hk2JSouuvga";
 const DE_TRANSFER_EQUIPMENT_NAME = "wObkfr29dtK";
 const DE_TRANSFER_EQUIPMENT_TO_BE_TRANSFERRED = "oIEtXbVslFN";
 
-const {useEffect: useEffect$1v,useRef: useRef$s,useState: useState$1x} = await importShared('react');
+const {useEffect: useEffect$1y,useRef: useRef$s,useState: useState$1A} = await importShared('react');
 
 const NO_WARD_ALLOCATED_MESSAGE = "THE USER HAS NO WARD ALLOCATED";
 let facilityOrgUnitsCache = null;
@@ -22178,7 +22227,7 @@ function useTransferDefaults({
 
     const transferLocationValue = formData?.[DE_TRANSFER_LOCATION_TYPE];
 
-    useEffect$1v(() => {
+    useEffect$1y(() => {
         if (transferLocationDefaultAppliedRef.current) return;
         if (!isWardInChargeForTransfer && !isHospitalAdminForTransfer) return;
         if (isEdit) return;
@@ -22211,7 +22260,7 @@ function useTransferDefaults({
         setFormData,
     ]);
 
-    useEffect$1v(() => {
+    useEffect$1y(() => {
         const shouldPrefill =
             isWardInChargeForTransfer || isHospitalAdminForTransfer;
         if (!shouldPrefill) return;
@@ -22263,8 +22312,8 @@ function useTransferOrganisationUnitOptions({
     isHospitalAdminForTransfer,
     transferLocationValue,
 }) {
-    const [facilityOrgUnits, setFacilityOrgUnits] = useState$1x([]);
-    const [facilityOrgUnitsLoading, setFacilityOrgUnitsLoading] = useState$1x(false);
+    const [facilityOrgUnits, setFacilityOrgUnits] = useState$1A([]);
+    const [facilityOrgUnitsLoading, setFacilityOrgUnitsLoading] = useState$1A(false);
     const facilityOrgUnitsLoadedRef = useRef$s(false);
 
     const shouldUseFacilityGroup =
@@ -22272,7 +22321,7 @@ function useTransferOrganisationUnitOptions({
         transferLocationValue &&
         String(transferLocationValue).trim() === OPTION_CODE_OUTSIDE_FACILITY;
 
-    useEffect$1v(() => {
+    useEffect$1y(() => {
         if (!shouldUseFacilityGroup) return;
         if (facilityOrgUnitsLoadedRef.current) return;
 
@@ -22604,7 +22653,7 @@ async function getSkipLogicConfig(programId) {
   }
 }
 
-const {useMemo: useMemo$R} = await importShared('react');
+const {useMemo: useMemo$S} = await importShared('react');
 
 /**
  * Hook: compute the primary button label from:
@@ -22625,7 +22674,7 @@ function usePrimaryButtonLabel({
 }) {
     // const cfg = getButtonTextConfig(dataStore);
 
-    return useMemo$R(() => {
+    return useMemo$S(() => {
         if (loading) return "Saving…";
 
         // Always show "Submit" on last step to make UX explicit.
@@ -22690,7 +22739,7 @@ async function getEquipmentListOnTransferOutside(event) {
     }
 }
 
-const {useState: useState$1w,useEffect: useEffect$1u,useRef: useRef$r} = await importShared('react');
+const {useState: useState$1z,useEffect: useEffect$1x,useRef: useRef$r} = await importShared('react');
 
 const ATTR$1 = ATTRIBUTE_FOR_EQUIPMENT_LOOKUP;
 
@@ -22706,8 +22755,8 @@ function useEquipmentOptions(
   event = null,
 ) {
   const equipmentCacheRef = useRef$r(new Map());
-  const [equipmentOptions, setEquipmentOptions] = useState$1w([]);
-  const [equipmentLoading, setEquipmentLoading] = useState$1w(false);
+  const [equipmentOptions, setEquipmentOptions] = useState$1z([]);
+  const [equipmentLoading, setEquipmentLoading] = useState$1z(false);
 
   /* ---------------------------------------------------------
        Determine whether outside-facility logic should apply
@@ -22852,7 +22901,7 @@ function useEquipmentOptions(
   /* ---------------------------------------------------------
        Effect trigger
        --------------------------------------------------------- */
-  useEffect$1u(() => {
+  useEffect$1x(() => {
     let active = true;
 
     const run = async () => {
@@ -22883,18 +22932,18 @@ function useEquipmentOptions(
   };
 }
 
-const {useState: useState$1v,useEffect: useEffect$1t,useRef: useRef$q} = await importShared('react');
+const {useState: useState$1y,useEffect: useEffect$1w,useRef: useRef$q} = await importShared('react');
 
 /**
  * Custom hook to manage status field initialization and tracking
  * Encapsulates status-related state logic
  */
 function useStatusField({ programObj, programKey, selectedStageId, isEdit, formData, setFormData }) {
-    const [statusFieldId, setStatusFieldId] = useState$1v(null);
-    const [statusOptionCodes, setStatusOptionCodes] = useState$1v({});
+    const [statusFieldId, setStatusFieldId] = useState$1y(null);
+    const [statusOptionCodes, setStatusOptionCodes] = useState$1y({});
     const lastApproverNotificationRef = useRef$q(null);
 
-    useEffect$1t(() => {
+    useEffect$1w(() => {
         if (!programObj || isEdit) return;
 
         let statusDE = null;
@@ -22949,7 +22998,7 @@ function useStatusField({ programObj, programKey, selectedStageId, isEdit, formD
     };
 }
 
-const {useState: useState$1u} = await importShared('react');
+const {useState: useState$1x} = await importShared('react');
 
 
 /**
@@ -22957,8 +23006,8 @@ const {useState: useState$1u} = await importShared('react');
  * Consolidates image-related state
  */
 function useImageState() {
-    const [imageUrls, setImageUrls] = useState$1u({});
-    const [imageLoading, setImageLoading] = useState$1u({});
+    const [imageUrls, setImageUrls] = useState$1x({});
+    const [imageLoading, setImageLoading] = useState$1x({});
 
     return {
         imageUrls,
@@ -22968,7 +23017,7 @@ function useImageState() {
     };
 }
 
-const {useState: useState$1t} = await importShared('react');
+const {useState: useState$1w} = await importShared('react');
 
 
 /**
@@ -22976,7 +23025,7 @@ const {useState: useState$1t} = await importShared('react');
  * Consolidates date picker UI state
  */
 function useDateRangePopover() {
-    const [dateRangePopover, setDateRangePopover] = useState$1t({
+    const [dateRangePopover, setDateRangePopover] = useState$1w({
         from: false,
         to: false,
         fieldId: null,
@@ -22988,14 +23037,14 @@ function useDateRangePopover() {
     };
 }
 
-const {useMemo: useMemo$Q} = await importShared('react');
+const {useMemo: useMemo$R} = await importShared('react');
 
 /**
  * Custom hook to compute sections from program/stage metadata
  * Shape: [{ id, name, fields:[dataElement|trackedEntityAttribute] }]
  */
 function useSections({ programObj, stageObj, programKey, selectedStageId }) {
-    return useMemo$Q(() => {
+    return useMemo$R(() => {
         const mapSectionId = (section) => {
             const sectionName = (section.name || section.formName || "").toLowerCase();
 
@@ -23069,7 +23118,7 @@ function useSections({ programObj, stageObj, programKey, selectedStageId }) {
     }, [programObj, stageObj, programKey, selectedStageId]);
 }
 
-const {useMemo: useMemo$P,useEffect: useEffect$1s,useState: useState$1s} = await importShared('react');
+const {useMemo: useMemo$Q,useEffect: useEffect$1v,useState: useState$1v} = await importShared('react');
 
 function useSectionsList({
   sections,
@@ -23078,10 +23127,10 @@ function useSectionsList({
   user,
   formData,
 }) {
-  const [sectionAccessMap, setSectionAccessMap] = useState$1s(null);
+  const [sectionAccessMap, setSectionAccessMap] = useState$1v(null);
 
   // 🔹 1. Load section access asynchronously
-  useEffect$1s(() => {
+  useEffect$1v(() => {
 
     if (!sections || !user || !programId) return;
 
@@ -23103,7 +23152,7 @@ function useSectionsList({
   }, [sections, programId, user]);
 
   // 🔹 2. Compute final visible sections
-  const sectionsList = useMemo$P(() => {
+  const sectionsList = useMemo$Q(() => {
     if (!sections || !sectionAccessMap) return [];
 
     // Filter writable sections
@@ -23261,7 +23310,7 @@ const applyOtherFieldRules = ({
   });
 };
 
-const {useState: useState$1r,useEffect: useEffect$1r,useMemo: useMemo$O,useRef: useRef$p} = await importShared('react');
+const {useState: useState$1u,useEffect: useEffect$1u,useMemo: useMemo$P,useRef: useRef$p} = await importShared('react');
 
 /**
  * Hook to manage field visibility based on skip logic and OTHER field rules
@@ -23278,11 +23327,11 @@ function useHiddenFields({
   activeSection,
   setStepIndex,
 }) {
-  const [skipLogicMap, setSkipLogicMap] = useState$1r({});
-  const [defaultHidden, setDefaultHidden] = useState$1r(new Set());
+  const [skipLogicMap, setSkipLogicMap] = useState$1u({});
+  const [defaultHidden, setDefaultHidden] = useState$1u(new Set());
 
   // Load skip logic config from LocalForage whenever programId changes
-  useEffect$1r(() => {
+  useEffect$1u(() => {
     if (!programId) return;
 
     let cancelled = false;
@@ -23304,7 +23353,7 @@ function useHiddenFields({
   }, [programId]);
 
   // Initial hidden fields: Hide OTHER text fields by default in create mode
-  const initialHiddenFields = useMemo$O(() => {
+  const initialHiddenFields = useMemo$P(() => {
     const hidden = new Set(defaultHidden);
 
     if (!isEdit && Array.isArray(otherFieldMappings) && otherFieldMappings.length > 0) {
@@ -23316,17 +23365,17 @@ function useHiddenFields({
     return hidden;
   }, [selectedStage, isEdit, otherFieldMappings, defaultHidden]);
 
-  const [hiddenFields, setHiddenFields] = useState$1r(initialHiddenFields);
+  const [hiddenFields, setHiddenFields] = useState$1u(initialHiddenFields);
   const hiddenFieldsRef = useRef$p(hiddenFields);
 
   // Re-seed hiddenFields whenever initialHiddenFields changes
-  useEffect$1r(() => {
+  useEffect$1u(() => {
     hiddenFieldsRef.current = initialHiddenFields;
     setHiddenFields(initialHiddenFields);
   }, [initialHiddenFields]);
 
   // Apply skip-logic whenever relevant formData or skipLogicMap changes
-  useEffect$1r(() => {
+  useEffect$1u(() => {
     const newHidden = new Set(defaultHidden);
 
     // Seed with OTHER fields hidden by default in create mode
@@ -23454,7 +23503,7 @@ function useHiddenFields({
   };
 }
 
-const {useState: useState$1q} = await importShared('react');
+const {useState: useState$1t} = await importShared('react');
 
 
 /**
@@ -23462,10 +23511,10 @@ const {useState: useState$1q} = await importShared('react');
  * Handles loading state for task-based form prefilling
  */
 function useTaskPrefill() {
-    const [taskAvailableInQuery, setTaskAvailableInQuery] = useState$1q(null);
-    const [prefilledValues, setPrefilledValues] = useState$1q([]);
-    const [isCheckingRegistration, setIsCheckingRegistration] = useState$1q(false);
-    const [formLoading, setFormLoading] = useState$1q(false);
+    const [taskAvailableInQuery, setTaskAvailableInQuery] = useState$1t(null);
+    const [prefilledValues, setPrefilledValues] = useState$1t([]);
+    const [isCheckingRegistration, setIsCheckingRegistration] = useState$1t(false);
+    const [formLoading, setFormLoading] = useState$1t(false);
 
     return {
         taskAvailableInQuery,
@@ -23479,7 +23528,7 @@ function useTaskPrefill() {
     };
 }
 
-const {useEffect: useEffect$1q} = await importShared('react');
+const {useEffect: useEffect$1t} = await importShared('react');
 
 /**
  * Hook to handle task prefill logic
@@ -23491,7 +23540,7 @@ function useTaskPrefillLogic({
     setFormLoading,
     setFormData,
 }) {
-    useEffect$1q(() => {
+    useEffect$1t(() => {
         const loadTaskPrefill = async () => {
             const taskId = queryParams.get("taskId");
             if (!taskId) return;
@@ -23578,14 +23627,14 @@ function useTaskPrefillLogic({
     }, []);
 }
 
-const {useState: useState$1p} = await importShared('react');
+const {useState: useState$1s} = await importShared('react');
 
 
 /**
  * Hook to manage simple popover visibility state
  */
 function usePopoverState(initialState = false) {
-    const [showPopover, setShowPopover] = useState$1p(initialState);
+    const [showPopover, setShowPopover] = useState$1s(initialState);
 
     return {
         showPopover,
@@ -23593,7 +23642,7 @@ function usePopoverState(initialState = false) {
     };
 }
 
-const {useState: useState$1o,useEffect: useEffect$1p} = await importShared('react');
+const {useState: useState$1r,useEffect: useEffect$1s} = await importShared('react');
 
 
 /**
@@ -23601,14 +23650,14 @@ const {useState: useState$1o,useEffect: useEffect$1p} = await importShared('reac
  */
 function useViewport() {
     // Initialize with actual window width to prevent flash
-    const [isMobile, setIsMobile] = useState$1o(() => {
+    const [isMobile, setIsMobile] = useState$1r(() => {
         if (typeof window !== 'undefined') {
             return window.innerWidth <= 600;
         }
         return false;
     });
 
-    useEffect$1p(() => {
+    useEffect$1s(() => {
         const handleResize = () => setIsMobile(window.innerWidth <= 600);
         window.addEventListener("resize", handleResize);
         return () => window.removeEventListener("resize", handleResize);
@@ -23617,18 +23666,18 @@ function useViewport() {
     return { isMobile };
 }
 
-const {useState: useState$1n,useEffect: useEffect$1o} = await importShared('react');
+const {useState: useState$1q,useEffect: useEffect$1r} = await importShared('react');
 
 /**
  * Hook to manage OTHER field configuration and mappings
  * Handles showing/hiding "Other" text fields based on dropdown selections
  */
 function useOtherFieldLogic({ selectedStageId, programObj }) {
-  const [otherFieldConfig, setOtherFieldConfig] = useState$1n({});
-  const [otherFieldMappings, setOtherFieldMappings] = useState$1n([]);
+  const [otherFieldConfig, setOtherFieldConfig] = useState$1q({});
+  const [otherFieldMappings, setOtherFieldMappings] = useState$1q([]);
 
   // Fetch OTHER field configuration on mount
-  useEffect$1o(() => {
+  useEffect$1r(() => {
     let mounted = true;
 
     const loadConfig = async () => {
@@ -23645,7 +23694,7 @@ function useOtherFieldLogic({ selectedStageId, programObj }) {
   }, []);
 
   // Load OTHER field mappings when stage/program changes
-  useEffect$1o(() => {
+  useEffect$1r(() => {
     const stageIdFromProgram =
       !selectedStageId && Array.isArray(programObj?.programStages) && programObj.programStages.length > 0
         ? programObj.programStages[0]?.id
@@ -23673,9 +23722,9 @@ function useOtherFieldLogic({ selectedStageId, programObj }) {
   };
 }
 
-const {useState: useState$1m,useEffect: useEffect$1n} = await importShared('react');
+const {useState: useState$1p,useEffect: useEffect$1q} = await importShared('react');
 
-const {useEffect: useEffect$1m} = await importShared('react');
+const {useEffect: useEffect$1p} = await importShared('react');
 
 /**
  * Hook to load image URLs for IMAGE type fields when editing
@@ -23724,7 +23773,7 @@ function useImageLoader({
     /**
      * When editing a TEI, load existing IMAGE values for data elements so they can be previewed.
      */
-    useEffect$1m(() => {
+    useEffect$1p(() => {
         const load = async () => {
             if (!trackedEntityUID || !programId) return;
 
@@ -23777,7 +23826,7 @@ function useImageLoader({
     }, [trackedEntityUID, programId, programObj, stageObj, selectedStageId]);
 }
 
-const {useState: useState$1l,useEffect: useEffect$1l} = await importShared('react');
+const {useState: useState$1o,useEffect: useEffect$1o} = await importShared('react');
 
 /**
  * Resolves the equipment program ID and stage configs from the datastore cache.
@@ -23802,16 +23851,16 @@ function useEquipmentContext({
   routeEquipmentId,
   resetTrigger,
 }) {
-  const [contextConfig, setContextConfig] = useState$1l(null);
-  const [selectedEquipment, setSelectedEquipment] = useState$1l(null);
-  const [availableEquipment, setAvailableEquipment] = useState$1l([]);
-  const [showEquipmentPicker, setShowEquipmentPicker] = useState$1l(false);
-  const [loading, setLoading] = useState$1l(false);
-  const [error, setError] = useState$1l(null);
-  const [configLoaded, setConfigLoaded] = useState$1l(false);
+  const [contextConfig, setContextConfig] = useState$1o(null);
+  const [selectedEquipment, setSelectedEquipment] = useState$1o(null);
+  const [availableEquipment, setAvailableEquipment] = useState$1o([]);
+  const [showEquipmentPicker, setShowEquipmentPicker] = useState$1o(false);
+  const [loading, setLoading] = useState$1o(false);
+  const [error, setError] = useState$1o(null);
+  const [configLoaded, setConfigLoaded] = useState$1o(false);
 
   // Reset state when stage/program changes OR when resetTrigger changes (new action)
-  useEffect$1l(() => {
+  useEffect$1o(() => {
     setContextConfig(null);
     setSelectedEquipment(null);
     setAvailableEquipment([]);
@@ -24117,7 +24166,7 @@ function useSparePartLookup({ programId, setFormData, isCheckingRegistration, se
     };
 }
 
-const {useMemo: useMemo$N} = await importShared('react');
+const {useMemo: useMemo$O} = await importShared('react');
 
 /**
  * Hook to compute required fields from program metadata
@@ -24129,7 +24178,7 @@ function useRequiredFields({
     programKey,
     selectedStageId,
 }) {
-    const requiredById = useMemo$N(() => {
+    const requiredById = useMemo$O(() => {
         const out = {};
 
         if (programObj?.programType === "WITH_REGISTRATION") {
@@ -24170,7 +24219,7 @@ function useRequiredFields({
     return { requiredById };
 }
 
-const {useMemo: useMemo$M,useEffect: useEffect$1k,useState: useState$1k} = await importShared('react');
+const {useMemo: useMemo$N,useEffect: useEffect$1n,useState: useState$1n} = await importShared('react');
 
 /**
  * Hook to load custom mandatory fields from datastore and merge with native DHIS2 mandatory
@@ -24180,6 +24229,9 @@ const {useMemo: useMemo$M,useEffect: useEffect$1k,useState: useState$1k} = await
  * @param {string} params.selectedStageId - Current stage ID (for tracker programs)
  * @param {Object} params.stageObj - Stage object (for event programs)
  * @param {Object} params.nativeRequiredById - Native DHIS2 required fields
+ * @param {string} [params.maintenanceType] - Active maintenance workflow type (e.g. "Corrective_maintenance").
+ *   When a config entry declares a `maintenanceTypes` array, it is only applied when the current
+ *   maintenanceType is included in that array. Entries without `maintenanceTypes` apply unconditionally.
  * @returns {Object} { requiredById, isLoading }
  */
 function useCustomMandatoryFields({
@@ -24188,12 +24240,13 @@ function useCustomMandatoryFields({
     selectedStageId,
     stageObj,
     nativeRequiredById = {},
+    maintenanceType = null,
 }) {
-    const [customConfig, setCustomConfig] = useState$1k([]);
-    const [isLoading, setIsLoading] = useState$1k(true);
+    const [customConfig, setCustomConfig] = useState$1n([]);
+    const [isLoading, setIsLoading] = useState$1n(true);
 
     // Load custom mandatory configuration from datastore
-    useEffect$1k(() => {
+    useEffect$1n(() => {
         let mounted = true;
 
         const loadCustomConfig = async () => {
@@ -24222,7 +24275,7 @@ function useCustomMandatoryFields({
     }, []);
 
     // Compute custom mandatory fields
-    const customRequiredById = useMemo$M(() => {
+    const customRequiredById = useMemo$N(() => {
         if (!customConfig.length) return {};
 
         const out = {};
@@ -24246,6 +24299,12 @@ function useCustomMandatoryFields({
                 if (config.stageId) continue;
             }
 
+            // If the config entry declares maintenanceTypes, only apply when the current
+            // maintenanceType matches one of them. Entries without maintenanceTypes apply always.
+            if (Array.isArray(config.maintenanceTypes) && config.maintenanceTypes.length > 0) {
+                if (!maintenanceType || !config.maintenanceTypes.includes(maintenanceType)) continue;
+            }
+
             // Add required fields
             const fieldIds = config.requiredFieldIds || [];
             for (const fieldId of fieldIds) {
@@ -24254,10 +24313,10 @@ function useCustomMandatoryFields({
         }
 
         return out;
-    }, [customConfig, programObj, selectedStageId, stageObj, programKey]);
+    }, [customConfig, programObj, selectedStageId, stageObj, programKey, maintenanceType]);
 
     // Merge native and custom mandatory fields
-    const requiredById = useMemo$M(() => {
+    const requiredById = useMemo$N(() => {
         return {
             ...nativeRequiredById,
             ...customRequiredById,
@@ -24270,7 +24329,7 @@ function useCustomMandatoryFields({
     };
 }
 
-const {useState: useState$1j,useEffect: useEffect$1j,useMemo: useMemo$L} = await importShared('react');
+const {useState: useState$1m,useEffect: useEffect$1m,useMemo: useMemo$M} = await importShared('react');
 
 /**
  * Hook to manage multi-step wizard navigation
@@ -24283,12 +24342,12 @@ function useStepNavigation({
   sectionsList,
   reviewNavigationLocked,
 }) {
-  const [internalStep, setInternalStep] = useState$1j(0);
+  const [internalStep, setInternalStep] = useState$1m(0);
 
   const stepIndex =
     typeof currentStep === "number" ? currentStep : internalStep;
 
-  const activeSection = useMemo$L(() => {
+  const activeSection = useMemo$M(() => {
     const res = sectionsList[stepIndex] || {
       id: "default",
       name: "Form",
@@ -24332,7 +24391,7 @@ function useStepNavigation({
   };
 
   // Update current section when active section changes
-  useEffect$1j(() => {
+  useEffect$1m(() => {
     if (typeof setCurrentSection === "function" && activeSection) {
       setCurrentSection(activeSection);
     }
@@ -24571,7 +24630,7 @@ const triggerNotifications = async ({
   }
 };
 
-const {useEffect: useEffect$1i} = await importShared('react');
+const {useEffect: useEffect$1l} = await importShared('react');
 
 /**
  * Hook to manage approval officer assignment and notifications
@@ -24628,7 +24687,7 @@ function useApprovalNotifications({
      * Ensure the "approving officer" TEI is set:
      *   - On new forms when navigation is locked for review.
      */
-    useEffect$1i(() => {
+    useEffect$1l(() => {
         if (!isAddFlow || !approvingOfficerFieldId) return;
 
         setFormData((prev) => {
@@ -24664,7 +24723,7 @@ function useApprovalNotifications({
      *   - On new forms when navigation is locked for review.
      *   - On edits when status transitions to "Feedback required".
      */
-    useEffect$1i(() => {
+    useEffect$1l(() => {
         if (!programObj?.id) return;
         if (!assignedApprover || !approvingOfficerFieldId || !approvingSectionId)
             return;
@@ -24730,7 +24789,7 @@ function useApprovalNotifications({
     };
 }
 
-const {useState: useState$1i,useEffect: useEffect$1h,useRef: useRef$o} = await importShared('react');
+const {useState: useState$1l,useEffect: useEffect$1k,useRef: useRef$o} = await importShared('react');
 
 /**
  * useFilteredOptionSet
@@ -24754,10 +24813,10 @@ const {useState: useState$1i,useEffect: useEffect$1h,useRef: useRef$o} = await i
  * }
  */
 function useFilteredOptionSet(programId) {
-  const [filteredCodesMap, setFilteredCodesMap] = useState$1i({});
+  const [filteredCodesMap, setFilteredCodesMap] = useState$1l({});
   const fetchedRef = useRef$o(false);
 
-  useEffect$1h(() => {
+  useEffect$1k(() => {
     if (!programId || fetchedRef.current) return;
 
     let cancelled = false;
@@ -25393,7 +25452,7 @@ const exportBlobWithHostBridge = async (blob, filename) => {
     });
 };
 
-const {useEffect: useEffect$1g,useState: useState$1h} = await importShared('react');
+const {useEffect: useEffect$1j,useState: useState$1k} = await importShared('react');
 function FilePreviewModal({
   isOpen,
   onClose,
@@ -25406,13 +25465,13 @@ function FilePreviewModal({
   dataElementId,
   programId
 }) {
-  const [loading, setLoading] = useState$1h(true);
-  const [imageUrl, setImageUrl] = useState$1h(null);
-  const [fileData, setFileData] = useState$1h(null);
-  const [error, setError] = useState$1h(null);
-  const [mimeType, setMimeType] = useState$1h("application/octet-stream");
-  const [downloading, setDownloading] = useState$1h(false);
-  useEffect$1g(() => {
+  const [loading, setLoading] = useState$1k(true);
+  const [imageUrl, setImageUrl] = useState$1k(null);
+  const [fileData, setFileData] = useState$1k(null);
+  const [error, setError] = useState$1k(null);
+  const [mimeType, setMimeType] = useState$1k("application/octet-stream");
+  const [downloading, setDownloading] = useState$1k(false);
+  useEffect$1j(() => {
     if (isOpen && fileId && (teiId && attributeId || eventId && dataElementId)) {
       fetchFile();
     } else if (!isOpen) {
@@ -25787,7 +25846,7 @@ function validateProgramField(programId, fieldId, formData = {}, validationConfi
   }, []);
 }
 
-const {useState: useState$1g,useEffect: useEffect$1f} = await importShared('react');
+const {useState: useState$1j,useEffect: useEffect$1i} = await importShared('react');
 
 /**
  * useParticipantsPerWardConfig
@@ -25821,14 +25880,14 @@ const {useState: useState$1g,useEffect: useEffect$1f} = await importShared('reac
  * participantsPerWardField === null.
  */
 function useParticipantsPerWardConfig(programId) {
-    const [config, setConfig] = useState$1g({
+    const [config, setConfig] = useState$1j({
         wardsField: null,
         participantsPerWardField: null,
         totalParticipantsField: null,
         ready: false,
     });
 
-    useEffect$1f(() => {
+    useEffect$1i(() => {
         if (!programId) {
             setConfig({ wardsField: null, participantsPerWardField: null, totalParticipantsField: null, ready: true });
             return;
@@ -25871,7 +25930,7 @@ function useParticipantsPerWardConfig(programId) {
     return config;
 }
 
-const {useState: useState$1f,useEffect: useEffect$1e} = await importShared('react');
+const {useState: useState$1i,useEffect: useEffect$1h} = await importShared('react');
 
 /**
  * useSparePartsQuantityConfig
@@ -25900,14 +25959,14 @@ const {useState: useState$1f,useEffect: useEffect$1e} = await importShared('reac
  * }
  */
 function useSparePartsQuantityConfig(programId) {
-    const [config, setConfig] = useState$1f({
+    const [config, setConfig] = useState$1i({
         sparePartsField: null,
         quantityPerPartField: null,
         totalQuantityField: null,
         ready: false,
     });
 
-    useEffect$1e(() => {
+    useEffect$1h(() => {
         const empty = { sparePartsField: null, quantityPerPartField: null, totalQuantityField: null, ready: true };
 
         if (!programId) {
@@ -26021,7 +26080,7 @@ function getSectionFormNameOverride(dataStoreData, context = {}) {
   return match?.overrideText || null;
 }
 
-const {useEffect: useEffect$1d,useMemo: useMemo$K,useRef: useRef$n} = await importShared('react');
+const {useEffect: useEffect$1g,useMemo: useMemo$L,useRef: useRef$n} = await importShared('react');
 function ParticipantsPerWardField({
   value,
   wards = [],
@@ -26030,7 +26089,7 @@ function ParticipantsPerWardField({
   disabled = false
 }) {
   const lastEmittedTotal = useRef$n(void 0);
-  const parsed = useMemo$K(() => {
+  const parsed = useMemo$L(() => {
     if (!value) return {};
     try {
       const obj = JSON.parse(value);
@@ -26039,7 +26098,7 @@ function ParticipantsPerWardField({
       return {};
     }
   }, [value]);
-  useEffect$1d(() => {
+  useEffect$1g(() => {
     const total2 = wards.reduce((sum, ward) => {
       const n = Number(parsed[ward] ?? 0);
       return sum + (isNaN(n) ? 0 : n);
@@ -26172,7 +26231,7 @@ const styles$2 = {
   }
 };
 
-const {useEffect: useEffect$1c,useMemo: useMemo$J,useRef: useRef$m} = await importShared('react');
+const {useEffect: useEffect$1f,useMemo: useMemo$K,useRef: useRef$m} = await importShared('react');
 function SparePartsQuantityField({
   value,
   parts = [],
@@ -26181,7 +26240,7 @@ function SparePartsQuantityField({
   disabled = false
 }) {
   const lastEmittedTotal = useRef$m(void 0);
-  const parsed = useMemo$J(() => {
+  const parsed = useMemo$K(() => {
     if (!value) return {};
     try {
       const obj = JSON.parse(value);
@@ -26190,7 +26249,7 @@ function SparePartsQuantityField({
       return {};
     }
   }, [value]);
-  useEffect$1c(() => {
+  useEffect$1f(() => {
     const total2 = parts.reduce((sum, { name }) => {
       const n = Number(parsed[name] ?? 0);
       return sum + (isNaN(n) ? 0 : n);
@@ -26316,54 +26375,147 @@ const styles$1 = {
   }
 };
 
-const React$S = await importShared('react');
-const {useEffect: useEffect$1b,useMemo: useMemo$I,useState: useState$1e} = React$S;
-const FREQUENCY_INTERVALS = {
-  MONTHLY: 1,
-  BIMONTHLY: 2,
-  SIXMONTHLY: 6,
-  YEARLY: 12
-};
-const FREQUENCY_LABELS = {
-  MONTHLY: "Monthly",
-  BIMONTHLY: "Bimonthly",
-  SIXMONTHLY: "Six Monthly",
-  YEARLY: "Yearly"
+const React$U = await importShared('react');
+const {useEffect: useEffect$1e,useMemo: useMemo$J,useState: useState$1h} = React$U;
+const FREQUENCY_CONFIG = {
+  WEEKLY: {
+    label: "Weekly",
+    periods: 52,
+    unit: "weeks",
+    interval: 1
+  },
+  MONTHLY: {
+    label: "Monthly",
+    periods: 12,
+    unit: "months",
+    interval: 1
+  },
+  BIMONTHLY: {
+    label: "Bimonthly",
+    periods: 6,
+    unit: "months",
+    interval: 2
+  },
+  QUARTERLY: {
+    label: "Quarterly",
+    periods: 4,
+    unit: "months",
+    interval: 3
+  },
+  SIXMONTHLY: {
+    label: "Six Monthly",
+    periods: 2,
+    unit: "months",
+    interval: 6
+  },
+  YEARLY: {
+    label: "Yearly",
+    periods: 1,
+    unit: "months",
+    interval: 12
+  }
 };
 const toYMD = (date) => {
   const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const day = String(date.getDate()).padStart(2, "0");
+  const month = String(
+    date.getMonth() + 1
+  ).padStart(2, "0");
+  const day = String(
+    date.getDate()
+  ).padStart(2, "0");
   return `${year}-${month}-${day}`;
 };
+const addDays = (dateString, days) => {
+  const date = /* @__PURE__ */ new Date(
+    `${dateString}T00:00:00`
+  );
+  date.setDate(
+    date.getDate() + days
+  );
+  return toYMD(date);
+};
 const addMonths = (dateString, months) => {
-  const date = /* @__PURE__ */ new Date(`${dateString}T00:00:00`);
+  const date = /* @__PURE__ */ new Date(
+    `${dateString}T00:00:00`
+  );
   const originalDay = date.getDate();
   date.setDate(1);
-  date.setMonth(date.getMonth() + months);
+  date.setMonth(
+    date.getMonth() + months
+  );
   const lastDayOfMonth = new Date(
     date.getFullYear(),
     date.getMonth() + 1,
     0
   ).getDate();
   date.setDate(
-    Math.min(originalDay, lastDayOfMonth)
+    Math.min(
+      originalDay,
+      lastDayOfMonth
+    )
   );
   return toYMD(date);
 };
+const formatDate$3 = (dateString) => {
+  if (!dateString) {
+    return "";
+  }
+  const date = /* @__PURE__ */ new Date(
+    `${dateString}T00:00:00`
+  );
+  return date.toLocaleDateString(
+    "en-GB",
+    {
+      day: "2-digit",
+      month: "long",
+      year: "numeric"
+    }
+  );
+};
 const generateSchedule = (initialDate, frequency) => {
-  const interval = FREQUENCY_INTERVALS[frequency];
-  if (!initialDate || !interval) {
+  if (!initialDate || !frequency) {
+    return [];
+  }
+  const config = FREQUENCY_CONFIG[frequency];
+  if (!config) {
     return [];
   }
   const dates = [];
-  for (let month = interval; month <= 12; month += interval) {
+  if (frequency === "WEEKLY") {
+    for (let period = 1; period <= 52; period++) {
+      const weeks = period;
+      dates.push({
+        id: `maintenance-${period}`,
+        sequence: period,
+        period,
+        periodLabel: `Week ${period}`,
+        date: addDays(
+          initialDate,
+          weeks * 7
+        )
+      });
+    }
+    return dates;
+  }
+  for (let period = 1; period <= config.periods; period++) {
+    const startMonth = (period - 1) * config.interval + 1;
+    const endMonth = period * config.interval;
+    let periodLabel;
+    if (config.interval === 1) {
+      periodLabel = `Month ${startMonth}`;
+    } else {
+      periodLabel = `Months ${startMonth}-${endMonth}`;
+    }
     dates.push({
-      id: `maintenance-${month}`,
-      sequence: dates.length + 1,
+      id: `maintenance-${period}`,
+      sequence: period,
+      period,
+      periodLabel,
+      startMonth,
+      endMonth,
       date: addMonths(
         initialDate,
-        month
+        endMonth
       )
     });
   }
@@ -26376,9 +26528,9 @@ function PreventiveMaintenanceScheduleModal({
   onSave,
   equipmentId
 }) {
-  const [dates, setDates] = useState$1e([]);
-  const [saving, setSaving] = useState$1e(false);
-  const params = useMemo$I(() => {
+  const [dates, setDates] = useState$1h([]);
+  const [saving, setSaving] = useState$1h(false);
+  const params = useMemo$J(() => {
     return new URLSearchParams(
       window.location.search
     );
@@ -26386,8 +26538,9 @@ function PreventiveMaintenanceScheduleModal({
   const frequency = (params.get(
     "routineMaintenanceSchedule"
   ) || "").toUpperCase();
-  const frequencyLabel = FREQUENCY_LABELS[frequency] || frequency;
-  useEffect$1b(() => {
+  const frequencyConfig = FREQUENCY_CONFIG[frequency];
+  const frequencyLabel = frequencyConfig?.label || frequency;
+  useEffect$1e(() => {
     if (!isOpen || !initialDate) {
       return;
     }
@@ -26396,11 +26549,15 @@ function PreventiveMaintenanceScheduleModal({
         "preventiveMaintenanceSchedule"
       );
       if (stored) {
-        const parsed = JSON.parse(stored);
+        const parsed = JSON.parse(
+          stored
+        );
         if (parsed?.equipmentId === equipmentId && parsed?.frequency === frequency && Array.isArray(
           parsed?.dates
         )) {
-          setDates(parsed.dates);
+          setDates(
+            parsed.dates
+          );
           return;
         }
       }
@@ -26450,10 +26607,14 @@ function PreventiveMaintenanceScheduleModal({
       };
       sessionStorage.setItem(
         "preventiveMaintenanceSchedule",
-        JSON.stringify(schedule)
+        JSON.stringify(
+          schedule
+        )
       );
       if (onSave) {
-        await onSave(schedule);
+        await onSave(
+          schedule
+        );
       }
       onClose();
     } catch (error) {
@@ -26483,13 +26644,16 @@ function PreventiveMaintenanceScheduleModal({
         IonContent,
         {
           className: "ion-padding",
-          style: { position: "relative", minHeight: 300 },
+          style: {
+            position: "relative",
+            minHeight: 300
+          },
           children: [
             /* @__PURE__ */ jsxRuntimeExports.jsxs(
               "div",
               {
                 style: {
-                  marginBottom: 10
+                  marginBottom: 15
                 },
                 children: [
                   /* @__PURE__ */ jsxRuntimeExports.jsx(IonText, { children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
@@ -26500,7 +26664,8 @@ function PreventiveMaintenanceScheduleModal({
                       },
                       children: [
                         frequencyLabel,
-                        " Maintenance"
+                        " ",
+                        "Maintenance"
                       ]
                     }
                   ) }),
@@ -26519,9 +26684,22 @@ function PreventiveMaintenanceScheduleModal({
                       {
                         position: "stacked",
                         children: [
-                          "Maintenance",
-                          " ",
-                          item.sequence
+                          /* @__PURE__ */ jsxRuntimeExports.jsxs("strong", { children: [
+                            "Period",
+                            " ",
+                            item.period
+                          ] }),
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(
+                            "div",
+                            {
+                              style: {
+                                marginTop: 4,
+                                marginBottom: 8,
+                                fontSize: 13
+                              },
+                              children: item.periodLabel
+                            }
+                          )
                         ]
                       }
                     ),
@@ -26537,6 +26715,25 @@ function PreventiveMaintenanceScheduleModal({
                           e.detail.value
                         )
                       }
+                    ),
+                    item.date && /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                      IonText,
+                      {
+                        color: "medium",
+                        style: {
+                          display: "block",
+                          marginTop: 6,
+                          marginBottom: 8,
+                          fontSize: 13
+                        },
+                        children: [
+                          "Scheduled for:",
+                          " ",
+                          formatDate$3(
+                            item.date
+                          )
+                        ]
+                      }
                     )
                   ]
                 },
@@ -26551,7 +26748,7 @@ function PreventiveMaintenanceScheduleModal({
   );
 }
 
-const {useCallback: useCallback$p,useContext: useContext$F,useEffect: useEffect$1a,useMemo: useMemo$H,useState: useState$1d} = await importShared('react');
+const {useCallback: useCallback$p,useContext: useContext$G,useEffect: useEffect$1d,useMemo: useMemo$I,useState: useState$1g} = await importShared('react');
 function ConfigurableForm({
   handleSubmit,
   handleCancel,
@@ -26585,21 +26782,21 @@ function ConfigurableForm({
   autoFillFacilityLoading = false,
   lockedFields = /* @__PURE__ */ new Set()
 }) {
-  const [wardData, setWardData] = useState$1d(null);
+  const [wardData, setWardData] = useState$1g(null);
   const location = useLocation();
-  const { userOrganisationUnits } = useContext$F(MEMISContext.UserContext);
-  const { user } = useContext$F(MEMISContext.UserRolesContext) || {};
-  const [futureDateFields, setFutureDateFields] = useState$1d([]);
-  const [dataStoreData, setDataStoreData] = useState$1d({});
-  const [validationErrors, setValidationErrors] = useState$1d({});
-  const [firstStageDe, setfirstDE] = useState$1d([]);
+  const { userOrganisationUnits } = useContext$G(MEMISContext.UserContext);
+  const { user } = useContext$G(MEMISContext.UserRolesContext) || {};
+  const [futureDateFields, setFutureDateFields] = useState$1g([]);
+  const [dataStoreData, setDataStoreData] = useState$1g({});
+  const [validationErrors, setValidationErrors] = useState$1g({});
+  const [firstStageDe, setfirstDE] = useState$1g([]);
   const validationConfig = dataStoreData?.formValidations;
-  const [canSave, setCanSave] = useState$1d(false);
-  const [orgUnitsByLevel, setOrgUnitsByLevel] = useState$1d({});
-  const [facilityUsers, setFacilityUsers] = useState$1d([]);
-  const [showMaintenanceSchedule, setShowMaintenanceSchedule] = useState$1d(false);
-  const [maintenanceSchedule, setMaintenanceSchedule] = useState$1d(null);
-  useEffect$1a(() => {
+  const [canSave, setCanSave] = useState$1g(false);
+  const [orgUnitsByLevel, setOrgUnitsByLevel] = useState$1g({});
+  const [facilityUsers, setFacilityUsers] = useState$1g([]);
+  const [showMaintenanceSchedule, setShowMaintenanceSchedule] = useState$1g(false);
+  const [maintenanceSchedule, setMaintenanceSchedule] = useState$1g(null);
+  useEffect$1d(() => {
     const loadOrgUnitGroupFields = async () => {
       try {
         const ds = await LocalForageServiceInstance.getItem(
@@ -26633,7 +26830,7 @@ function ConfigurableForm({
     };
     loadOrgUnitGroupFields();
   }, [programId]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     const load = async () => {
       try {
         const res = await getUsersForAssignment();
@@ -26643,13 +26840,13 @@ function ConfigurableForm({
     };
     load();
   }, [programId]);
-  const [wslConfig, setWslConfig] = useState$1d(null);
-  const [componentInputs, setComponentInputs] = useState$1d({});
+  const [wslConfig, setWslConfig] = useState$1g(null);
+  const [componentInputs, setComponentInputs] = useState$1g({});
   const { showPopover, setShowPopover } = usePopoverState();
   const { setDateRangePopover } = useDateRangePopover();
   const { imageUrls, setImageUrls, imageLoading, setImageLoading } = useImageState();
   const { isMobile } = useViewport();
-  const [previewModal, setPreviewModal] = useState$1d({
+  const [previewModal, setPreviewModal] = useState$1g({
     isOpen: false,
     fileId: null,
     fileName: null,
@@ -26686,8 +26883,8 @@ function ConfigurableForm({
   );
   const { getOptions: getFilteredOptions } = useFilteredOptionSet(programId);
   const sectionVisibilityRules = useSectionVisibilityConfig(programId);
-  const { programs } = useContext$F(MEMISContext.ProgramContext);
-  const programObj = useMemo$H(() => {
+  const { programs } = useContext$G(MEMISContext.ProgramContext);
+  const programObj = useMemo$I(() => {
     if (!programId) return null;
     const list = Array.isArray(programs) ? programs : programs?.programs || [];
     return list.find((p) => p?.id === programId) || null;
@@ -26793,7 +26990,8 @@ function ConfigurableForm({
     programKey,
     selectedStageId,
     stageObj,
-    nativeRequiredById
+    nativeRequiredById,
+    maintenanceType: pM ?? null
   });
   const {
     wardsField,
@@ -26974,7 +27172,7 @@ function ConfigurableForm({
       return "";
     }
   };
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     try {
       const stored = sessionStorage.getItem(
         "preventiveMaintenanceSchedule"
@@ -28091,7 +28289,7 @@ function ConfigurableForm({
     isLast: isFinalStep,
     dataStore: dataStoreData
   });
-  useMemo$H(
+  useMemo$I(
     () => sections?.map((s) => s.id).join(","),
     [sections]
   );
@@ -28128,7 +28326,7 @@ function ConfigurableForm({
       console.log({ error });
     }
   };
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     let cancelled = false;
     const fetchWslConfig = async () => {
       try {
@@ -28153,7 +28351,7 @@ function ConfigurableForm({
       cancelled = true;
     };
   }, [programId, selectedStage]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     const loadTaskPrefill = async () => {
       const taskId = queryParams.get("taskId");
       if (!taskId) return;
@@ -28203,7 +28401,7 @@ function ConfigurableForm({
     loadTaskPrefill();
     prefillWard();
   }, [programObj]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     if (!wardData?.use || !wardData?.field) return;
     const targetId = wardData.field;
     setFormData((prev) => {
@@ -28216,7 +28414,7 @@ function ConfigurableForm({
       };
     });
   }, [wardData, setFormData]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     let mounted = true;
     const loadFutureDateConfig = async () => {
       const dataStore2 = await LocalForageServiceInstance.getItem(
@@ -28231,7 +28429,7 @@ function ConfigurableForm({
       mounted = false;
     };
   }, [programObj, sectionsList]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     let mounted = true;
     const loadFutureDateConfig = async () => {
       const dataStore2 = await LocalForageServiceInstance.getItem(
@@ -28255,7 +28453,7 @@ function ConfigurableForm({
     stageObj,
     activeSection
   ]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     let cancelled = false;
     const loadFutureDateConfig = async () => {
       try {
@@ -28288,7 +28486,7 @@ function ConfigurableForm({
       cancelled = true;
     };
   }, [programId, selectedStage, formData]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     let mounted = true;
     if (mounted) {
       const config = dataStoreData?.reportGenerationDatePrefill?.configurations;
@@ -28307,7 +28505,7 @@ function ConfigurableForm({
       mounted = false;
     };
   }, [dataStoreData, programId]);
-  const isInitiallyLoading = useMemo$H(
+  const isInitiallyLoading = useMemo$I(
     () => formLoading || autoFillFacilityLoading,
     [formLoading, autoFillFacilityLoading]
   );
@@ -28333,7 +28531,7 @@ function ConfigurableForm({
     const selectedSection = result?.sections?.find((s) => s.id === actSect);
     setCanSave(selectedSection?.canSave ?? false);
   };
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     if (!workflow) return;
     const wf = workflow?.workflows?.find((e) => e.value === pM);
     const w = wf?.firstStage;
@@ -28343,7 +28541,7 @@ function ConfigurableForm({
       getDe(j);
     }
   }, [workflow, pM]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     const loadUser = async () => {
       const us = await LocalForageServiceInstance.getItem("userRes", "user");
       const { userShowOrgUnit } = await LocalForageServiceInstance.getItem(
@@ -28368,7 +28566,7 @@ function ConfigurableForm({
     };
     loadUser();
   }, [user, selectedOrganisationUnit]);
-  useEffect$1a(() => {
+  useEffect$1d(() => {
     if (activeSection?.id) {
       getActiveSectionCanSave(activeSection?.id, programId);
     }
@@ -31721,8 +31919,8 @@ async function resolveEquipmentStateMaintenance(
             orgUnit: resolvedOrgUnit,
             attributes: [
               {
-                attribute: entry.assignTo,
-                value: state,
+                attribute: entry.equipState,
+                value: entry?.equipStateValue,
               },
               {
                 attribute: entry.equipStatusId,
@@ -32182,7 +32380,6 @@ async function programWithRegistrationEvent(
 
       // Create new event
       let buildMaintenanceSchedulePayload = null;
-      console.log({ programStage, sectionData });
 
       if (programStage === "VlwQGgBvd9i" && sectionData === "EAfmOCCCBwY") {
         buildMaintenanceSchedulePayload = ({
@@ -32253,7 +32450,6 @@ async function programWithRegistrationEvent(
           });
         payload = schedulePayload;
       } else {
-
         payload = {
           events: [{
             enrollment: equipmentDetails?.data?.enrollments?.[0]?.enrollment,
@@ -32348,8 +32544,6 @@ async function programWithRegistrationEvent(
       }
     }
     if (programStage === "VlwQGgBvd9i" && sectionData === "EAfmOCCCBwY") {
-      console.log({ programStage, sectionData });
-
       sessionStorage.removeItem("preventiveMaintenanceSchedule");
     }
     return response;
@@ -32365,8 +32559,8 @@ const CreateDataItemsController = {
   programWithRegistrationEvent,
 };
 
-const React$R = await importShared('react');
-const {useContext: useContext$E,useEffect: useEffect$19,useMemo: useMemo$G,useState: useState$1c} = React$R;
+const React$T = await importShared('react');
+const {useContext: useContext$F,useEffect: useEffect$1c,useMemo: useMemo$H,useState: useState$1f} = React$T;
 const A$9 = (x) => Array.isArray(x) ? x : [];
 function MultiEntryForm({
   dataElements = null,
@@ -32376,19 +32570,19 @@ function MultiEntryForm({
   worklow,
   onClose
 }) {
-  const [numEntries, setNumEntries] = useState$1c(2);
-  const [step, setStep] = useState$1c("count");
-  const [commonData, setCommonData] = useState$1c({});
-  const [entries, setEntries] = useState$1c([]);
-  const [loading, setLoading] = useState$1c(false);
-  const [selectedCommonFields, setSelectedCommonFields] = useState$1c([]);
-  const [showPopover, setShowPopover] = useState$1c(false);
-  const [imageUrls, setImageUrls] = useState$1c({});
-  const [imageLoading, setImageLoading] = useState$1c({});
-  const [componentInputs, setComponentInputs] = useState$1c({});
+  const [numEntries, setNumEntries] = useState$1f(2);
+  const [step, setStep] = useState$1f("count");
+  const [commonData, setCommonData] = useState$1f({});
+  const [entries, setEntries] = useState$1f([]);
+  const [loading, setLoading] = useState$1f(false);
+  const [selectedCommonFields, setSelectedCommonFields] = useState$1f([]);
+  const [showPopover, setShowPopover] = useState$1f(false);
+  const [imageUrls, setImageUrls] = useState$1f({});
+  const [imageLoading, setImageLoading] = useState$1f({});
+  const [componentInputs, setComponentInputs] = useState$1f({});
   const navigate = useNavigate();
-  const { userOrganisationUnits } = useContext$E(MEMISContext.UserContext);
-  const { user } = useContext$E(MEMISContext.UserRolesContext);
+  const { userOrganisationUnits } = useContext$F(MEMISContext.UserContext);
+  const { user } = useContext$F(MEMISContext.UserRolesContext);
   const {
     sparePartsField,
     quantityPerPartField,
@@ -32409,11 +32603,11 @@ function MultiEntryForm({
     stageObj: null,
     nativeRequiredById
   });
-  const [skipLogicMap, setSkipLogicMap] = useState$1c({});
-  const [defaultHiddenFields, setDefaultHiddenFields] = useState$1c(/* @__PURE__ */ new Set());
-  const [linkedFieldGroups, setLinkedFieldGroups] = useState$1c([]);
-  const [otherFieldMappings, setOtherFieldMappings] = useState$1c([]);
-  useEffect$19(() => {
+  const [skipLogicMap, setSkipLogicMap] = useState$1f({});
+  const [defaultHiddenFields, setDefaultHiddenFields] = useState$1f(/* @__PURE__ */ new Set());
+  const [linkedFieldGroups, setLinkedFieldGroups] = useState$1f([]);
+  const [otherFieldMappings, setOtherFieldMappings] = useState$1f([]);
+  useEffect$1c(() => {
     if (!program?.id) return;
     getSkipLogicConfig(program.id).then((cfg) => {
       if (cfg) {
@@ -32505,7 +32699,7 @@ function MultiEntryForm({
     if (partners.length === 0) return null;
     return `linked with: ${partners.join(", ")}`;
   };
-  const commonFields = useMemo$G(() => {
+  const commonFields = useMemo$H(() => {
     if (!dataElements) return [];
     const program2 = dataElements?.program;
     if (!program2) return [];
@@ -32514,7 +32708,7 @@ function MultiEntryForm({
     }
     return [];
   }, [dataElements]);
-  const entryFields = useMemo$G(() => {
+  const entryFields = useMemo$H(() => {
     if (!commonFields?.length) return [];
     return commonFields.filter((f) => !selectedCommonFields.includes(f.id));
   }, [commonFields, selectedCommonFields]);
@@ -33317,7 +33511,7 @@ const calculateDeregistrationAutofill = async (teiAttributes, isolationDate = nu
     return autofillValues;
 };
 
-const {useState: useState$1b,useEffect: useEffect$18,useContext: useContext$D,useMemo: useMemo$F,useRef: useRef$l} = await importShared('react');
+const {useState: useState$1e,useEffect: useEffect$1b,useContext: useContext$E,useMemo: useMemo$G,useRef: useRef$l} = await importShared('react');
 
 /**
  * Hook to automatically fill facility/org unit based on DataStore configuration
@@ -33334,27 +33528,27 @@ function useFacilityAutoFill(
   isEdit,
 ) {
   const location = useLocation();
-  const { userOrganisationUnits } = useContext$D(MEMISContext.UserContext);
-  const { user } = useContext$D(MEMISContext.UserRolesContext) || {};
+  const { userOrganisationUnits } = useContext$E(MEMISContext.UserContext);
+  const { user } = useContext$E(MEMISContext.UserRolesContext) || {};
 
-  const [autoFilledOrgUnit, setAutoFilledOrgUnit] = useState$1b(null);
-  const [loading, setLoading] = useState$1b(false);
+  const [autoFilledOrgUnit, setAutoFilledOrgUnit] = useState$1e(null);
+  const [loading, setLoading] = useState$1e(false);
 
   // Track if we've already loaded to prevent re-fetching
   const hasLoadedRef = useRef$l(false);
   const configCacheRef = useRef$l(null);
 
   // Stable reference to user org units
-  useMemo$F(() => {
+  useMemo$G(() => {
     return JSON.stringify(userOrganisationUnits?.map((ou) => ou.id) || []);
   }, [userOrganisationUnits]);
 
   // Stable reference to user info
-  useMemo$F(() => {
+  useMemo$G(() => {
     return user?.id || "";
   }, [user?.id]);
 
-  useEffect$18(() => {
+  useEffect$1b(() => {
     // Skip if we're in edit mode
     if (isEdit) {
       setAutoFilledOrgUnit(null);
@@ -34283,7 +34477,7 @@ const generateUniquePamAssetNumber = async ({
   throw new Error("PAM_GENERATION_EXHAUSTED");
 };
 
-const {useContext: useContext$C,useEffect: useEffect$17,useState: useState$1a,useMemo: useMemo$E,useRef: useRef$k} = await importShared('react');
+const {useContext: useContext$D,useEffect: useEffect$1a,useState: useState$1d,useMemo: useMemo$F,useRef: useRef$k} = await importShared('react');
 const A$8 = (x) => Array.isArray(x) ? x : [];
 function collectBundleUids(value, seen = /* @__PURE__ */ new Set()) {
   if (!value || typeof value !== "object") return [];
@@ -34326,40 +34520,40 @@ function FormComponent({
   editData,
   onSaveSuccess
 }) {
-  const [isMultiple, setIsMultiple] = useState$1a(false);
+  const [isMultiple, setIsMultiple] = useState$1d(false);
   const location = useLocation();
   const queryParams = new URLSearchParams(location.search);
-  const [query, setQuery] = useState$1a(queryParams.get("query") || "");
-  const [formData, setFormData] = useState$1a({});
-  const [maintainanceTye, setMaintenancetype] = useState$1a();
-  const [currentSection, setCurrentSection] = useState$1a(0);
-  const [fieldMultiText, setFieldMultiText] = useState$1a([]);
-  const [lockedFields, setLockedFields] = useState$1a(/* @__PURE__ */ new Set());
-  const [pM, setPM] = useState$1a();
-  const [ranKey, setKey] = useState$1a(
+  const [query, setQuery] = useState$1d(queryParams.get("query") || "");
+  const [formData, setFormData] = useState$1d({});
+  const [maintainanceTye, setMaintenancetype] = useState$1d();
+  const [currentSection, setCurrentSection] = useState$1d(0);
+  const [fieldMultiText, setFieldMultiText] = useState$1d([]);
+  const [lockedFields, setLockedFields] = useState$1d(/* @__PURE__ */ new Set());
+  const [pM, setPM] = useState$1d();
+  const [ranKey, setKey] = useState$1d(
     Math.random().toString(36).substring(2, 10).toUpperCase()
   );
-  const [triggerAt, setTriggerAt] = useState$1a(queryParams.get("triggerAt"));
-  const [sectionIdData, setSectionIdData] = useState$1a(queryParams.get("sectionId"));
-  const [loading, setLoading] = useState$1a(false);
-  const [eventDate, setEventDate] = useState$1a((/* @__PURE__ */ new Date()).toISOString());
+  const [triggerAt, setTriggerAt] = useState$1d(queryParams.get("triggerAt"));
+  const [sectionIdData, setSectionIdData] = useState$1d(queryParams.get("sectionId"));
+  const [loading, setLoading] = useState$1d(false);
+  const [eventDate, setEventDate] = useState$1d((/* @__PURE__ */ new Date()).toISOString());
   const navigate = useNavigate();
-  const { user } = useContext$C(MEMISContext.UserRolesContext);
-  const [pgRules, setRule] = useState$1a([]);
-  const [selectedOrganisationUnit, setSelectedOrganisationUnit] = useState$1a(null);
-  const [equip, setEquipment] = useState$1a();
-  const [enrollmentDate, setEnrollmentDate] = useState$1a(
+  const { user } = useContext$D(MEMISContext.UserRolesContext);
+  const [pgRules, setRule] = useState$1d([]);
+  const [selectedOrganisationUnit, setSelectedOrganisationUnit] = useState$1d(null);
+  const [equip, setEquipment] = useState$1d();
+  const [enrollmentDate, setEnrollmentDate] = useState$1d(
     editData?.enrollmentDate || Date.now()
   );
-  const [incidentDate, setIncidentDate] = useState$1a(
+  const [incidentDate, setIncidentDate] = useState$1d(
     editData?.incidentDate || Date.now()
   );
-  const [entityId, setEntityId] = useState$1a(
+  const [entityId, setEntityId] = useState$1d(
     editData?.trackedEntity || editData?.id || null
   );
-  const [ackModalOpen, setAckModalOpen] = useState$1a(false);
+  const [ackModalOpen, setAckModalOpen] = useState$1d(false);
   const autoFillFacilityAppliedRef = useRef$k(false);
-  const isEditMode = useMemo$E(() => {
+  const isEditMode = useMemo$F(() => {
     return query === "edit" || !!editData;
   }, [query, editData]);
   const { autoFilledOrgUnit, loading: autoFillLoading } = useFacilityAutoFill(
@@ -34409,7 +34603,7 @@ function FormComponent({
       console.log("Failed to fetch deregistration autofill rules:", error);
     }
   };
-  useEffect$17(() => {
+  useEffect$1a(() => {
     if (autoFillFacilityAppliedRef.current) return;
     if (isEditMode) return;
     if (!autoFilledOrgUnit) return;
@@ -34417,7 +34611,7 @@ function FormComponent({
     if (autoFillLoading) return;
     autoFillFacilityAppliedRef.current = true;
   }, [autoFilledOrgUnit, autoFillLoading, isEditMode]);
-  useEffect$17(() => {
+  useEffect$1a(() => {
     autoFillFacilityAppliedRef.current = false;
     getRules();
   }, [program?.id]);
@@ -34476,7 +34670,7 @@ function FormComponent({
       console.log("Failed to fetch warrant data:", err);
     }
   };
-  useEffect$17(() => {
+  useEffect$1a(() => {
     getRules();
     const q = queryParams.get("triggerAt");
     if (q === "Corrective Maintenance") {
@@ -34548,7 +34742,7 @@ function FormComponent({
     if (v instanceof File) return false;
     return v == null || typeof v === "string" && v.trim() === "";
   };
-  const requiredTrackerAttrIds = useMemo$E(() => {
+  const requiredTrackerAttrIds = useMemo$F(() => {
     if (!program) return [];
     const progReq = program?.programTrackedEntityAttributes?.filter((ptea) => ptea?.mandatory)?.map(
       (ptea) => ptea?.trackedEntityAttribute?.id || ptea?.trackedEntityAttribute
@@ -34558,7 +34752,7 @@ function FormComponent({
     ) || [];
     return Array.from(/* @__PURE__ */ new Set([...progReq || [], ...tetReq || []]));
   }, [program]);
-  const requiredTrackerAttrNames = useMemo$E(() => {
+  const requiredTrackerAttrNames = useMemo$F(() => {
     if (!program) return {};
     const map = {};
     (program?.programTrackedEntityAttributes || []).forEach((ptea) => {
@@ -34958,7 +35152,7 @@ function FormComponent({
     onClose?.();
     navigate(window.location.pathname, { replace: true });
   };
-  useEffect$17(() => {
+  useEffect$1a(() => {
     if (editData && Object.keys(editData).length > 0 && program) {
       setQuery("edit");
       const getFieldMetadata = (fieldId) => {
@@ -35061,7 +35255,7 @@ function FormComponent({
     const name = await resolveEquipmentName(id);
     setEquipment(name);
   };
-  useEffect$17(() => {
+  useEffect$1a(() => {
     const queryParams2 = new URLSearchParams(location.search);
     const equipmentId = trackedEntity || queryParams2.get("equipmentId");
     getEquip(equipmentId);
@@ -35107,7 +35301,7 @@ function FormComponent({
       fetchEquipmentDataAndPrefill();
     }
   }, [selectedStage, trackedEntity, program, editData, user, location.search]);
-  useEffect$17(() => {
+  useEffect$1a(() => {
     const queryId = queryParams.get("q");
     if (queryId === "add") {
       const taskId = queryParams.get("taskId");
@@ -35137,7 +35331,7 @@ function FormComponent({
       getEquipmentAddParam();
     }
   }, [program, user, location.search]);
-  useEffect$17(() => {
+  useEffect$1a(() => {
   }, [location]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(IonPage, { children: [
     !ackModalOpen && /* @__PURE__ */ jsxRuntimeExports.jsxs(IonContent, { className: "ion-padding", fullscreen: true, children: [
@@ -35677,12 +35871,13 @@ const dateTime = {
     FORMAT_PRESETS,
 };
 
-const {useState: useState$19,useMemo: useMemo$D,useEffect: useEffect$16} = await importShared('react');
+const {useState: useState$1c,useMemo: useMemo$E,useEffect: useEffect$19} = await importShared('react');
 const DataTable = ({
   columns,
   rows,
   rowClick,
   onOpenRowActions,
+  onEditRow,
   loading = false,
   page = 1,
   pageCount = 1,
@@ -35704,16 +35899,16 @@ const DataTable = ({
   priorities,
   approvalStatusColors
 }) => {
-  const [localSortKey, setLocalSortKey] = useState$19("");
-  const [localSortOrder, setLocalSortOrder] = useState$19("asc");
-  const [isMobile, setIsMobile] = useState$19(() => {
+  const [localSortKey, setLocalSortKey] = useState$1c("");
+  const [localSortOrder, setLocalSortOrder] = useState$1c("asc");
+  const [isMobile, setIsMobile] = useState$1c(() => {
     if (typeof window !== "undefined") {
       return window.innerWidth < 768;
     }
     return false;
   });
-  const [resolvedRows, setResolvedRows] = useState$19(rows);
-  const correctedColumns = useMemo$D(() => {
+  const [resolvedRows, setResolvedRows] = useState$1c(rows);
+  const correctedColumns = useMemo$E(() => {
     if (!Array.isArray(columns)) return [];
     const keyCorrections = {
       // Transfer Type
@@ -35738,13 +35933,13 @@ const DataTable = ({
       return correctedKey !== col.key ? { ...col, key: correctedKey } : col;
     });
   }, [columns]);
-  useEffect$16(() => {
+  useEffect$19(() => {
     const checkMobile = () => setIsMobile(window.innerWidth < 768);
     checkMobile();
     window.addEventListener("resize", checkMobile);
     return () => window.removeEventListener("resize", checkMobile);
   }, []);
-  useEffect$16(() => {
+  useEffect$19(() => {
     let mounted = true;
     (async () => {
       try {
@@ -35776,7 +35971,7 @@ const DataTable = ({
       setLocalSortOrder(newOrder);
     }
   };
-  const sortedRows = useMemo$D(() => {
+  const sortedRows = useMemo$E(() => {
     if (!clientSideSort || !localSortKey) return resolvedRows;
     return [...resolvedRows].sort((a, b) => {
       const aVal = a[localSortKey];
@@ -35807,7 +36002,11 @@ const DataTable = ({
   const handleDotsClick = (e, row) => {
     e.preventDefault?.();
     e.stopPropagation?.();
-    onOpenRowActions?.(row);
+    if (onEditRow) {
+      onEditRow(row);
+    } else {
+      onOpenRowActions?.(row);
+    }
   };
   const handleRowClick = (item) => {
     if (selectable) handleSelectRow(item, !selectedIds.has(getRowId(item)));
@@ -36024,10 +36223,10 @@ const DataTable = ({
                             {
                               fill: "clear",
                               size: "small",
-                              "aria-label": "Row actions",
+                              "aria-label": onEditRow ? "Update record" : "Row actions",
                               onClick: (e) => handleDotsClick(e, item),
                               style: { minWidth: 32, margin: 0 },
-                              children: /* @__PURE__ */ jsxRuntimeExports.jsx(IonIcon, { icon: ellipsisVertical, slot: "icon-only" })
+                              children: /* @__PURE__ */ jsxRuntimeExports.jsx(IonIcon, { icon: onEditRow ? createOutline : ellipsisVertical, slot: "icon-only" })
                             }
                           )
                         ]
@@ -36350,10 +36549,10 @@ const DataTable = ({
                         {
                           fill: "clear",
                           size: "small",
-                          "aria-label": "Row actions",
+                          "aria-label": onEditRow ? "Update record" : "Row actions",
                           onClick: (e) => handleDotsClick(e, item),
                           style: { minWidth: 32 },
-                          children: /* @__PURE__ */ jsxRuntimeExports.jsx(IonIcon, { icon: ellipsisVertical, slot: "icon-only" })
+                          children: /* @__PURE__ */ jsxRuntimeExports.jsx(IonIcon, { icon: onEditRow ? createOutline : ellipsisVertical, slot: "icon-only" })
                         }
                       )
                     }
@@ -36446,33 +36645,33 @@ const DataTable = ({
   ] });
 };
 
-const React$Q = await importShared('react');
-const {useCallback: useCallback$o,useContext: useContext$B,useEffect: useEffect$15,useRef: useRef$j,useState: useState$18} = React$Q;
+const React$S = await importShared('react');
+const {useCallback: useCallback$o,useContext: useContext$C,useEffect: useEffect$18,useRef: useRef$j,useState: useState$1b} = React$S;
 function Event({ id }) {
-  const { eventsList, reload, isLoading, columns, pagination } = useContext$B(
+  const { eventsList, reload, isLoading, columns, pagination } = useContext$C(
     MEMISContext.EventsContext
   );
-  const { user } = useContext$B(MEMISContext.UserRolesContext) || {};
+  const { user } = useContext$C(MEMISContext.UserRolesContext) || {};
   const navigate = useNavigate();
-  const [rows, setRows] = useState$18([]);
-  const [searchValue, setSearchValue] = useState$18("");
-  const [search, setSearch] = useState$18("");
-  const [organisationUnits, setOrganisationUnits] = useState$18([]);
-  const [selectedLocation, setSelectedLocation] = useState$18("");
-  const [optionFilters, setOptionFilters] = useState$18([]);
-  const [showSearchField, setShowSearchField] = useState$18(false);
-  const [optionSets, setOptionSets] = useState$18([]);
-  const [filterType, setFilterType] = useState$18([]);
-  const [filterValue, setFilterValue] = useState$18([]);
-  const [filterOpen, setFilterOpen] = useState$18(false);
-  const [filterValueOpen, setFilterValueOpen] = useState$18(null);
-  const [activePicker, setActivePicker] = useState$18(null);
+  const [rows, setRows] = useState$1b([]);
+  const [searchValue, setSearchValue] = useState$1b("");
+  const [search, setSearch] = useState$1b("");
+  const [organisationUnits, setOrganisationUnits] = useState$1b([]);
+  const [selectedLocation, setSelectedLocation] = useState$1b("");
+  const [optionFilters, setOptionFilters] = useState$1b([]);
+  const [showSearchField, setShowSearchField] = useState$1b(false);
+  const [optionSets, setOptionSets] = useState$1b([]);
+  const [filterType, setFilterType] = useState$1b([]);
+  const [filterValue, setFilterValue] = useState$1b([]);
+  const [filterOpen, setFilterOpen] = useState$1b(false);
+  const [filterValueOpen, setFilterValueOpen] = useState$1b(null);
+  const [activePicker, setActivePicker] = useState$1b(null);
   const locationRef = useRef$j("");
   const filterValueRef = useRef$j([]);
   const filterTypesRef = useRef$j([]);
   const optionFiltersRef = useRef$j([]);
   const runQueryRef = useRef$j(null);
-  useEffect$15(() => {
+  useEffect$18(() => {
     filterValueRef.current = filterValue;
     filterTypesRef.current = filterType;
     optionFiltersRef.current = optionFilters;
@@ -36495,10 +36694,10 @@ function Event({ id }) {
     },
     [id, reload, buildOptions]
   );
-  useEffect$15(() => {
+  useEffect$18(() => {
     runQueryRef.current = runQuery;
   }, [runQuery]);
-  useEffect$15(() => {
+  useEffect$18(() => {
     const load = async () => {
       try {
         const orgs = await LocalForageServiceInstance.getItem(
@@ -36514,7 +36713,7 @@ function Event({ id }) {
     load();
   }, []);
   const userIdRef = useRef$j(null);
-  useEffect$15(() => {
+  useEffect$18(() => {
     if (!user?.userRoles?.length) return;
     const userId = user?.id || user?.username || JSON.stringify(user?.userRoles?.map((r) => r.id).sort());
     if (userIdRef.current === userId) return;
@@ -36542,7 +36741,7 @@ function Event({ id }) {
     };
     resolveLocation();
   }, [id, user]);
-  useEffect$15(() => {
+  useEffect$18(() => {
     const load = async () => {
       const dataStore = await LocalForageServiceInstance.getItem(
         "dataStore",
@@ -36561,13 +36760,13 @@ function Event({ id }) {
     };
     load();
   }, [id]);
-  useEffect$15(() => {
+  useEffect$18(() => {
     if (id && selectedLocation) runQueryRef.current?.();
   }, [id]);
-  useEffect$15(() => {
+  useEffect$18(() => {
     setRows(eventsList || []);
   }, [eventsList]);
-  useEffect$15(() => {
+  useEffect$18(() => {
     const timer = setTimeout(() => {
       if (id && searchValue.trim() !== search.trim()) {
         const trimmed = searchValue.trim();
@@ -36578,14 +36777,14 @@ function Event({ id }) {
     }, 400);
     return () => clearTimeout(timer);
   }, [searchValue, id, search]);
-  const [isSearching, setIsSearching] = useState$18(false);
-  useEffect$15(() => {
+  const [isSearching, setIsSearching] = useState$1b(false);
+  useEffect$18(() => {
     if (id && search.trim()) {
       setIsSearching(true);
       runQueryRef.current?.();
     }
   }, [search, id]);
-  useEffect$15(() => {
+  useEffect$18(() => {
     if (!isLoading) {
       setIsSearching(false);
     }
@@ -36631,7 +36830,7 @@ function Event({ id }) {
     });
     setFilterOpen(false);
   };
-  useEffect$15(() => {
+  useEffect$18(() => {
     const handleClick = (e) => {
       const path = e.composedPath?.() || [];
       for (let el of path) {
@@ -36905,6 +37104,83 @@ const isInventoryNavigationContext = (menuItems = [], currentId = "") => {
   const byBase = list.find((item) => baseId(item?.id) === currentBase);
   return isInventoryNavigationItem(byBase);
 };
+
+const {useEffect: useEffect$17,useState: useState$1a,useContext: useContext$B,useMemo: useMemo$D} = await importShared('react');
+
+/**
+ * Determines whether the current user can update rows inline on a listing page
+ * for the given program.
+ *
+ * Reads the `listingUpdateConfig` datastore key, shape:
+ *   { configurations: [{ programId, enabled, roles: [{ userRoleId }] }] }
+ *
+ * Returns `true` only when:
+ *   - a configuration entry exists for the programId
+ *   - `enabled` is true on that entry
+ *   - the current user holds at least one of the listed role IDs
+ *
+ * @param {string} programId - DHIS2 program UID
+ * @returns {{ canUpdate: boolean, loading: boolean }}
+ */
+function useListingUpdateConfig(programId) {
+  const { user } = useContext$B(MEMISContext.UserRolesContext) || {};
+  const [config, setConfig] = useState$1a(null);
+  const [loading, setLoading] = useState$1a(true);
+
+  // Reload when external settings change (e.g. settings page saves)
+  useEffect$17(() => {
+    const onUpdate = () => {
+      setLoading(true);
+      LocalForageServiceInstance.getItem("dataStore", "dataStore")
+        .then((ds) => setConfig(ds?.listingUpdateConfig ?? null))
+        .catch(() => setConfig(null))
+        .finally(() => setLoading(false));
+    };
+
+    window.addEventListener("memis:listingUpdateConfig:updated", onUpdate);
+    return () =>
+      window.removeEventListener("memis:listingUpdateConfig:updated", onUpdate);
+  }, []);
+
+  // Initial load
+  useEffect$17(() => {
+    let mounted = true;
+    setLoading(true);
+
+    (async () => {
+      try {
+        const ds = await LocalForageServiceInstance.getItem(
+          "dataStore",
+          "dataStore",
+        );
+        if (mounted) setConfig(ds?.listingUpdateConfig ?? null);
+      } catch {
+        if (mounted) setConfig(null);
+      } finally {
+        if (mounted) setLoading(false);
+      }
+    })();
+
+    return () => {
+      mounted = false;
+    };
+  }, [programId]);
+
+  const canUpdate = useMemo$D(() => {
+    if (!programId || !config || !user) return false;
+
+    const entry = (config.configurations || []).find(
+      (c) => c.programId === programId,
+    );
+
+    if (!entry || !entry.enabled) return false;
+
+    const userRoleIds = new Set((user.userRoles || []).map((r) => r.id));
+    return (entry.roles || []).some((r) => userRoleIds.has(r.userRoleId));
+  }, [config, programId, user]);
+
+  return { canUpdate, loading };
+}
 
 var Html5QrcodeSupportedFormats;
 (function (Html5QrcodeSupportedFormats) {
@@ -63023,9 +63299,9 @@ class CapacitorBarcodeScanner {
     }
 }
 
-const React$P = await importShared('react');
-const {useEffect: useEffect$14,useContext: useContext$A,useState: useState$17,useCallback: useCallback$n} = React$P;
-const Tracker = ({ id }) => {
+const React$R = await importShared('react');
+const {useEffect: useEffect$16,useContext: useContext$A,useState: useState$19,useCallback: useCallback$n} = React$R;
+const Tracker = ({ id, onEdit }) => {
   const {
     equipmentList,
     reload,
@@ -63037,37 +63313,38 @@ const Tracker = ({ id }) => {
   const { user } = useContext$A(MEMISContext.UserRolesContext) || {};
   const location = useLocation();
   const navigate = useNavigate();
-  const [rows, setRows] = useState$17([]);
-  const [search, setSearch] = useState$17("");
-  const [searchValue, setSearchValue] = useState$17("");
-  const [organisationUnits, setOrganisationUnits] = useState$17([]);
-  const [equipmentNamesOptions, setEquipmentNamesOptions] = useState$17([]);
-  const [selectedLocation, setSelectedLocation] = useState$17("");
-  const [optionFilters, setOptionFilters] = useState$17([]);
-  const [searchFilter, setSearchFilter] = useState$17(null);
-  const [filterType, setFilterType] = useState$17("");
-  const [filterValue, setFilterValue] = useState$17("");
-  const [appliedFilter, setAppliedFilter] = useState$17({
+  const { canUpdate } = useListingUpdateConfig(id);
+  const [rows, setRows] = useState$19([]);
+  const [search, setSearch] = useState$19("");
+  const [searchValue, setSearchValue] = useState$19("");
+  const [organisationUnits, setOrganisationUnits] = useState$19([]);
+  const [equipmentNamesOptions, setEquipmentNamesOptions] = useState$19([]);
+  const [selectedLocation, setSelectedLocation] = useState$19("");
+  const [optionFilters, setOptionFilters] = useState$19([]);
+  const [searchFilter, setSearchFilter] = useState$19(null);
+  const [filterType, setFilterType] = useState$19("");
+  const [filterValue, setFilterValue] = useState$19("");
+  const [appliedFilter, setAppliedFilter] = useState$19({
     type: null,
     value: null
   });
-  const [filterOpen, setFilterOpen] = useState$17(false);
-  const filterRef = React$P.useRef({
+  const [filterOpen, setFilterOpen] = useState$19(false);
+  const filterRef = React$R.useRef({
     type: "",
     value: ""
   });
-  const filterByLocationRef = React$P.useRef({
+  const filterByLocationRef = React$R.useRef({
     type: "",
     value: ""
   });
-  const optionFiltersRef = React$P.useRef([]);
-  const searchFiltersRef = React$P.useRef([]);
+  const optionFiltersRef = React$R.useRef([]);
+  const searchFiltersRef = React$R.useRef([]);
   const getEquipmentNamesOptions = useCallback$n(async () => {
     const options = await LocalForageServiceInstance.getItem("optionSets", "metadata");
     const equipmentOptions = options?.find((opt) => opt?.id === "VuKFOqg584G") || [];
     return equipmentOptions?.options || [];
   });
-  useEffect$14(() => {
+  useEffect$16(() => {
     const loadOptions = async () => {
       const options = await getEquipmentNamesOptions();
       setEquipmentNamesOptions(options || []);
@@ -63121,11 +63398,11 @@ const Tracker = ({ id }) => {
     },
     [id, reload, buildOptions]
   );
-  const runQueryRef = React$P.useRef(runQuery);
-  useEffect$14(() => {
+  const runQueryRef = React$R.useRef(runQuery);
+  useEffect$16(() => {
     runQueryRef.current = runQuery;
   }, [runQuery]);
-  useEffect$14(() => {
+  useEffect$16(() => {
     const loadOrgUnits = async () => {
       try {
         const orgUnits = await LocalForageServiceInstance.getItem(
@@ -63141,7 +63418,7 @@ const Tracker = ({ id }) => {
     };
     loadOrgUnits();
   }, []);
-  useEffect$14(() => {
+  useEffect$16(() => {
     if (!organisationUnits.length || !user?.userRoles?.length) return;
     const resolveDefaultLocation = async () => {
       try {
@@ -63172,10 +63449,10 @@ const Tracker = ({ id }) => {
     };
     resolveDefaultLocation();
   }, [organisationUnits, id, user]);
-  useEffect$14(() => {
+  useEffect$16(() => {
     setRows(equipmentList || []);
   }, [equipmentList]);
-  useEffect$14(() => {
+  useEffect$16(() => {
     const timeout = setTimeout(() => {
       if (id && searchValue.trim() !== search.trim()) {
         const trimmed = searchValue.trim();
@@ -63186,14 +63463,14 @@ const Tracker = ({ id }) => {
     }, 400);
     return () => clearTimeout(timeout);
   }, [searchValue, id, search]);
-  const [isSearching, setIsSearching] = useState$17(false);
-  useEffect$14(() => {
+  const [isSearching, setIsSearching] = useState$19(false);
+  useEffect$16(() => {
     if (id && search.trim()) {
       setIsSearching(true);
       runQueryRef.current();
     }
   }, [search, id]);
-  useEffect$14(() => {
+  useEffect$16(() => {
     if (!isLoading) {
       setIsSearching(false);
     }
@@ -63290,7 +63567,7 @@ const Tracker = ({ id }) => {
       console.log("QR Scan failed:", err);
     }
   };
-  useEffect$14(() => {
+  useEffect$16(() => {
     const load = async () => {
       const programAttributesResult = await LocalForageServiceInstance.getItem(
         "dataStore",
@@ -63309,7 +63586,7 @@ const Tracker = ({ id }) => {
     };
     load();
   }, [id]);
-  useEffect$14(() => {
+  useEffect$16(() => {
     optionFiltersRef.current = optionFilters || [];
     searchFiltersRef.current = searchFilter || null;
   }, [optionFilters, searchFilter]);
@@ -63365,7 +63642,8 @@ const Tracker = ({ id }) => {
         rows,
         columns,
         loading: isLoading,
-        rowClick: (row) => navigate(`/memis/program/${id}/${row?.trackedentity}`)
+        rowClick: (row) => navigate(`/memis/program/${id}/${row?.trackedentity}`),
+        onEditRow: canUpdate && onEdit ? (row) => onEdit("edit", row?.trackedentity) : void 0
       }
     ) }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs(
@@ -63468,7 +63746,7 @@ const Tracker = ({ id }) => {
   ] });
 };
 
-const {useEffect: useEffect$13,useRef: useRef$i} = await importShared('react');
+const {useEffect: useEffect$15,useRef: useRef$i} = await importShared('react');
 
 const GeneralCustomModal = ({
   isOpen,
@@ -63484,7 +63762,7 @@ const GeneralCustomModal = ({
   showCloseButton = true,
   onDidDismiss
 }) => {
-  useEffect$13(() => {
+  useEffect$15(() => {
     const handleClick = (e) => {
       const path = e.composedPath?.() || [];
       for (let el of path) {
@@ -63562,8 +63840,8 @@ const GeneralCustomModal = ({
   );
 };
 
-const React$O = await importShared('react');
-const {useState: useState$16,useEffect: useEffect$12,useMemo: useMemo$C,useRef: useRef$h,useCallback: useCallback$m} = React$O;
+const React$Q = await importShared('react');
+const {useState: useState$18,useEffect: useEffect$14,useMemo: useMemo$C,useRef: useRef$h,useCallback: useCallback$m} = React$Q;
 const SearchFilterCard = ({
   children,
   searchText,
@@ -63584,39 +63862,39 @@ const SearchFilterCard = ({
   onScanSearch,
   programId
 }) => {
-  const [popoverEvent, setPopoverEvent] = useState$16(null);
-  const [filterPopoverEvent, setFilterPopoverEvent] = useState$16(null);
-  const [localApproval, setLocalApproval] = useState$16(
+  const [popoverEvent, setPopoverEvent] = useState$18(null);
+  const [filterPopoverEvent, setFilterPopoverEvent] = useState$18(null);
+  const [localApproval, setLocalApproval] = useState$18(
     filterOptions?.approval ?? ""
   );
   const lastExternalApprovalRef = useRef$h(filterOptions?.approval ?? "");
-  const [scanOpen, setScanOpen] = useState$16(false);
-  const [scanError, setScanError] = useState$16("");
+  const [scanOpen, setScanOpen] = useState$18(false);
+  const [scanError, setScanError] = useState$18("");
   const videoRef = useRef$h(null);
   const streamRef = useRef$h(null);
   const rafRef = useRef$h(null);
   const detectorRef = useRef$h(null);
-  const [optionFilters, setOptionFilters] = useState$16([]);
-  const [searchFilter, setSearchFilter] = useState$16(null);
-  const [organisationUnits, setOrganisationUnits] = useState$16([]);
-  const [selectedLocation, setSelectedLocation] = useState$16("");
-  const [filterType, setFilterType] = useState$16("");
-  const [filterValue, setFilterValue] = useState$16("");
-  const [appliedFilter, setAppliedFilter] = useState$16({
+  const [optionFilters, setOptionFilters] = useState$18([]);
+  const [searchFilter, setSearchFilter] = useState$18(null);
+  const [organisationUnits, setOrganisationUnits] = useState$18([]);
+  const [selectedLocation, setSelectedLocation] = useState$18("");
+  const [filterType, setFilterType] = useState$18("");
+  const [filterValue, setFilterValue] = useState$18("");
+  const [appliedFilter, setAppliedFilter] = useState$18({
     type: null,
     value: null
   });
-  const [filterOpen, setFilterOpen] = useState$16(false);
-  const filterRef = React$O.useRef({
+  const [filterOpen, setFilterOpen] = useState$18(false);
+  const filterRef = React$Q.useRef({
     type: "",
     value: ""
   });
-  const filterByLocationRef = React$O.useRef({
+  const filterByLocationRef = React$Q.useRef({
     type: "",
     value: ""
   });
-  const optionFiltersRef = React$O.useRef([]);
-  const searchFiltersRef = React$O.useRef([]);
+  const optionFiltersRef = React$Q.useRef([]);
+  const searchFiltersRef = React$Q.useRef([]);
   const isScanDebug = typeof window !== "undefined" && (window.localStorage?.getItem("memis_qr_scan_debug") === "1" || window.__MEMIS_QR_SCAN_DEBUG__ === true) || false;
   const scanDebug = useCallback$m(
     (...args) => {
@@ -63625,7 +63903,7 @@ const SearchFilterCard = ({
     },
     [isScanDebug]
   );
-  useEffect$12(() => {
+  useEffect$14(() => {
     const onUnhandledRejection = (event) => {
       const reason = String(
         event?.reason?.message || event?.reason || ""
@@ -63659,7 +63937,7 @@ const SearchFilterCard = ({
     const shownWords = labels.slice(0, max).join(", ");
     return `Search by ${shownWords}${labels.length > max ? "..." : ""}`;
   }, [searchPlaceholder, filterColumns]);
-  useEffect$12(() => {
+  useEffect$14(() => {
     const external = filterOptions?.approval ?? "";
     if (lastExternalApprovalRef.current !== external) {
       lastExternalApprovalRef.current = external;
@@ -63697,7 +63975,7 @@ const SearchFilterCard = ({
       setTimeout(finish, 600);
     });
   }, []);
-  useEffect$12(() => {
+  useEffect$14(() => {
     return () => {
       stopScanner();
     };
@@ -63824,7 +64102,7 @@ const SearchFilterCard = ({
     setScanOpen(false);
     stopScanner();
   }, [stopScanner]);
-  useEffect$12(() => {
+  useEffect$14(() => {
     if (!scanOpen) return;
     let cancelled = false;
     const start = async () => {
@@ -63919,7 +64197,7 @@ const SearchFilterCard = ({
   };
   const resetFilters = () => {
   };
-  useEffect$12(() => {
+  useEffect$14(() => {
     const load = async () => {
       const programAttributesResult = await LocalForageServiceInstance.getItem(
         "dataStore",
@@ -63940,7 +64218,7 @@ const SearchFilterCard = ({
     };
     load();
   }, [programId]);
-  useEffect$12(() => {
+  useEffect$14(() => {
     optionFiltersRef.current = optionFilters || [];
     searchFiltersRef.current = searchFilter || null;
   }, [optionFilters, searchFilter]);
@@ -64435,7 +64713,7 @@ const eventSearchFilter = async (programId, data) => {
   return { filter: "&filter=" + filterString };
 };
 
-const {useCallback: useCallback$k,useEffect: useEffect$11,useMemo: useMemo$A,useRef: useRef$g,useState: useState$15} = await importShared('react');
+const {useCallback: useCallback$k,useEffect: useEffect$13,useMemo: useMemo$A,useRef: useRef$g,useState: useState$17} = await importShared('react');
 function ItemSearch({
   programId,
   programStageId,
@@ -64449,15 +64727,15 @@ function ItemSearch({
   onResults,
   onLoadingChange
 }) {
-  const [debounced, setDebounced] = useState$15((searchText || "").trim());
-  const [programType, setProgramType] = useState$15(null);
+  const [debounced, setDebounced] = useState$17((searchText || "").trim());
+  const [programType, setProgramType] = useState$17(null);
   const mountedRef = useRef$g(true);
   const onResultsRef = useRef$g(onResults);
   const onLoadingRef = useRef$g(onLoadingChange);
-  useEffect$11(() => {
+  useEffect$13(() => {
     onResultsRef.current = onResults;
   }, [onResults]);
-  useEffect$11(() => {
+  useEffect$13(() => {
     onLoadingRef.current = onLoadingChange;
   }, [onLoadingChange]);
   const keySet = useMemo$A(
@@ -64483,7 +64761,7 @@ function ItemSearch({
     () => (orgUnits || []).map((o) => o.id).join(","),
     [orgUnits]
   );
-  const [searchSets, setSearchSets] = useState$15({ equipment: [], spare: [] });
+  const [searchSets, setSearchSets] = useState$17({ equipment: [], spare: [] });
   const EQUIP_SET = useMemo$A(() => searchSets?.equipment || [], [searchSets]);
   const SPARE_SET = useMemo$A(() => searchSets?.spare || [], [searchSets]);
   const teiSearch = useTeiSearch(visibleColumns);
@@ -64552,17 +64830,17 @@ function ItemSearch({
     },
     [colKeys]
   );
-  useEffect$11(() => {
+  useEffect$13(() => {
     mountedRef.current = true;
     return () => {
       mountedRef.current = false;
     };
   }, []);
-  useEffect$11(() => {
+  useEffect$13(() => {
     const t = setTimeout(() => setDebounced((searchText || "").trim()), 250);
     return () => clearTimeout(t);
   }, [searchText]);
-  useEffect$11(() => {
+  useEffect$13(() => {
     if (!programId) return;
     const fetchProgramType = async () => {
       try {
@@ -64574,7 +64852,7 @@ function ItemSearch({
     };
     fetchProgramType();
   }, [programId]);
-  useEffect$11(() => {
+  useEffect$13(() => {
     let cancelled = false;
     (async () => {
       const sets = await getSearchAttributeSets(programId);
@@ -64586,7 +64864,7 @@ function ItemSearch({
       cancelled = true;
     };
   }, [programId]);
-  useEffect$11(() => {
+  useEffect$13(() => {
     let cancelled = false;
     const runTei = async () => {
       const attributeUids = pickTeiScope();
@@ -64945,16 +65223,16 @@ const sortRowsByApproval = (rows, approvalFieldKey) => {
   return copy;
 };
 
-const {useEffect: useEffect$10,useState: useState$14} = await importShared('react');
+const {useEffect: useEffect$12,useState: useState$16} = await importShared('react');
 
 function useQrScanEnabled({
   menuItems,
   currentNavigationId,
   scanProgramId,
 }) {
-  const [qrScanEnabled, setQrScanEnabled] = useState$14(false);
+  const [qrScanEnabled, setQrScanEnabled] = useState$16(false);
 
-  useEffect$10(() => {
+  useEffect$12(() => {
     let cancelled = false;
 
     (async () => {
@@ -65060,7 +65338,7 @@ function getBlankPlaceholderForDataElement(dataElements = [], deId) {
   );
 }
 
-const {useCallback: useCallback$j,useContext: useContext$z,useEffect: useEffect$$,useMemo: useMemo$z,useRef: useRef$f,useState: useState$13} = await importShared('react');
+const {useCallback: useCallback$j,useContext: useContext$z,useEffect: useEffect$11,useMemo: useMemo$z,useRef: useRef$f,useState: useState$15} = await importShared('react');
 function StageEvents({
   id,
   programId: programIdProp,
@@ -65072,19 +65350,19 @@ function StageEvents({
   const location = useLocation();
   const { user } = useContext$z(MEMISContext.UserRolesContext);
   const { menuItems } = useContext$z(MEMISContext.MenuContext);
-  const [rows, setRows] = useState$13([]);
-  const [priorities, setPriorities] = useState$13(null);
-  const [loading, setLoading] = useState$13(false);
-  const [loadingColumns, setLoadingColumns] = useState$13(false);
-  const [loadingRows, setLoadingRows] = useState$13(false);
-  const [searchText, setSearchText] = useState$13("");
-  const [rawRows, setRawRows] = useState$13([]);
-  const [filterOptions, setFilterOptions] = useState$13({ approval: null });
-  const [approvalFieldKey, setApprovalFieldKey] = useState$13(null);
-  const [approvalConfig, setApprovalConfig] = useState$13(null);
+  const [rows, setRows] = useState$15([]);
+  const [priorities, setPriorities] = useState$15(null);
+  const [loading, setLoading] = useState$15(false);
+  const [loadingColumns, setLoadingColumns] = useState$15(false);
+  const [loadingRows, setLoadingRows] = useState$15(false);
+  const [searchText, setSearchText] = useState$15("");
+  const [rawRows, setRawRows] = useState$15([]);
+  const [filterOptions, setFilterOptions] = useState$15({ approval: null });
+  const [approvalFieldKey, setApprovalFieldKey] = useState$15(null);
+  const [approvalConfig, setApprovalConfig] = useState$15(null);
   const orgUnitCacheRef = useRef$f(/* @__PURE__ */ new Map());
-  const [allColumnsOrdered, setAllColumnsOrdered] = useState$13([]);
-  const [visibleColumnKeys, setVisibleColumnKeys] = useState$13(/* @__PURE__ */ new Set());
+  const [allColumnsOrdered, setAllColumnsOrdered] = useState$15([]);
+  const [visibleColumnKeys, setVisibleColumnKeys] = useState$15(/* @__PURE__ */ new Set());
   const visibleColumns = useMemo$z(
     () => allColumnsOrdered.filter((c) => visibleColumnKeys.has(c.key)),
     [allColumnsOrdered, visibleColumnKeys]
@@ -65096,12 +65374,12 @@ function StageEvents({
     const shown = labels.slice(0, max).join(", ");
     return `Search by ${shown}${labels.length > max ? "..." : ""}`;
   }, [visibleColumns]);
-  const [selectedRow, setSelectedRow] = useState$13(null);
-  const [selectedRowId, setSelectedRowId] = useState$13(null);
-  const [showActions, setShowActions] = useState$13(false);
-  const [pendingDelete, setPendingDelete] = useState$13(null);
-  const [deletingId, setDeletingId] = useState$13(null);
-  const [fallbackStageId, setFallbackStageId] = useState$13(null);
+  const [selectedRow, setSelectedRow] = useState$15(null);
+  const [selectedRowId, setSelectedRowId] = useState$15(null);
+  const [showActions, setShowActions] = useState$15(false);
+  const [pendingDelete, setPendingDelete] = useState$15(null);
+  const [deletingId, setDeletingId] = useState$15(null);
+  const [fallbackStageId, setFallbackStageId] = useState$15(null);
   const getRowId = (row) => row?.id || row?.event || row?.enrollment || row?.trackedEntity || null;
   const { resolvedProgramId, resolvedStageId } = useMemo$z(() => {
     const match = menuItems?.find((m) => m?.id === (stageIdProp || id)) || null;
@@ -65127,10 +65405,10 @@ function StageEvents({
     if (fallbackStageId) return fallbackStageId;
     return rawStage || null;
   }, [stageIdProp, resolvedStageId, fallbackStageId, effectiveProgramId]);
-  useEffect$$(() => {
+  useEffect$11(() => {
     setFallbackStageId(null);
   }, [effectiveProgramId, stageIdProp, resolvedStageId]);
-  useEffect$$(() => {
+  useEffect$11(() => {
     const needsLookup = !effectiveStageId || effectiveProgramId && effectiveStageId === effectiveProgramId;
     if (!effectiveProgramId || !needsLookup) return;
     (async () => {
@@ -65239,7 +65517,7 @@ function StageEvents({
       setLoadingColumns(false);
     }
   };
-  const [pagination, setPagination] = useState$13({
+  const [pagination, setPagination] = useState$15({
     page: 1,
     pageCount: 1,
     pageSize: 100,
@@ -65466,7 +65744,7 @@ function StageEvents({
     );
     setPriorities(res);
   };
-  useEffect$$(() => {
+  useEffect$11(() => {
     setAllColumnsOrdered([]);
     setVisibleColumnKeys(/* @__PURE__ */ new Set());
     setRawRows([]);
@@ -65487,7 +65765,7 @@ function StageEvents({
       setPagination((prev) => ({ ...prev, page: 1 }));
     }
   }, [user, effectiveProgramId, effectiveStageId, location.pathname]);
-  useEffect$$(() => {
+  useEffect$11(() => {
     const filtered = filterRowsByApproval(
       rawRows,
       filterOptions.approval,
@@ -65500,7 +65778,7 @@ function StageEvents({
     const v = value || null;
     setFilterOptions((prev) => ({ ...prev, approval: v }));
   };
-  useEffect$$(() => {
+  useEffect$11(() => {
     if (!effectiveProgramId || !effectiveStageId || !user?.organisationUnits || allColumnsOrdered.length === 0)
       return;
     if ((searchText ?? "").trim().length < 2) {
@@ -65637,7 +65915,7 @@ function StageEvents({
   ] });
 }
 
-const {useCallback: useCallback$i,useContext: useContext$y,useEffect: useEffect$_,useMemo: useMemo$y,useRef: useRef$e,useState: useState$12} = await importShared('react');
+const {useCallback: useCallback$i,useContext: useContext$y,useEffect: useEffect$10,useMemo: useMemo$y,useRef: useRef$e,useState: useState$14} = await importShared('react');
 function StageSectionsEvents({
   id,
   programId: programIdProp,
@@ -65650,19 +65928,19 @@ function StageSectionsEvents({
   const { user } = useContext$y(MEMISContext.UserRolesContext);
   const { menuItems } = useContext$y(MEMISContext.MenuContext);
   const queryParams = new URLSearchParams(location.search);
-  const [rows, setRows] = useState$12([]);
-  const [priorities, setPriorities] = useState$12(null);
-  const [loading, setLoading] = useState$12(false);
-  const [loadingColumns, setLoadingColumns] = useState$12(false);
-  const [loadingRows, setLoadingRows] = useState$12(false);
-  const [searchText, setSearchText] = useState$12("");
-  const [rawRows, setRawRows] = useState$12([]);
-  const [filterOptions, setFilterOptions] = useState$12({ approval: null });
-  const [approvalFieldKey, setApprovalFieldKey] = useState$12(null);
-  const [approvalConfig, setApprovalConfig] = useState$12(null);
+  const [rows, setRows] = useState$14([]);
+  const [priorities, setPriorities] = useState$14(null);
+  const [loading, setLoading] = useState$14(false);
+  const [loadingColumns, setLoadingColumns] = useState$14(false);
+  const [loadingRows, setLoadingRows] = useState$14(false);
+  const [searchText, setSearchText] = useState$14("");
+  const [rawRows, setRawRows] = useState$14([]);
+  const [filterOptions, setFilterOptions] = useState$14({ approval: null });
+  const [approvalFieldKey, setApprovalFieldKey] = useState$14(null);
+  const [approvalConfig, setApprovalConfig] = useState$14(null);
   const orgUnitCacheRef = useRef$e(/* @__PURE__ */ new Map());
-  const [allColumnsOrdered, setAllColumnsOrdered] = useState$12([]);
-  const [visibleColumnKeys, setVisibleColumnKeys] = useState$12(/* @__PURE__ */ new Set());
+  const [allColumnsOrdered, setAllColumnsOrdered] = useState$14([]);
+  const [visibleColumnKeys, setVisibleColumnKeys] = useState$14(/* @__PURE__ */ new Set());
   const visibleColumns = useMemo$y(
     () => allColumnsOrdered?.filter((c) => visibleColumnKeys?.has(c?.key)),
     [allColumnsOrdered, visibleColumnKeys]
@@ -65674,12 +65952,12 @@ function StageSectionsEvents({
     const shown = labels.slice(0, max).join(", ");
     return `Search by ${shown}${labels.length > max ? "..." : ""}`;
   }, [visibleColumns]);
-  const [selectedRow, setSelectedRow] = useState$12(null);
-  const [selectedRowId, setSelectedRowId] = useState$12(null);
-  const [showActions, setShowActions] = useState$12(false);
-  const [pendingDelete, setPendingDelete] = useState$12(null);
-  const [deletingId, setDeletingId] = useState$12(null);
-  const [fallbackStageId, setFallbackStageId] = useState$12(null);
+  const [selectedRow, setSelectedRow] = useState$14(null);
+  const [selectedRowId, setSelectedRowId] = useState$14(null);
+  const [showActions, setShowActions] = useState$14(false);
+  const [pendingDelete, setPendingDelete] = useState$14(null);
+  const [deletingId, setDeletingId] = useState$14(null);
+  const [fallbackStageId, setFallbackStageId] = useState$14(null);
   const getRowId = (row) => row?.id || row?.event || row?.enrollment || row?.trackedEntity || null;
   const { resolvedProgramId, resolvedStageId } = useMemo$y(() => {
     const match = menuItems?.find((m) => m?.id === (stageIdProp || id)) || null;
@@ -65705,10 +65983,10 @@ function StageSectionsEvents({
     if (fallbackStageId) return fallbackStageId;
     return rawStage || null;
   }, [stageIdProp, resolvedStageId, fallbackStageId, effectiveProgramId]);
-  useEffect$_(() => {
+  useEffect$10(() => {
     setFallbackStageId(null);
   }, [effectiveProgramId, stageIdProp, resolvedStageId]);
-  useEffect$_(() => {
+  useEffect$10(() => {
     const needsLookup = !effectiveStageId || effectiveProgramId && effectiveStageId === effectiveProgramId;
     if (!effectiveProgramId || !needsLookup) return;
     (async () => {
@@ -65777,7 +66055,7 @@ function StageSectionsEvents({
       setLoadingColumns(false);
     }
   };
-  const [pagination, setPagination] = useState$12({
+  const [pagination, setPagination] = useState$14({
     page: 1,
     pageCount: 1,
     pageSize: 50,
@@ -66039,7 +66317,7 @@ function StageSectionsEvents({
     );
     setPriorities(res);
   };
-  useEffect$_(() => {
+  useEffect$10(() => {
     if (effectiveProgramId && effectiveStageId) {
       getProgramDE(effectiveProgramId, effectiveStageId);
       getPriorityColors(effectiveProgramId);
@@ -66058,7 +66336,7 @@ function StageSectionsEvents({
     const v = value || null;
     setFilterOptions((prev) => ({ ...prev, approval: v }));
   };
-  useEffect$_(() => {
+  useEffect$10(() => {
     if (!effectiveProgramId || !effectiveStageId || !user?.organisationUnits || allColumnsOrdered.length === 0)
       return;
     if ((searchText ?? "").trim().length < 2) {
@@ -66165,8 +66443,8 @@ function StageSectionsEvents({
   ] });
 }
 
-const React$N = await importShared('react');
-const {useState: useState$11,useMemo: useMemo$x,useEffect: useEffect$Z} = React$N;
+const React$P = await importShared('react');
+const {useState: useState$13,useMemo: useMemo$x,useEffect: useEffect$$} = React$P;
 
 const {createPortal: createPortal$3} = await importShared('react-dom');
 function EquipmentPicker({
@@ -66179,12 +66457,12 @@ function EquipmentPicker({
   loading = false,
   error = null
 }) {
-  const [searchTerm, setSearchTerm] = useState$11("");
-  const [selectedItem, setSelectedItem] = useState$11(null);
-  const [wardsList, setWardsList] = useState$11([]);
-  const [selectedWard, setSelectedWard] = useState$11(null);
-  const [isLoading, setLoading] = useState$11(loading);
-  const [avEquipment, setAvailableEquipment] = useState$11(availableEquipment);
+  const [searchTerm, setSearchTerm] = useState$13("");
+  const [selectedItem, setSelectedItem] = useState$13(null);
+  const [wardsList, setWardsList] = useState$13([]);
+  const [selectedWard, setSelectedWard] = useState$13(null);
+  const [isLoading, setLoading] = useState$13(loading);
+  const [avEquipment, setAvailableEquipment] = useState$13(availableEquipment);
   const filteredEquipment = useMemo$x(() => {
     if (!searchTerm.trim()) return avEquipment;
     const term = searchTerm.toLowerCase();
@@ -66314,14 +66592,14 @@ function EquipmentPicker({
       setLoading(false);
     }
   };
-  useEffect$Z(() => {
+  useEffect$$(() => {
     getWards();
   }, []);
-  useEffect$Z(() => {
+  useEffect$$(() => {
     setLoading(loading);
     console.log({ availableEquipment });
   }, [loading]);
-  useEffect$Z(() => {
+  useEffect$$(() => {
     setAvailableEquipment(availableEquipment);
     console.log({ availableEquipment });
   }, [availableEquipment]);
@@ -66853,7 +67131,7 @@ function EquipmentPicker({
   );
 }
 
-const {useEffect: useEffect$Y,useState: useState$10} = await importShared('react');
+const {useEffect: useEffect$_,useState: useState$12} = await importShared('react');
 
 const A$7 = (x) => Array.isArray(x) ? x : [];
 const RequiredLabel = ({ label, required }) => /* @__PURE__ */ jsxRuntimeExports.jsxs(IonLabel, { position: "stacked", className: "ion-text-wrap", children: [
@@ -66866,8 +67144,8 @@ function RenderField({ field, required, missing, formData, handleChange, getVal,
   const type = field?.valueType;
   const value = formData?.[field?.id] || getVal(field?.id) || "";
   const label = field?.formName || field?.name || field?.id;
-  const [options, setOptions] = useState$10([]);
-  useEffect$Y(() => {
+  const [options, setOptions] = useState$12([]);
+  useEffect$_(() => {
     if (!field?.optionSet) return;
     setOptions(field?.optionSet?.options || []);
   }, []);
@@ -66957,7 +67235,7 @@ function RenderField({ field, required, missing, formData, handleChange, getVal,
   }
 }
 
-const {useCallback: useCallback$h,useEffect: useEffect$X,useRef: useRef$d,useState: useState$$} = await importShared('react');
+const {useCallback: useCallback$h,useEffect: useEffect$Z,useRef: useRef$d,useState: useState$11} = await importShared('react');
 const JOB_CARD_SOURCE_DE_ID = "GeM9XLFWC7d";
 const MAINTENANCE_TYPE_DE_ID = "EbJI5Loxjbl";
 const REQUESTER_DE_ID$1 = "M074NJAYjb6";
@@ -66975,19 +67253,19 @@ function MaintenanceEvents({
   program,
   user
 }) {
-  const [loading, setLoading] = useState$$(false);
-  const [loadingMessage, setLoadingMessage] = useState$$(
+  const [loading, setLoading] = useState$11(false);
+  const [loadingMessage, setLoadingMessage] = useState$11(
     "Fetching maintenance activities"
   );
-  const [events, setEvents] = useState$$([]);
-  const [page, setPage] = useState$$(1);
-  const [rows, setRows] = useState$$([]);
-  const [formData, setFormData] = useState$$();
-  const [tei, setTei] = useState$$([]);
-  const [selected, setSelected] = useState$$();
-  const [section, setSection] = useState$$();
-  const [programMeta, setProgramMeta] = useState$$({ id: program, name: "" });
-  const [standaloneRequest, setStandaloneRequest] = useState$$(null);
+  const [events, setEvents] = useState$11([]);
+  const [page, setPage] = useState$11(1);
+  const [rows, setRows] = useState$11([]);
+  const [formData, setFormData] = useState$11();
+  const [tei, setTei] = useState$11([]);
+  const [selected, setSelected] = useState$11();
+  const [section, setSection] = useState$11();
+  const [programMeta, setProgramMeta] = useState$11({ id: program, name: "" });
+  const [standaloneRequest, setStandaloneRequest] = useState$11(null);
   const standaloneCreateRef = useRef$d(null);
   const {
     contextConfig,
@@ -67354,12 +67632,12 @@ function MaintenanceEvents({
     setStandaloneRequest(null);
     handlePickerCancel();
   };
-  useEffect$X(() => {
+  useEffect$Z(() => {
     getMetadata();
     getEvents();
     getProgramMeta();
   }, [getEvents, getMetadata, getProgramMeta, page]);
-  useEffect$X(() => {
+  useEffect$Z(() => {
     if (!selectedEquipment || !standaloneRequest) return;
     createStandaloneEvent(selectedEquipment);
   }, [createStandaloneEvent, selectedEquipment, standaloneRequest]);
@@ -70957,18 +71235,18 @@ function toLowerLabel(label) {
 }
 
 // src/hooks/useOptionSets.js
-const {useState: useState$_,useEffect: useEffect$W} = await importShared('react');
+const {useState: useState$10,useEffect: useEffect$Y} = await importShared('react');
 
 /**
  * Hook to get all optionSets from cache
  * @returns {object} { optionSets, loading, error }
  */
 const useAllOptionSets = () => {
-  const [optionSets, setOptionSets] = useState$_([]);
-  const [loading, setLoading] = useState$_(true);
-  const [error, setError] = useState$_(null);
+  const [optionSets, setOptionSets] = useState$10([]);
+  const [loading, setLoading] = useState$10(true);
+  const [error, setError] = useState$10(null);
 
-  useEffect$W(() => {
+  useEffect$Y(() => {
     const fetchAllOptionSets = async () => {
       setLoading(true);
       try {
@@ -71005,8 +71283,8 @@ const resolveOptionValue = (optionSet, value) => {
   return option?.name || value;
 };
 
-const React$M = await importShared('react');
-const {useEffect: useEffect$V,useState: useState$Z} = React$M;
+const React$O = await importShared('react');
+const {useEffect: useEffect$X,useState: useState$$} = React$O;
 const todayYMD$1 = () => {
   const date = /* @__PURE__ */ new Date();
   const year = date.getFullYear();
@@ -71035,19 +71313,19 @@ function MarkMaintenanceDoneModal({
   data,
   enrollmentDate
 }) {
-  const [completionDate, setCompletionDate] = useState$Z(todayYMD$1());
-  const [remarks, setRemarks] = useState$Z("");
-  const [saving, setSaving] = useState$Z(false);
-  const [completionStatus, setCompletionStatus] = useState$Z("YES");
-  const [consolidatedName, setConsolidatedName] = useState$Z(null);
-  const [orgUnitName, setOrgUnitName] = useState$Z(null);
-  const [users, setUsers] = useState$Z([]);
-  const [selectedUser, setSelectedUser] = useState$Z(null);
-  const [ward, setWard] = useState$Z(null);
+  const [completionDate, setCompletionDate] = useState$$(todayYMD$1());
+  const [remarks, setRemarks] = useState$$("");
+  const [saving, setSaving] = useState$$(false);
+  const [completionStatus, setCompletionStatus] = useState$$("YES");
+  const [consolidatedName, setConsolidatedName] = useState$$(null);
+  const [orgUnitName, setOrgUnitName] = useState$$(null);
+  const [users, setUsers] = useState$$([]);
+  const [selectedUser, setSelectedUser] = useState$$(null);
+  const [ward, setWard] = useState$$(null);
   const allocationStage = "X3yNvXvB14A";
   const allocationProgram = "X8V6omQYuW0";
   const wardDataElementId = "PpO3Iz7xRFR";
-  useEffect$V(() => {
+  useEffect$X(() => {
     if (isOpen) {
       setCompletionDate(todayYMD$1());
       setRemarks("");
@@ -71078,15 +71356,17 @@ function MarkMaintenanceDoneModal({
     }
     try {
       setSaving(true);
-      await onConfirm({
+      const payload = {
         equipment,
         enrollment: data?.enrollment,
         ...event,
         completionDate,
         completionStatus,
         responsibleEngineer: selectedUser,
-        ward: ward?.name
-      });
+        ward: ward?.id
+      };
+      console.log({ payload });
+      await onConfirm(payload);
     } catch (error) {
       showToast(
         "Failed to mark preventive maintenance as completed.",
@@ -71158,7 +71438,7 @@ function MarkMaintenanceDoneModal({
       console.log({ error });
     }
   };
-  useEffect$V(() => {
+  useEffect$X(() => {
     getWardAllocated();
     getEquipmentName();
     getOrgUnitName();
@@ -71452,8 +71732,8 @@ function MarkMaintenanceDoneModal({
   );
 }
 
-const React$L = await importShared('react');
-const {useContext: useContext$x,useEffect: useEffect$U,useMemo: useMemo$w,useState: useState$Y} = React$L;
+const React$N = await importShared('react');
+const {useContext: useContext$x,useEffect: useEffect$W,useMemo: useMemo$w,useState: useState$_} = React$N;
 function PreventiveMaintenanceView({
   id,
   programId: programIdProp,
@@ -71467,15 +71747,15 @@ function PreventiveMaintenanceView({
   const { menuItems } = useContext$x(
     MEMISContext.MenuContext
   );
-  const [activeTab, setActiveTab] = useState$Y("maintenance");
-  const [showMarkDoneModal, setShowMarkDoneModal] = useState$Y(false);
-  const [selectedMaintenance, setSelectedMaintenance] = useState$Y(null);
+  const [activeTab, setActiveTab] = useState$_("maintenance");
+  const [showMarkDoneModal, setShowMarkDoneModal] = useState$_(false);
+  const [selectedMaintenance, setSelectedMaintenance] = useState$_(null);
   const { optionSets } = useAllOptionSets();
   const equipmentOptionSet = useMemo$w(
     () => optionSets?.find((os) => os.id === "VuKFOqg584G"),
     [optionSets]
   );
-  const [refreshKey, setRefreshKey] = useState$Y(0);
+  const [refreshKey, setRefreshKey] = useState$_(0);
   const queryParams = useMemo$w(
     () => new URLSearchParams(location.search),
     [location.search]
@@ -71556,6 +71836,11 @@ function PreventiveMaintenanceView({
                 {
                   //TEA for Equipment status
                   attribute: "KFZ35H4ZHrk",
+                  value: "NON_FUNCTIONAL"
+                },
+                {
+                  //TEA for Equipment state
+                  attribute: "rXIdO0bLQvD",
                   value: "UNDER_REPAIR"
                 }
               ]
@@ -71674,10 +71959,10 @@ function MaintenanceTabs({
   onView,
   equipmentOptionSet
 }) {
-  const [scheduleCount, setScheduleCount] = useState$Y(0);
-  const [activeCount, setActiveCount] = useState$Y(0);
-  const [isIncharge, setIsIncharge] = useState$Y(false);
-  const [ward, setWard] = useState$Y(null);
+  const [scheduleCount, setScheduleCount] = useState$_(0);
+  const [activeCount, setActiveCount] = useState$_(0);
+  const [isIncharge, setIsIncharge] = useState$_(false);
+  const [ward, setWard] = useState$_(null);
   const getIncharge = async () => {
     try {
       const dStore = await LocalForageServiceInstance.getItem("userRes", "user");
@@ -71691,7 +71976,7 @@ function MaintenanceTabs({
     } catch (error) {
     }
   };
-  useEffect$U(() => {
+  useEffect$W(() => {
     getIncharge();
   }, [activeTab]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
@@ -71784,12 +72069,12 @@ function ActiveMaintenances({
   ward,
   activeTab
 }) {
-  const [equipment, setEquipment] = useState$Y([]);
-  const [loading, setLoading] = useState$Y(false);
-  const [search, setSearch] = useState$Y("");
-  const [expanded, setExpanded] = useState$Y({});
+  const [equipment, setEquipment] = useState$_([]);
+  const [loading, setLoading] = useState$_(false);
+  const [search, setSearch] = useState$_("");
+  const [expanded, setExpanded] = useState$_({});
   const wardDataElementId = "PpO3Iz7xRFR";
-  useEffect$U(() => {
+  useEffect$W(() => {
     let mounted = true;
     const loadActiveMaintenances = async () => {
       if (!programId || !orgUnit || !programStageId) {
@@ -72189,12 +72474,12 @@ function ScheduleMaintenances({
   isIncharge,
   ward
 }) {
-  const [equipment, setEquipment] = useState$Y([]);
-  const [loading, setLoading] = useState$Y(false);
-  const [search, setSearch] = useState$Y("");
-  const [expanded, setExpanded] = useState$Y({});
+  const [equipment, setEquipment] = useState$_([]);
+  const [loading, setLoading] = useState$_(false);
+  const [search, setSearch] = useState$_("");
+  const [expanded, setExpanded] = useState$_({});
   const wardDataElementId = "PpO3Iz7xRFR";
-  useEffect$U(() => {
+  useEffect$W(() => {
     let mounted = true;
     const loadSchedules = async () => {
       if (!programId || !orgUnit) {
@@ -73263,7 +73548,7 @@ function formatFrequency(value) {
   );
 }
 
-const {useCallback: useCallback$g,useContext: useContext$w,useEffect: useEffect$T,useMemo: useMemo$v,useState: useState$X} = await importShared('react');
+const {useCallback: useCallback$g,useContext: useContext$w,useEffect: useEffect$V,useMemo: useMemo$v,useState: useState$Z} = await importShared('react');
 const BUTTON_ICON_MAP = {
   addCircleOutline,
   removeCircleOutline
@@ -73287,40 +73572,40 @@ function GeneralComponent({ programProp }) {
     MEMISContext.MenuContext
   );
   const { user } = useContext$w(MEMISContext.UserRolesContext);
-  const [workflow, setapplicableDE] = useState$X({});
+  const [workflow, setapplicableDE] = useState$Z({});
   const { canModifyProgram } = usePermissions();
-  const [program, setProgram] = useState$X(null);
-  const [formActive, setFormActive] = useState$X(false);
-  const [query, setQuery] = useState$X("");
-  const [itemsData, setItemsData] = useState$X([]);
-  const [editData, setEditData] = useState$X(null);
-  const [crumbs, setCrumbs] = useState$X([]);
-  const [jobCard, setJobCard] = useState$X(false);
-  const [resolutionComplete, setResolutionComplete] = useState$X(false);
-  const [buttonConfig, setButtonConfig] = useState$X(null);
-  const [loadingButtonConfig, setLoadingButtonConfig] = useState$X(true);
-  const [postSaveQrPromptOpen, setPostSaveQrPromptOpen] = useState$X(false);
-  const [postSaveQrPreviewOpen, setPostSaveQrPreviewOpen] = useState$X(false);
-  const [postSaveQrRequest, setPostSaveQrRequest] = useState$X(null);
-  const [postSaveQrData, setPostSaveQrData] = useState$X(null);
-  const [postSaveQrPreviewUrl, setPostSaveQrPreviewUrl] = useState$X(null);
-  const [postSaveQrError, setPostSaveQrError] = useState$X("");
-  const [postSaveQrPreparing, setPostSaveQrPreparing] = useState$X(false);
-  const [qrBusy, setQrBusy] = useState$X(false);
-  const [dataStoreData, setDataStoreData] = useState$X({});
+  const [program, setProgram] = useState$Z(null);
+  const [formActive, setFormActive] = useState$Z(false);
+  const [query, setQuery] = useState$Z("");
+  const [itemsData, setItemsData] = useState$Z([]);
+  const [editData, setEditData] = useState$Z(null);
+  const [crumbs, setCrumbs] = useState$Z([]);
+  const [jobCard, setJobCard] = useState$Z(false);
+  const [resolutionComplete, setResolutionComplete] = useState$Z(false);
+  const [buttonConfig, setButtonConfig] = useState$Z(null);
+  const [loadingButtonConfig, setLoadingButtonConfig] = useState$Z(true);
+  const [postSaveQrPromptOpen, setPostSaveQrPromptOpen] = useState$Z(false);
+  const [postSaveQrPreviewOpen, setPostSaveQrPreviewOpen] = useState$Z(false);
+  const [postSaveQrRequest, setPostSaveQrRequest] = useState$Z(null);
+  const [postSaveQrData, setPostSaveQrData] = useState$Z(null);
+  const [postSaveQrPreviewUrl, setPostSaveQrPreviewUrl] = useState$Z(null);
+  const [postSaveQrError, setPostSaveQrError] = useState$Z("");
+  const [postSaveQrPreparing, setPostSaveQrPreparing] = useState$Z(false);
+  const [qrBusy, setQrBusy] = useState$Z(false);
+  const [dataStoreData, setDataStoreData] = useState$Z({});
   const isNativeMobile = Capacitor.getPlatform() === "android" || Capacitor.getPlatform() === "ios";
-  const [isMobileView, setIsMobileView] = useState$X(() => {
+  const [isMobileView, setIsMobileView] = useState$Z(() => {
     if (isNativeMobile) return true;
     return typeof window !== "undefined" ? window.innerWidth <= 600 : false;
   });
-  useEffect$T(() => {
+  useEffect$V(() => {
     if (!isNativeMobile) {
       const handleResize = () => setIsMobileView(window.innerWidth <= 600);
       window.addEventListener("resize", handleResize);
       return () => window.removeEventListener("resize", handleResize);
     }
   }, [isNativeMobile]);
-  useEffect$T(() => {
+  useEffect$V(() => {
     let mounted = true;
     const loadDataStore = async () => {
       const cachedDataStore = await LocalForageServiceInstance.getItem(
@@ -73336,8 +73621,8 @@ function GeneralComponent({ programProp }) {
       mounted = false;
     };
   }, []);
-  const [pendingAction, setPendingAction] = useState$X(null);
-  const [persistedEquipment, setPersistedEquipment] = useState$X(null);
+  const [pendingAction, setPendingAction] = useState$Z(null);
+  const [persistedEquipment, setPersistedEquipment] = useState$Z(null);
   const {
     contextConfig,
     selectedEquipment,
@@ -73590,7 +73875,39 @@ function GeneralComponent({ programProp }) {
     }
     handleQuery("add", null, extra);
   };
-  useEffect$T(() => {
+  const fetchTeiEditData = useCallback$g(
+    async (teiId) => {
+      if (!teiId) return;
+      try {
+        const res = await dataStore.get(
+          `tracker/trackedEntities/${teiId}?fields=trackedEntity,orgUnit,attributes[attribute,value,valueType],enrollments[enrollment,enrolledAt,occurredAt]`
+        );
+        const tei = res?.data;
+        if (!tei) return;
+        const attributeValues = {};
+        (tei.attributes || []).forEach((attr) => {
+          if (attr.valueType === "MULTI_TEXT" && typeof attr.value === "string") {
+            attributeValues[attr.attribute] = attr.value.split(",");
+          } else {
+            attributeValues[attr.attribute] = attr.value;
+          }
+        });
+        const enrollment = tei.enrollments?.[0];
+        setEditData({
+          id: tei.trackedEntity,
+          trackedEntity: tei.trackedEntity,
+          attributes: attributeValues,
+          orgUnit: tei.orgUnit,
+          enrollmentDate: enrollment?.enrolledAt ? new Date(enrollment.enrolledAt).getTime() : Date.now(),
+          incidentDate: enrollment?.occurredAt ? new Date(enrollment.occurredAt).getTime() : Date.now()
+        });
+      } catch (err) {
+        console.log("[GeneralComponent] fetchTeiEditData error:", err);
+      }
+    },
+    []
+  );
+  useEffect$V(() => {
     const params2 = new URLSearchParams(location.search);
     const q = params2.get("q");
     const refId = params2.get("ref");
@@ -73608,10 +73925,12 @@ function GeneralComponent({ programProp }) {
     if (act.q === "edit" && refId && itemsData.length > 0) {
       const data = getItemById(refId);
       setEditData(data);
+    } else if (act.q === "edit" && refId && program?.programType === "WITH_REGISTRATION") {
+      fetchTeiEditData(refId);
     } else if (act.q !== "edit") {
       setEditData(null);
     }
-  }, [location.search, itemsData]);
+  }, [location.search, itemsData, program, fetchTeiEditData]);
   const getItemById = (id) => {
     if (!id) return null;
     const src = itemsData.find((item2) => item2.id === id);
@@ -73706,7 +74025,6 @@ function GeneralComponent({ programProp }) {
     if (!program) {
       return null;
     }
-    console.log({ program });
     const commonProps = {
       id: program?.id,
       onEdit: handleQuery,
@@ -73744,10 +74062,10 @@ function GeneralComponent({ programProp }) {
     } catch (error) {
     }
   };
-  useEffect$T(() => {
+  useEffect$V(() => {
     resolveProgram();
   }, [resolveProgram]);
-  useEffect$T(() => {
+  useEffect$V(() => {
     const isLoading = menuLoading || programsLoading;
     if (!isLoading && !program && resolutionComplete && menuItems !== void 0 && programs !== void 0 && !formActive) {
       navigate("/", { replace: true });
@@ -73762,7 +74080,7 @@ function GeneralComponent({ programProp }) {
     navigate,
     resolutionComplete
   ]);
-  useEffect$T(() => {
+  useEffect$V(() => {
     getProgramView();
     getWorkflow();
   }, [menuItems, programs, program]);
@@ -73775,7 +74093,7 @@ function GeneralComponent({ programProp }) {
     const key = buttonConfig?.icon;
     return (key && BUTTON_ICON_MAP[key]) ?? addCircleOutline;
   }, [buttonConfig]);
-  useEffect$T(() => {
+  useEffect$V(() => {
     if (selectedEquipment && pendingAction) {
       setPersistedEquipment(selectedEquipment);
       const extraWithEquipment = {
@@ -73869,7 +74187,7 @@ function GeneralComponent({ programProp }) {
     },
     [clearFormRouteState, clearFormUiState]
   );
-  useEffect$T(() => {
+  useEffect$V(() => {
     let cancelled = false;
     if (!postSaveQrPromptOpen || !postSaveQrRequest?.teiId || !postSaveQrRequest?.program?.id) {
       return void 0;
@@ -74338,12 +74656,12 @@ function GeneralComponent({ programProp }) {
   ] });
 }
 
-const React$K = await importShared('react');
-const {useEffect: useEffect$S,useState: useState$W} = React$K;
+const React$M = await importShared('react');
+const {useEffect: useEffect$U,useState: useState$Y} = React$M;
 const Login = () => {
-  const [username, setUsername] = useState$W("");
-  const [password, setPassword] = useState$W("");
-  const [loading, setLoading] = useState$W(false);
+  const [username, setUsername] = useState$Y("");
+  const [password, setPassword] = useState$Y("");
+  const [loading, setLoading] = useState$Y(false);
   const navigate = useNavigate();
   const { reload: reloadDataStore } = useDataStore();
   const handleLogin = async (e) => {
@@ -74384,7 +74702,7 @@ const Login = () => {
       setLoading(false);
     }
   };
-  useEffect$S(() => {
+  useEffect$U(() => {
     const userData = localStorage.getItem("memisCredentials");
     const load = async () => {
       if (userData) {
@@ -74522,7 +74840,7 @@ const stageAddButtonAccess = async (programId, stageId, userRoles) => {
   return { access: true };
 };
 
-const {useEffect: useEffect$R,useState: useState$V,useContext: useContext$v} = await importShared('react');
+const {useEffect: useEffect$T,useState: useState$X,useContext: useContext$v} = await importShared('react');
 function DeregistrationStage({
   id,
   program,
@@ -74533,16 +74851,16 @@ function DeregistrationStage({
   refreshEvents
   // Add refresh callback
 }) {
-  const [open, setOpen] = useState$V(false);
-  const [lastEventCount, setLastEventCount] = useState$V(0);
-  const [stage] = useState$V(pgStages);
-  const [evnts, setEvnts] = useState$V([]);
-  const [canAddNew, setCanAddNew] = useState$V(false);
-  const [canApprove, setCanApprove] = useState$V(false);
+  const [open, setOpen] = useState$X(false);
+  const [lastEventCount, setLastEventCount] = useState$X(0);
+  const [stage] = useState$X(pgStages);
+  const [evnts, setEvnts] = useState$X([]);
+  const [canAddNew, setCanAddNew] = useState$X(false);
+  const [canApprove, setCanApprove] = useState$X(false);
   const navigate = useNavigate();
-  const [addButton, setAddButton] = useState$V(false);
+  const [addButton, setAddButton] = useState$X(false);
   const { user } = useContext$v(MEMISContext.UserRolesContext);
-  const [equipmentState, setEquipmentState] = useState$V(null);
+  const [equipmentState, setEquipmentState] = useState$X(null);
   const fetchEquipmentState = async () => {
     try {
       const DataStore = (await __vitePreload(async () => { const {default: __vite_default__} = await import('./index2.js');return { default: __vite_default__ }},true              ?__vite__mapDeps([2,0,1]):void 0)).default;
@@ -74556,7 +74874,7 @@ function DeregistrationStage({
       setEquipmentState(null);
     }
   };
-  useEffect$R(() => {
+  useEffect$T(() => {
     const filteredEvents = (events || [])?.filter((e) => e.programStage === stage.id);
     const sortedEvents = filteredEvents.sort((a, b) => {
       const dateA = new Date(a.occurredAt || a.createdAt);
@@ -74567,12 +74885,12 @@ function DeregistrationStage({
     setEvnts(sortedEvents);
     setLastEventCount(filteredEvents.length);
   }, [stage.id, events, lastEventCount, open]);
-  useEffect$R(() => {
+  useEffect$T(() => {
     if (id && program) {
       fetchEquipmentState();
     }
   }, [id, program, events]);
-  useEffect$R(() => {
+  useEffect$T(() => {
     let intervalId;
     if (open && refreshEvents && typeof refreshEvents === "function") {
       intervalId = setInterval(() => {
@@ -74643,7 +74961,7 @@ function DeregistrationStage({
     const res = await stageAddButtonAccess(program, stage.id, user?.userRoles);
     setAddButton(res?.access || false);
   };
-  useEffect$R(() => {
+  useEffect$T(() => {
     addNewAndApproval();
     showAddButton();
   }, []);
@@ -74734,22 +75052,22 @@ function DeregistrationStage({
   ] });
 }
 
-const {useContext: useContext$u,useEffect: useEffect$Q,useState: useState$U} = await importShared('react');
+const {useContext: useContext$u,useEffect: useEffect$S,useState: useState$W} = await importShared('react');
 function Stages({ id, program, pgStages, events, handleAddEvent, formatDate, refreshEvents }) {
-  const [open, setOpen] = useState$U(false);
-  const [stage] = useState$U(pgStages);
-  const [evnts, setEvnts] = useState$U([]);
-  const [addButton, setAddButton] = useState$U(false);
+  const [open, setOpen] = useState$W(false);
+  const [stage] = useState$W(pgStages);
+  const [evnts, setEvnts] = useState$W([]);
+  const [addButton, setAddButton] = useState$W(false);
   const navigate = useNavigate();
   const { user } = useContext$u(MEMISContext.UserRolesContext);
-  useEffect$Q(() => {
+  useEffect$S(() => {
     setEvnts((events || [])?.filter((e) => e.programStage === stage.id));
   }, [stage.id, events]);
   const showAddButton = async () => {
     const res = await stageAddButtonAccess(program, stage.id, user?.userRoles);
     setAddButton(res?.access || false);
   };
-  useEffect$Q(() => {
+  useEffect$S(() => {
     showAddButton();
   }, [open]);
   if (isDeregistrationStage(stage.id, stage.name)) {
@@ -77105,20 +77423,20 @@ await importShared('react');
 
 const {useContext: useContext$s} = await importShared('react');
 
-const {useState: useState$T,useEffect: useEffect$P,useRef: useRef$c,useDebugValue: useDebugValue$1} = await importShared('react');
+const {useState: useState$V,useEffect: useEffect$R,useRef: useRef$c,useDebugValue: useDebugValue$1} = await importShared('react');
 
-const {useState: useState$S,useCallback: useCallback$e,useRef: useRef$b,useEffect: useEffect$O} = await importShared('react');
+const {useState: useState$U,useCallback: useCallback$e,useRef: useRef$b,useEffect: useEffect$Q} = await importShared('react');
 
 const {useCallback: useCallback$d} = await importShared('react');
 
-const {useState: useState$R,useRef: useRef$a,useCallback: useCallback$c,useDebugValue} = await importShared('react');
+const {useState: useState$T,useRef: useRef$a,useCallback: useCallback$c,useDebugValue} = await importShared('react');
 
 await importShared('react');
 
 await importShared('react');
 
-const React$J = await importShared('react');
-const {useState: useState$Q} = React$J;
+const React$L = await importShared('react');
+const {useState: useState$S} = React$L;
 
 const {useContext: useContext$r} = await importShared('react');
 
@@ -80372,15 +80690,15 @@ function requireIsEqual () {
 
 requireIsEqual();
 
-const React$I = await importShared('react');
-const {useEffect: useEffect$N,useCallback: useCallback$a,useContext: useContext$p,useState: useState$P,useMemo: useMemo$t} = React$I;
+const React$K = await importShared('react');
+const {useEffect: useEffect$P,useCallback: useCallback$a,useContext: useContext$p,useState: useState$R,useMemo: useMemo$t} = React$K;
 ({
   children: PropTypes.node,
   store: PropTypes.shape({})
 });
 
-const React$H = await importShared('react');
-const {createContext,useContext: useContext$o} = React$H;
+const React$J = await importShared('react');
+const {createContext,useContext: useContext$o} = React$J;
 ({
   children: PropTypes.node,
   offlineInterface: PropTypes.shape({
@@ -80388,8 +80706,8 @@ const {createContext,useContext: useContext$o} = React$H;
   })
 });
 
-const React$G = await importShared('react');
-const {useEffect: useEffect$M,useCallback: useCallback$9,useMemo: useMemo$s} = React$G;
+const React$I = await importShared('react');
+const {useEffect: useEffect$O,useCallback: useCallback$9,useMemo: useMemo$s} = React$I;
 ({
   children: PropTypes.node
 });
@@ -97612,14 +97930,14 @@ if (shouldLog) {
 
 const {useCallback: useCallback$8} = await importShared('react');
 
-const React$F = await importShared('react');
-const {useCallback: useCallback$7,useState: useState$O,useRef: useRef$8,useMemo: useMemo$r,useEffect: useEffect$L,useContext: useContext$n} = React$F;
+const React$H = await importShared('react');
+const {useCallback: useCallback$7,useState: useState$Q,useRef: useRef$8,useMemo: useMemo$r,useEffect: useEffect$N,useContext: useContext$n} = React$H;
 ({
   children: PropTypes.node
 });
 
-const React$E = await importShared('react');
-const {useContext: useContext$m,useState: useState$N} = React$E;
+const React$G = await importShared('react');
+const {useContext: useContext$m,useState: useState$P} = React$G;
 
 await importShared('react');
 ({
@@ -97629,8 +97947,8 @@ await importShared('react');
   })
 });
 
-const React$D = await importShared('react');
-const {useCallback: useCallback$6,useEffect: useEffect$K,useMemo: useMemo$q} = React$D;
+const React$F = await importShared('react');
+const {useCallback: useCallback$6,useEffect: useEffect$M,useMemo: useMemo$q} = React$F;
 
 const {flushSync} = await importShared('react-dom');
 ({
@@ -98041,48 +98359,48 @@ function requireDebounce () {
 
 requireDebounce();
 
-const {useState: useState$M,useEffect: useEffect$J,useCallback: useCallback$5,useMemo: useMemo$p} = await importShared('react');
+const {useState: useState$O,useEffect: useEffect$L,useCallback: useCallback$5,useMemo: useMemo$p} = await importShared('react');
 
 await importShared('react');
 
-const {useEffect: useEffect$I,useMemo: useMemo$o,useState: useState$L,useRef: useRef$7} = await importShared('react');
+const {useEffect: useEffect$K,useMemo: useMemo$o,useState: useState$N,useRef: useRef$7} = await importShared('react');
 const {createPortal: createPortal$2} = await importShared('react-dom');
 function TrackerPgStages() {
   const { program, id } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
-  const [crumbs, setCrumbs] = useState$L([]);
-  const [showActions, setShowActions] = useState$L(false);
-  const [printOpen, setPrintOpen] = useState$L(false);
+  const [crumbs, setCrumbs] = useState$N([]);
+  const [showActions, setShowActions] = useState$N(false);
+  const [printOpen, setPrintOpen] = useState$N(false);
   const canvasRef = useRef$7(null);
-  const [qrBusy, setQrBusy] = useState$L(false);
-  const [qrDataUrl, setQrDataUrl] = useState$L(null);
-  const [ev, setEvents] = useState$L([]);
-  const [tei, setTei] = useState$L({});
-  const [orgUnit, setOrgUnit] = useState$L(null);
-  const [primaryAttr, setPrimaryAttr] = useState$L(null);
-  const [listAttrs, setListAttrs] = useState$L([]);
-  const [pgStages, setPgStages] = useState$L([]);
-  const [attrWithOpt, setWithOpt] = useState$L([]);
-  const [options, setOptions] = useState$L([]);
-  const [qrCodeValuesToDisplay, setQRCodeValuesToDisplay] = useState$L([]);
-  const [showAllAttributes, setShowAllAttributes] = useState$L(false);
-  const [filePreviewOpen, setFilePreviewOpen] = useState$L(false);
-  const [selectedFile, setSelectedFile] = useState$L({
+  const [qrBusy, setQrBusy] = useState$N(false);
+  const [qrDataUrl, setQrDataUrl] = useState$N(null);
+  const [ev, setEvents] = useState$N([]);
+  const [tei, setTei] = useState$N({});
+  const [orgUnit, setOrgUnit] = useState$N(null);
+  const [primaryAttr, setPrimaryAttr] = useState$N(null);
+  const [listAttrs, setListAttrs] = useState$N([]);
+  const [pgStages, setPgStages] = useState$N([]);
+  const [attrWithOpt, setWithOpt] = useState$N([]);
+  const [options, setOptions] = useState$N([]);
+  const [qrCodeValuesToDisplay, setQRCodeValuesToDisplay] = useState$N([]);
+  const [showAllAttributes, setShowAllAttributes] = useState$N(false);
+  const [filePreviewOpen, setFilePreviewOpen] = useState$N(false);
+  const [selectedFile, setSelectedFile] = useState$N({
     fileId: null,
     fileName: null,
     valueType: null
   });
-  const [activeEnrollmentId, setActiveEnrollmentId] = useState$L(null);
-  const [pendingDelete, setPendingDelete] = useState$L(false);
-  const [deleting, setDeleting] = useState$L(false);
-  const [selectedStageId, setSelectedStageId] = useState$L("");
-  const [selectedStage, setSelectedStage] = useState$L({});
-  const [selectedProgram, setSelectedProgram] = useState$L({});
-  const [query, setQuery] = useState$L("");
-  const [formActive, setFormActive] = useState$L(false);
-  const [editData, setEditData] = useState$L(null);
-  const [resolvedPamAttributeId, setResolvedPamAttributeId] = useState$L("");
+  const [activeEnrollmentId, setActiveEnrollmentId] = useState$N(null);
+  const [pendingDelete, setPendingDelete] = useState$N(false);
+  const [deleting, setDeleting] = useState$N(false);
+  const [selectedStageId, setSelectedStageId] = useState$N("");
+  const [selectedStage, setSelectedStage] = useState$N({});
+  const [selectedProgram, setSelectedProgram] = useState$N({});
+  const [query, setQuery] = useState$N("");
+  const [formActive, setFormActive] = useState$N(false);
+  const [editData, setEditData] = useState$N(null);
+  const [resolvedPamAttributeId, setResolvedPamAttributeId] = useState$N("");
   const pamAttributeIdFromProgram = useMemo$o(() => {
     const attrs = selectedProgram?.programTrackedEntityAttributes || [];
     const hit = attrs.find((progAttr) => {
@@ -98153,11 +98471,11 @@ function TrackerPgStages() {
     } catch (e) {
     }
   };
-  useEffect$I(() => {
+  useEffect$K(() => {
     getAttr(program);
     getTEI(id, program);
   }, [program, id]);
-  useEffect$I(() => {
+  useEffect$K(() => {
     let cancelled = false;
     (async () => {
       const idFromConfig = await resolvePamAssetAttributeId(program);
@@ -98286,7 +98604,7 @@ function TrackerPgStages() {
     } catch (error) {
     }
   };
-  useEffect$I(() => {
+  useEffect$K(() => {
     const params = new URLSearchParams(location.search);
     const page = params.get("page");
     const stage = params.get("stage");
@@ -98334,7 +98652,7 @@ function TrackerPgStages() {
       setEditData(null);
     }
   }, [location.search, pgStages, ev]);
-  useEffect$I(() => {
+  useEffect$K(() => {
     if (!printOpen) return;
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -98505,7 +98823,7 @@ function TrackerPgStages() {
       return error;
     }
   };
-  useEffect$I(() => {
+  useEffect$K(() => {
     if (!tei?.trackedEntity || !selectedProgram?.id) return;
     const breadcrumbs = buildProgramBreadcrumbs(selectedProgram, [
       {
@@ -99230,8 +99548,8 @@ const loadDataStore = async (key) => {
 
 const loadFlowRules$1 = () => loadDataStore("flowRules");
 
-const React$C = await importShared('react');
-const {useEffect: useEffect$H,useMemo: useMemo$n,useState: useState$K} = React$C;
+const React$E = await importShared('react');
+const {useEffect: useEffect$J,useMemo: useMemo$n,useState: useState$M} = React$E;
 const loadFlowRules = async () => {
   try {
     let data = await LocalForageServiceInstance.getItem("dataStore", "dataStore");
@@ -99258,18 +99576,18 @@ function ApproveModal({
   statusFieldId,
   statusOptions = {}
 }) {
-  const [fields, setFields] = useState$K([]);
-  const [formData, setFormData] = useState$K({});
-  const [loading, setLoading] = useState$K(true);
-  const [saving, setSaving] = useState$K(false);
-  const [error, setError] = useState$K(null);
-  const [openModal, setOpenModal] = useState$K(false);
-  const [visibleFields, setVisibleFields] = useState$K([]);
-  const [hideApprovalButton, setHideApprovalButton] = useState$K(false);
-  const [hideCheckDone, setHideCheckDone] = useState$K(false);
-  const [activeActionConfig, setActiveActionConfig] = useState$K(null);
-  const [equipmentNameOptionMap, setEquipmentNameOptionMap] = useState$K({});
-  useEffect$H(() => {
+  const [fields, setFields] = useState$M([]);
+  const [formData, setFormData] = useState$M({});
+  const [loading, setLoading] = useState$M(true);
+  const [saving, setSaving] = useState$M(false);
+  const [error, setError] = useState$M(null);
+  const [openModal, setOpenModal] = useState$M(false);
+  const [visibleFields, setVisibleFields] = useState$M([]);
+  const [hideApprovalButton, setHideApprovalButton] = useState$M(false);
+  const [hideCheckDone, setHideCheckDone] = useState$M(false);
+  const [activeActionConfig, setActiveActionConfig] = useState$M(null);
+  const [equipmentNameOptionMap, setEquipmentNameOptionMap] = useState$M({});
+  useEffect$J(() => {
     let cancelled = false;
     const loadOptionMap = async () => {
       try {
@@ -99874,10 +100192,10 @@ function ApproveModal({
     });
     return initial;
   };
-  useEffect$H(() => {
+  useEffect$J(() => {
     getFields();
   }, []);
-  useEffect$H(() => {
+  useEffect$J(() => {
     if (openModal && fields.length > 0) {
       const initial = prefillFromEvent(fields, event);
       const approvedField = fields.find((f) => f.valueType === "BOOLEAN");
@@ -99921,7 +100239,7 @@ function ApproveModal({
     setFormData(nextData);
     setVisibleFields(Array.from(nextVisible));
   };
-  useEffect$H(() => {
+  useEffect$J(() => {
     setHideCheckDone(false);
     evaluateHideApprovalForRequester();
   }, [program?.id, event?.event]);
@@ -100120,7 +100438,7 @@ const getAvailableEquipmentCount = async (event) => {
     }
 };
 
-const {useEffect: useEffect$G,useRef: useRef$6} = await importShared('react');
+const {useEffect: useEffect$I,useRef: useRef$6} = await importShared('react');
 
 const AllocationCustomModal = ({
   isOpen,
@@ -100135,7 +100453,7 @@ const AllocationCustomModal = ({
   showFooter = true,
   showCloseButton = true
 }) => {
-  useEffect$G(() => {
+  useEffect$I(() => {
     const handleClick = (e) => {
       const path = e.composedPath?.() || [];
       for (let el of path) {
@@ -100187,8 +100505,8 @@ const AllocationCustomModal = ({
   );
 };
 
-const React$B = await importShared('react');
-const {useEffect: useEffect$F,useRef: useRef$5,useState: useState$J} = React$B;
+const React$D = await importShared('react');
+const {useEffect: useEffect$H,useRef: useRef$5,useState: useState$L} = React$D;
 const A$6 = (x) => Array.isArray(x) ? x : [];
 function MultiSelectField({
   field,
@@ -100199,17 +100517,17 @@ function MultiSelectField({
 }) {
   const selectRef = useRef$5(null);
   const selectAllBtnRef = useRef$5(null);
-  const [isRemounting, setIsRemounting] = useState$J(false);
+  const [isRemounting, setIsRemounting] = useState$L(false);
   const optionsList = equipmentOptions[field?.id] || [];
   const currentSelected = A$6(formData[field?.id]);
   const selectableCount = maxSelectQuantity !== null ? Math.min(maxSelectQuantity, optionsList.length) : optionsList.length;
   const allSelected = optionsList.length > 0 && currentSelected.length === selectableCount && optionsList.slice(0, selectableCount).every((opt) => currentSelected.includes(opt?.trackedEntity));
-  useEffect$F(() => {
+  useEffect$H(() => {
     if (!isRemounting && selectRef.current && currentSelected.length > 0) {
       selectRef.current.value = [...currentSelected];
     }
   }, [isRemounting]);
-  useEffect$F(() => {
+  useEffect$H(() => {
     if (isRemounting) {
       const t = setTimeout(() => setIsRemounting(false), 0);
       return () => clearTimeout(t);
@@ -100220,7 +100538,7 @@ function MultiSelectField({
     handleChange(field.id, toSelect);
     setIsRemounting(true);
   };
-  useEffect$F(() => {
+  useEffect$H(() => {
     const btn = selectAllBtnRef.current;
     if (!btn) return;
     btn.addEventListener("click", handleSelectAll);
@@ -100323,8 +100641,8 @@ function MultiSelectField({
   ] });
 }
 
-const React$A = await importShared('react');
-const {useContext: useContext$l,useEffect: useEffect$E,useState: useState$I} = React$A;
+const React$C = await importShared('react');
+const {useContext: useContext$l,useEffect: useEffect$G,useState: useState$K} = React$C;
 const A$5 = (x) => Array.isArray(x) ? x : [];
 const _store = {
   fields: [],
@@ -100342,17 +100660,17 @@ function AllocateEquipmentModal({
   getEventDetails,
   buttonPositiveName = "Save"
 }) {
-  const [fields, setFields] = useState$I([]);
-  const [formData, setFormData] = useState$I({});
-  const [loading, setLoading] = useState$I(false);
-  const [saving, setSaving] = useState$I(false);
-  const [error, setError] = useState$I(null);
-  const [openModal, setOpenModal] = useState$I(false);
-  const [visibleFields, setVisibleFields] = useState$I([]);
-  const [targetProgram, setTargetProgram] = useState$I(null);
-  const [equipmentOptions, setEquipmentOptions] = useState$I({});
-  const [programDataTEI, setProgramDataTEI] = useState$I([]);
-  const [maxSelectQuantity, setMaxSelectQuantity] = useState$I(null);
+  const [fields, setFields] = useState$K([]);
+  const [formData, setFormData] = useState$K({});
+  const [loading, setLoading] = useState$K(false);
+  const [saving, setSaving] = useState$K(false);
+  const [error, setError] = useState$K(null);
+  const [openModal, setOpenModal] = useState$K(false);
+  const [visibleFields, setVisibleFields] = useState$K([]);
+  const [targetProgram, setTargetProgram] = useState$K(null);
+  const [equipmentOptions, setEquipmentOptions] = useState$K({});
+  const [programDataTEI, setProgramDataTEI] = useState$K([]);
+  const [maxSelectQuantity, setMaxSelectQuantity] = useState$K(null);
   const { userOrganisationUnits } = useContext$l(MEMISContext.UserContext);
   _store.fields = fields;
   _store.targetProgram = targetProgram;
@@ -100512,7 +100830,7 @@ function AllocateEquipmentModal({
     setOpenModal(false);
     setMaxSelectQuantity(null);
   };
-  useEffect$E(() => {
+  useEffect$G(() => {
     if (openModal) {
       getFields();
     }
@@ -100665,7 +100983,7 @@ const SPARE_PART_ATTRIBUTE_IDS = {
 
 const SPARE_PART_PROGRAM_ID = "kth8UcvwybE";
 
-const {useEffect: useEffect$D,useRef: useRef$4,useState: useState$H} = await importShared('react');
+const {useEffect: useEffect$F,useRef: useRef$4,useState: useState$J} = await importShared('react');
 
 const ATTR = SPARE_PART_ATTRIBUTE_IDS;
 
@@ -100697,10 +101015,10 @@ function useSparePartOptions({
   selectedOrganisationUnit,
 } = {}) {
   const cacheRef = useRef$4(new Map());
-  const [sparePartOptions, setSparePartOptions] = useState$H([]);
-  const [sparePartLoading, setSparePartLoading] = useState$H(false);
+  const [sparePartOptions, setSparePartOptions] = useState$J([]);
+  const [sparePartLoading, setSparePartLoading] = useState$J(false);
 
-  useEffect$D(() => {
+  useEffect$F(() => {
     let active = true;
 
     const load = async () => {
@@ -100817,8 +101135,8 @@ const getNameOfCollectorByFacilityOptionGroups = async ({ program, formName, pay
     }
 };
 
-const React$z = await importShared('react');
-const {useEffect: useEffect$C,useMemo: useMemo$m,useState: useState$G} = React$z;
+const React$B = await importShared('react');
+const {useEffect: useEffect$E,useMemo: useMemo$m,useState: useState$I} = React$B;
 function buildDeMetaById(program) {
   const m = /* @__PURE__ */ new Map();
   (program?.programStages || []).forEach(
@@ -100936,29 +101254,29 @@ function CollectionModal({
   flow,
   getEventDetails
 }) {
-  const [collectorDetails, setCollectorDetails] = useState$G(null);
+  const [collectorDetails, setCollectorDetails] = useState$I(null);
   const formSection = flow?.onApprove?.formSection || flow?.formSection || { fields: [] };
-  const [facilityUsers, setFacilityUsers] = useState$G([]);
+  const [facilityUsers, setFacilityUsers] = useState$I([]);
   const fields = Array.isArray(formSection?.fields) ? formSection.fields : [];
   const prefillCfg = formSection?.prefill || null;
   const formSectionSparePartFieldId = useMemo$m(
     () => findSparePartFieldIdFromSection(formSection),
     [formSection]
   );
-  const [formData, setFormData] = useState$G({});
-  const [loading, setLoading] = useState$G(true);
-  const [error, setError] = useState$G(null);
-  const [optionsCache, setOptionsCache] = useState$G(/* @__PURE__ */ new Map());
-  const [qtyError, setQtyError] = useState$G("");
-  const [saving, setSaving] = useState$G(false);
-  const [quantitiesId, setQuantitiesId] = useState$G({});
-  const [sparePartCollectionFieldId, setSparePartCollectionFieldId] = useState$G(
+  const [formData, setFormData] = useState$I({});
+  const [loading, setLoading] = useState$I(true);
+  const [error, setError] = useState$I(null);
+  const [optionsCache, setOptionsCache] = useState$I(/* @__PURE__ */ new Map());
+  const [qtyError, setQtyError] = useState$I("");
+  const [saving, setSaving] = useState$I(false);
+  const [quantitiesId, setQuantitiesId] = useState$I({});
+  const [sparePartCollectionFieldId, setSparePartCollectionFieldId] = useState$I(
     formSectionSparePartFieldId
   );
-  const [sparePartSelectedId, setSparePartSelectedId] = useState$G(null);
+  const [sparePartSelectedId, setSparePartSelectedId] = useState$I(null);
   const validationCfg = flow?.onApprove?.collectionValidation || flow?.collectionValidation || null;
-  const [collectionAllowed, setCollectionAllowed] = useState$G(true);
-  const [permissionChecked, setPermissionChecked] = useState$G(false);
+  const [collectionAllowed, setCollectionAllowed] = useState$I(true);
+  const [permissionChecked, setPermissionChecked] = useState$I(false);
   const byKey = useMemo$m(() => {
     const m = /* @__PURE__ */ new Map();
     fields.forEach((f) => f?.key && m.set(f.key, f));
@@ -100976,7 +101294,7 @@ function CollectionModal({
     ),
     [event]
   );
-  useEffect$C(() => {
+  useEffect$E(() => {
     let active = true;
     setSparePartCollectionFieldId(formSectionSparePartFieldId);
     setSparePartSelectedId(null);
@@ -101129,7 +101447,7 @@ function CollectionModal({
     }
     return null;
   };
-  useEffect$C(() => {
+  useEffect$E(() => {
     const init = async () => {
       if (!isOpen) return;
       setLoading(true);
@@ -101242,7 +101560,7 @@ function CollectionModal({
     };
     init();
   }, [isOpen]);
-  useEffect$C(() => {
+  useEffect$E(() => {
     const fieldId = sparePartCollectionFieldId || formSectionSparePartFieldId;
     if (!fieldId) {
       if (sparePartSelectedId) setSparePartSelectedId(null);
@@ -101264,7 +101582,7 @@ function CollectionModal({
     formSectionSparePartFieldId,
     sparePartSelectedId
   ]);
-  useEffect$C(() => {
+  useEffect$E(() => {
     if (!isOpen) {
       setPermissionChecked(false);
       return;
@@ -101294,7 +101612,7 @@ function CollectionModal({
     };
     check();
   }, [isOpen, flow, event]);
-  useEffect$C(() => {
+  useEffect$E(() => {
     const load = async () => {
       const result = await getRequestedApprovedCollectedQuantitiesId(
         program?.id,
@@ -101636,7 +101954,7 @@ function CollectionModal({
   };
   const isSaveDisabled = loading || fields.length === 0 || !!qtyError;
   const disablePositive = isSaveDisabled || saving || flow?.collectionOnlyForRequester && (!permissionChecked || !collectionAllowed);
-  useEffect$C(() => {
+  useEffect$E(() => {
     (async () => {
       if (isOpen) {
         const results = await getNameOfCollectorByFacilityOptionGroups({
@@ -101648,7 +101966,7 @@ function CollectionModal({
       }
     })();
   }, [isOpen]);
-  useEffect$C(() => {
+  useEffect$E(() => {
     const load = async () => {
       try {
         const res = await getUsersForAssignment();
@@ -101707,8 +102025,8 @@ function CollectionModal({
   );
 }
 
-const React$y = await importShared('react');
-const {useEffect: useEffect$B,useState: useState$F} = React$y;
+const React$A = await importShared('react');
+const {useEffect: useEffect$D,useState: useState$H} = React$A;
 function TrainingFeedbackModal({
   program,
   event,
@@ -101717,10 +102035,10 @@ function TrainingFeedbackModal({
   buttonLabel = "Training Feedback",
   fields = []
 }) {
-  const [formData, setFormData] = useState$F({});
-  const [loading, setLoading] = useState$F(false);
-  const [openModal, setOpenModal] = useState$F(false);
-  const [visibleFields, setVisibleFields] = useState$F([]);
+  const [formData, setFormData] = useState$H({});
+  const [loading, setLoading] = useState$H(false);
+  const [openModal, setOpenModal] = useState$H(false);
+  const [visibleFields, setVisibleFields] = useState$H([]);
   const handleSubmit = async () => {
     try {
       setLoading(true);
@@ -101818,7 +102136,7 @@ function TrainingFeedbackModal({
     });
     return visible;
   };
-  useEffect$B(() => {
+  useEffect$D(() => {
     if (openModal && fields.length > 0) {
       const initial = prefillFromEvent();
       const trainingTookPlaceField = fields.find((f) => f.key === "trainingTookPlace");
@@ -144256,7 +144574,7 @@ const xlsIcon = "/assets/microfrontends/memis/assets/xls.png";
 
 const docIcon = "/assets/microfrontends/memis/assets/doc.png";
 
-const {useEffect: useEffect$A,useState: useState$E} = await importShared('react');
+const {useEffect: useEffect$C,useState: useState$G} = await importShared('react');
 const EXPORT_OPTIONS = [
   { value: "pdf", label: "PDF Document", icon: pdfIcon },
   { value: "excel", label: "Excel Spreadsheet", icon: xlsIcon },
@@ -144277,9 +144595,9 @@ const ReportActionButtons = ({
   isSensitiveStatus,
   reportStatus
 }) => {
-  const [selectedFormat, setSelectedFormat] = useState$E("pdf");
-  const [isDesktopWeb, setIsDesktopWeb] = useState$E(window.innerWidth >= 992);
-  useEffect$A(() => {
+  const [selectedFormat, setSelectedFormat] = useState$G("pdf");
+  const [isDesktopWeb, setIsDesktopWeb] = useState$G(window.innerWidth >= 992);
+  useEffect$C(() => {
     const handleResize = () => {
       setIsDesktopWeb(window.innerWidth >= 992);
     };
@@ -144415,7 +144733,7 @@ const ReportActionButtons = ({
 };
 
 var define_process_env_default$1 = {};
-const {useState: useState$D,useContext: useContext$k,useCallback: useCallback$4,useEffect: useEffect$z,useMemo: useMemo$l,useRef: useRef$3} = await importShared('react');
+const {useState: useState$F,useContext: useContext$k,useCallback: useCallback$4,useEffect: useEffect$B,useMemo: useMemo$l,useRef: useRef$3} = await importShared('react');
 const DHIS_UID_REGEX$1 = /^[A-Za-z0-9]{11}$/;
 const TRACKER_PROGRAM_FIELDS = PROGRAM_STAGES_FIELDS + ",programTrackedEntityAttributes[mandatory,trackedEntityAttribute[id,name,formName,displayName,code,valueType,optionSetValue,optionSet[id,name,code,options[id,name,code]]]]";
 const PROGRAM_STAGE_FIELDS_PARAM = encodeURIComponent(TRACKER_PROGRAM_FIELDS);
@@ -144565,29 +144883,29 @@ const ReportExportButtons = ({
     [reportData?.dataValues]
   );
   const { programs } = useContext$k(MEMISContext.ProgramContext);
-  const [isGenerating, setIsGenerating] = useState$D(false);
-  const [showProgress, setShowProgress] = useState$D(false);
-  const [progressStage, setProgressStage] = useState$D("");
-  const [progressPercent, setProgressPercent] = useState$D(0);
-  const [analyticsData, setAnalyticsData] = useState$D(null);
-  const [error, setError] = useState$D(null);
-  const [isPreviewOpen, setIsPreviewOpen] = useState$D(false);
-  const [previewHtml, setPreviewHtml] = useState$D("");
-  const [isPreviewLoading, setIsPreviewLoading] = useState$D(false);
-  const [previewLoadingMessage, setPreviewLoadingMessage] = useState$D(
+  const [isGenerating, setIsGenerating] = useState$F(false);
+  const [showProgress, setShowProgress] = useState$F(false);
+  const [progressStage, setProgressStage] = useState$F("");
+  const [progressPercent, setProgressPercent] = useState$F(0);
+  const [analyticsData, setAnalyticsData] = useState$F(null);
+  const [error, setError] = useState$F(null);
+  const [isPreviewOpen, setIsPreviewOpen] = useState$F(false);
+  const [previewHtml, setPreviewHtml] = useState$F("");
+  const [isPreviewLoading, setIsPreviewLoading] = useState$F(false);
+  const [previewLoadingMessage, setPreviewLoadingMessage] = useState$F(
     "Preparing preview..."
   );
-  const [reportRequiresApproval, setReportRequiresApproval] = useState$D(false);
+  const [reportRequiresApproval, setReportRequiresApproval] = useState$F(false);
   const normalizedStatus = (reportData?.status || "").trim().toLowerCase();
-  const [isDesktopWeb, setIsDesktopWeb] = useState$D(window.innerWidth >= 992);
-  useEffect$z(() => {
+  const [isDesktopWeb, setIsDesktopWeb] = useState$F(window.innerWidth >= 992);
+  useEffect$B(() => {
     const handleResize = () => {
       setIsDesktopWeb(window.innerWidth >= 992);
     };
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
-  useEffect$z(() => {
+  useEffect$B(() => {
     const checkReportApprovalRequirement = async () => {
       try {
         const dataStoreData = await LocalForageServiceInstance.getItem("dataStore", "dataStore");
@@ -146766,8 +147084,8 @@ const taskController = async (event) => {
   }
 };
 
-const React$x = await importShared('react');
-const {useEffect: useEffect$y,useState: useState$C} = React$x;
+const React$z = await importShared('react');
+const {useEffect: useEffect$A,useState: useState$E} = React$z;
 function ScheduleTrainingModal({
   program,
   event,
@@ -146776,9 +147094,9 @@ function ScheduleTrainingModal({
   buttonLabel = "Schedule",
   trainingDateFieldId
 }) {
-  const [trainingDate, setTrainingDate] = useState$C("");
-  const [loading, setLoading] = useState$C(false);
-  const [openModal, setOpenModal] = useState$C(false);
+  const [trainingDate, setTrainingDate] = useState$E("");
+  const [loading, setLoading] = useState$E(false);
+  const [openModal, setOpenModal] = useState$E(false);
   const handleSubmit = async () => {
     try {
       setLoading(true);
@@ -146829,7 +147147,7 @@ function ScheduleTrainingModal({
     setTrainingDate("");
     setOpenModal(false);
   };
-  useEffect$y(() => {
+  useEffect$A(() => {
     if (openModal) {
       const existingDate = event?.dataValues?.find(
         (dv) => dv.dataElement === trainingDateFieldId
@@ -147043,8 +147361,15 @@ const reportRequireApprovalController = async (event, result, byDE) => {
 
 };
 
-await importShared('react');
+const React$y = await importShared('react');
+const {useEffect: useEffect$z,useState: useState$D} = React$y;
 function FormTitle({ title, crumbs }) {
+  const [name, setName] = useState$D("");
+  console.log({ crumbs, title });
+  useEffect$z(() => {
+    const n = crumbs?.length > 0 ? crumbs?.pop() : [0];
+    setName(n?.label === title ? title : n?.label);
+  }, [crumbs]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(
     IonHeader,
     {
@@ -147056,7 +147381,7 @@ function FormTitle({ title, crumbs }) {
           {
             className: "ion-padding custom-toolbar-data",
             children: [
-              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "form-page-title", children: title || "Form" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "form-page-title", children: name }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "form-title-divider" })
             ]
           }
@@ -147176,7 +147501,7 @@ const WardParticipantsDisplay = ({ value }) => {
   ] });
 };
 
-const {useEffect: useEffect$x,useState: useState$B,useMemo: useMemo$j} = await importShared('react');
+const {useEffect: useEffect$y,useState: useState$C,useMemo: useMemo$j} = await importShared('react');
 
 /**
  * Hook to load section visibility rules for event detail pages
@@ -147184,18 +147509,18 @@ const {useEffect: useEffect$x,useState: useState$B,useMemo: useMemo$j} = await i
  * @returns {Array} Array of visibility rules for the program
  */
 function useEventSectionVisibility(programId) {
-    const [config, setConfig] = useState$B(null);
-    const [tick, setTick] = useState$B(0);
+    const [config, setConfig] = useState$C(null);
+    const [tick, setTick] = useState$C(0);
 
     // Listen for external updates
-    useEffect$x(() => {
+    useEffect$y(() => {
         const onUpdate = () => setTick((n) => n + 1);
         window.addEventListener("memis:eventSectionVisibility:updated", onUpdate);
         return () => window.removeEventListener("memis:eventSectionVisibility:updated", onUpdate);
     }, []);
 
     // Fetch configuration from datastore
-    useEffect$x(() => {
+    useEffect$y(() => {
         let mounted = true;
         
         const fetchConfig = async () => {
@@ -147356,7 +147681,7 @@ function SectionNavButtons({ currentSection, prevSection, nextSection, onNavigat
   );
 }
 
-const {useState: useState$A} = await importShared('react');
+const {useState: useState$B} = await importShared('react');
 
 
 /**
@@ -147379,7 +147704,7 @@ const {useState: useState$A} = await importShared('react');
  *   // Pass them straight to <SectionNavButtons />.
  */
 function useExpandableSections() {
-    const [expandedSections, setExpandedSections] = useState$A({});
+    const [expandedSections, setExpandedSections] = useState$B({});
 
     /** Toggle a single section open / closed. */
     const toggleSection = (id) => {
@@ -147405,7 +147730,7 @@ function useExpandableSections() {
     return { expandedSections, toggleSection, navigateToSection };
 }
 
-const {useContext: useContext$j,useEffect: useEffect$w,useMemo: useMemo$i,useState: useState$z} = await importShared('react');
+const {useContext: useContext$j,useEffect: useEffect$x,useMemo: useMemo$i,useState: useState$A} = await importShared('react');
 const norm$1 = (s) => String(s ?? "").trim().toLowerCase();
 const truthy = (v) => {
   if (v === true) return true;
@@ -147444,51 +147769,51 @@ function EventPage() {
   const [
     showApprovalButtonBasedOnTransferType,
     setShowApprovalButtonBasedOnTransferType
-  ] = useState$z(false);
+  ] = useState$A(false);
   const { event: eventId } = useParams();
   const location = useLocation();
   const queryParams = new URLSearchParams(location.search);
   const navigate = useNavigate();
-  const [isApproved, setIsApproved] = useState$z(false);
-  const [uid] = useState$z(queryParams.get("uid") || "");
-  const [allocationTag] = useState$z(queryParams.get("q") || "");
+  const [isApproved, setIsApproved] = useState$A(false);
+  const [uid] = useState$A(queryParams.get("uid") || "");
+  const [allocationTag] = useState$A(queryParams.get("q") || "");
   const { programs } = useContext$j(MEMISContext.ProgramContext);
-  const [openModal, setOpenModal] = useState$z(false);
-  const [pg, setPg] = useState$z(null);
-  const [event, setEvent] = useState$z(null);
-  const [orgUnit, setOu] = useState$z({});
-  const [orgUnitNames, setOrgUnitNames] = useState$z({});
-  const [crumbs, setCrumbs] = useState$z([]);
-  const [user, setUser] = useState$z(null);
-  const [isUserCreateEvent, setIsUserCreateEvent] = useState$z(false);
-  const [userApprovalConfig, setUserApprovalConfig] = useState$z(null);
-  const [hideApproveButton, setHideApproveButton] = useState$z([]);
-  const [allocationsUserRoles, setAllocationsUserRoles] = useState$z({});
-  const [isAllocated, setIsAllocated] = useState$z(false);
-  const [allocationSection, setAllocationSection] = useState$z(null);
-  const [approvalStatusConfig, setApprovalStatusConfig] = useState$z(null);
-  const [loading, setLoading] = useState$z(true);
-  const [error, setError] = useState$z(null);
-  const [flowRules, setFlowRules] = useState$z(null);
-  const [openCollection, setOpenCollection] = useState$z(false);
-  const [programIndicatorAvailableCount, setProgramIndicatorAvailableCount] = useState$z(0);
-  const [declineReasonFieldId, setDeclineReasonFieldId] = useState$z(null);
-  const [fieldNames, setFieldNames] = useState$z({});
-  const [statusFieldId, setStatusFieldId] = useState$z(null);
-  const [statusOptionMap, setStatusOptionMap] = useState$z({});
-  const [programApprovalButtons, setProgramApprovalButtons] = useState$z([]);
-  const [reportRequiresApproval, setReportRequiresApproval] = useState$z(null);
-  const [dataStoreRaw, setDataStoreRaw] = useState$z(null);
-  const [infoCardExpanded, setInfoCardExpanded] = useState$z(false);
+  const [openModal, setOpenModal] = useState$A(false);
+  const [pg, setPg] = useState$A(null);
+  const [event, setEvent] = useState$A(null);
+  const [orgUnit, setOu] = useState$A({});
+  const [orgUnitNames, setOrgUnitNames] = useState$A({});
+  const [crumbs, setCrumbs] = useState$A([]);
+  const [user, setUser] = useState$A(null);
+  const [isUserCreateEvent, setIsUserCreateEvent] = useState$A(false);
+  const [userApprovalConfig, setUserApprovalConfig] = useState$A(null);
+  const [hideApproveButton, setHideApproveButton] = useState$A([]);
+  const [allocationsUserRoles, setAllocationsUserRoles] = useState$A({});
+  const [isAllocated, setIsAllocated] = useState$A(false);
+  const [allocationSection, setAllocationSection] = useState$A(null);
+  const [approvalStatusConfig, setApprovalStatusConfig] = useState$A(null);
+  const [loading, setLoading] = useState$A(true);
+  const [error, setError] = useState$A(null);
+  const [flowRules, setFlowRules] = useState$A(null);
+  const [openCollection, setOpenCollection] = useState$A(false);
+  const [programIndicatorAvailableCount, setProgramIndicatorAvailableCount] = useState$A(0);
+  const [declineReasonFieldId, setDeclineReasonFieldId] = useState$A(null);
+  const [fieldNames, setFieldNames] = useState$A({});
+  const [statusFieldId, setStatusFieldId] = useState$A(null);
+  const [statusOptionMap, setStatusOptionMap] = useState$A({});
+  const [programApprovalButtons, setProgramApprovalButtons] = useState$A([]);
+  const [reportRequiresApproval, setReportRequiresApproval] = useState$A(null);
+  const [dataStoreRaw, setDataStoreRaw] = useState$A(null);
+  const [infoCardExpanded, setInfoCardExpanded] = useState$A(false);
   const { expandedSections, toggleSection, navigateToSection } = useExpandableSections();
-  const [showRegisterButton, setShowRegisterButton] = useState$z(false);
-  const [showRegisterButtonByUserRole, setShowRegisterButtonByUserRole] = useState$z(false);
+  const [showRegisterButton, setShowRegisterButton] = useState$A(false);
+  const [showRegisterButtonByUserRole, setShowRegisterButtonByUserRole] = useState$A(false);
   const [
     openApprovalButtonWhenInNoFlowRules,
     setOpenApprovalButtonWhenInNoFlowRules
-  ] = useState$z(false);
-  const [filePreviewOpen, setFilePreviewOpen] = useState$z(false);
-  const [selectedFile, setSelectedFile] = useState$z({
+  ] = useState$A(false);
+  const [filePreviewOpen, setFilePreviewOpen] = useState$A(false);
+  const [selectedFile, setSelectedFile] = useState$A({
     fileId: null,
     fileName: null,
     valueType: null,
@@ -147820,12 +148145,12 @@ function EventPage() {
     if (statusLower === "under review") return "var(--ion-color-warning)";
     return "var(--ion-color-medium)";
   };
-  useEffect$w(() => {
+  useEffect$x(() => {
     if (eventId) {
       getEventDetails(eventId);
     }
   }, [eventId]);
-  useEffect$w(() => {
+  useEffect$x(() => {
     getUser();
   }, []);
   const getVal = (de) => {
@@ -148127,7 +148452,7 @@ function EventPage() {
       )
     );
   }, [approvalConfigList, user]);
-  useEffect$w(() => {
+  useEffect$x(() => {
     const rs = async () => {
       const gg = await hideApprovalButtonBasedOnTransferType(event, user);
       setShowApprovalButtonBasedOnTransferType(gg);
@@ -148690,8 +149015,8 @@ function EventPage() {
   ] });
 }
 
-const React$w = await importShared('react');
-const {useEffect: useEffect$v,useState: useState$y} = React$w;
+const React$x = await importShared('react');
+const {useEffect: useEffect$w,useState: useState$z} = React$x;
 function AccessDenied503({
   title = "Service Unavailable",
   message = "You do not have permissions to access this program.",
@@ -148699,8 +149024,8 @@ function AccessDenied503({
   actionText = "Go to Dashboard"
 }) {
   const navigate = useNavigate();
-  const [loading, setLoading] = useState$y(true);
-  useEffect$v(() => {
+  const [loading, setLoading] = useState$z(true);
+  useEffect$w(() => {
     const timer = setTimeout(() => {
       setLoading(false);
     }, 1e4);
@@ -148751,8 +149076,8 @@ function AccessDenied503({
   ) }) });
 }
 
-const React$v = await importShared('react');
-const {useEffect: useEffect$u} = React$v;
+const React$w = await importShared('react');
+const {useEffect: useEffect$v} = React$w;
 const NotFoundHandler = () => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(
     AccessDenied503,
@@ -148765,34 +149090,34 @@ const NotFoundHandler = () => {
   );
 };
 
+const React$v = await importShared('react');
+const {useState: useState$y} = React$v;
+
 const React$u = await importShared('react');
-const {useState: useState$x} = React$u;
+const {useContext: useContext$i,useState: useState$x} = React$u;
 
 const React$t = await importShared('react');
-const {useContext: useContext$i,useState: useState$w} = React$t;
+const {useEffect: useEffect$u,useMemo: useMemo$h,useState: useState$w} = React$t;
 
 const React$s = await importShared('react');
-const {useEffect: useEffect$t,useMemo: useMemo$h,useState: useState$v} = React$s;
+const {useContext: useContext$h,useState: useState$v,useEffect: useEffect$t,useMemo: useMemo$g} = React$s;
 
 const React$r = await importShared('react');
-const {useContext: useContext$h,useState: useState$u,useEffect: useEffect$s,useMemo: useMemo$g} = React$r;
+const {useState: useState$u,useEffect: useEffect$s,useMemo: useMemo$f} = React$r;
 
 const React$q = await importShared('react');
-const {useState: useState$t,useEffect: useEffect$r,useMemo: useMemo$f} = React$q;
-
-const React$p = await importShared('react');
-const {useEffect: useEffect$q,useMemo: useMemo$e,useState: useState$s} = React$p;
+const {useEffect: useEffect$r,useMemo: useMemo$e,useState: useState$t} = React$q;
 const ViewProgramSectionsAccess = ({ onEdit }) => {
-  const [confirmOpen, setConfirmOpen] = useState$s(false);
-  const [rowToDelete, setRowToDelete] = useState$s(null);
-  const [deleting, setDeleting] = useState$s(false);
-  const [sharingSettings, setSharingSettings] = useState$s([]);
-  const [rawData, seRawData] = useState$s(null);
-  const [loading, setLoading] = useState$s(true);
-  const [isMobile, setIsMobile] = useState$s(
+  const [confirmOpen, setConfirmOpen] = useState$t(false);
+  const [rowToDelete, setRowToDelete] = useState$t(null);
+  const [deleting, setDeleting] = useState$t(false);
+  const [sharingSettings, setSharingSettings] = useState$t([]);
+  const [rawData, seRawData] = useState$t(null);
+  const [loading, setLoading] = useState$t(true);
+  const [isMobile, setIsMobile] = useState$t(
     () => typeof window !== "undefined" ? window.matchMedia("(max-width: 576px)").matches : false
   );
-  useEffect$q(() => {
+  useEffect$r(() => {
     const mq = window.matchMedia("(max-width: 576px)");
     const handler = (e) => setIsMobile(e.matches);
     setIsMobile(mq.matches);
@@ -148872,7 +149197,7 @@ const ViewProgramSectionsAccess = ({ onEdit }) => {
       setRowToDelete(null);
     }
   };
-  useEffect$q(() => {
+  useEffect$r(() => {
     getSharingSettings();
   }, []);
   const openDeleteConfirm = (idx) => {
@@ -149049,15 +149374,15 @@ const ViewProgramSectionsAccess = ({ onEdit }) => {
   ] }) });
 };
 
-const React$o = await importShared('react');
-const {useContext: useContext$g,useEffect: useEffect$p,useState: useState$r} = React$o;
+const React$p = await importShared('react');
+const {useContext: useContext$g,useEffect: useEffect$q,useState: useState$s} = React$p;
 function SectionAccessUserRoles() {
   const { programs } = useContext$g(MEMISContext.ProgramContext);
   const { userRoles } = useContext$g(MEMISContext.UserRolesContext);
-  const [sections, setSections] = useState$r([]);
-  const [formActive, setFormActive] = useState$r(false);
-  const [isLoading, setIsLoading] = useState$r(false);
-  const [query, setQuery] = useState$r("");
+  const [sections, setSections] = useState$s([]);
+  const [formActive, setFormActive] = useState$s(false);
+  const [isLoading, setIsLoading] = useState$s(false);
+  const [query, setQuery] = useState$s("");
   const location = useLocation();
   const navigate = useNavigate();
   const accessRights = [
@@ -149066,10 +149391,10 @@ function SectionAccessUserRoles() {
     { id: "update", name: "Update" },
     { id: "delete", name: "Delete" }
   ];
-  const [programId, setProgramId] = useState$r("");
-  const [sectionId, setSectionId] = useState$r("");
-  const [userRole, setUserRole] = useState$r("");
-  const [selectedRights, setSelectedRights] = useState$r([]);
+  const [programId, setProgramId] = useState$s("");
+  const [sectionId, setSectionId] = useState$s("");
+  const [userRole, setUserRole] = useState$s("");
+  const [selectedRights, setSelectedRights] = useState$s([]);
   const sectionsData = (programIdToUse, preselectSectionId = null) => {
     if (!programIdToUse) return;
     const program = programs?.find((p) => p.id === programIdToUse);
@@ -149178,7 +149503,7 @@ function SectionAccessUserRoles() {
       setIsLoading(false);
     }
   };
-  useEffect$p(() => {
+  useEffect$q(() => {
     if (programId) sectionsData(programId);
   }, [programs, programId]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(IonPage, { className: "section-access-user-roles", children: [
@@ -149323,8 +149648,8 @@ function SectionAccessUserRoles() {
   ] });
 }
 
-const React$n = await importShared('react');
-const {useContext: useContext$f,useState: useState$q,useEffect: useEffect$o,useMemo: useMemo$d} = React$n;
+const React$o = await importShared('react');
+const {useContext: useContext$f,useState: useState$r,useEffect: useEffect$p,useMemo: useMemo$d} = React$o;
 
 const {createPortal: createPortal$1} = await importShared('react-dom');
 const DS_KEY = "enrollmentAccessSettings";
@@ -149332,16 +149657,16 @@ const DS_PATH = `dataStore/memis/${DS_KEY}`;
 const TEXT_MD = { color: "#000", fontSize: 15, lineHeight: 1.35 };
 const HEAD_MD = { color: "#000", fontSize: 17, lineHeight: 1.3, margin: 0 };
 function InlineEditor({ open, onClose, onSave, programs, roles, initial, usedProgramIds }) {
-  const [programId, setProgramId] = useState$q(initial?.programId || "");
-  const [roleIds, setRoleIds] = useState$q(initial?.roleIds || []);
-  const [query, setQuery] = useState$q("");
-  const [isMobile, setIsMobile] = useState$q(() => window.innerWidth <= 576);
-  useEffect$o(() => {
+  const [programId, setProgramId] = useState$r(initial?.programId || "");
+  const [roleIds, setRoleIds] = useState$r(initial?.roleIds || []);
+  const [query, setQuery] = useState$r("");
+  const [isMobile, setIsMobile] = useState$r(() => window.innerWidth <= 576);
+  useEffect$p(() => {
     const onResize = () => setIsMobile(window.innerWidth <= 576);
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, []);
-  useEffect$o(() => {
+  useEffect$p(() => {
     setProgramId(initial?.programId || "");
     setRoleIds(initial?.roleIds || []);
     setQuery("");
@@ -149561,17 +149886,17 @@ function InlineEditor({ open, onClose, onSave, programs, roles, initial, usedPro
   );
 }
 function EnrollmentAccessSettings() {
-  const [rows, setRows] = useState$q([]);
-  const [loading, setLoading] = useState$q(true);
-  const [confirmIdx, setConfirmIdx] = useState$q(null);
-  const [editorOpen, setEditorOpen] = useState$q(false);
-  const [editRow, setEditRow] = useState$q(null);
+  const [rows, setRows] = useState$r([]);
+  const [loading, setLoading] = useState$r(true);
+  const [confirmIdx, setConfirmIdx] = useState$r(null);
+  const [editorOpen, setEditorOpen] = useState$r(false);
+  const [editRow, setEditRow] = useState$r(null);
   const programsCtx = useContext$f(MEMISContext.ProgramContext);
   const rolesCtx = useContext$f(MEMISContext.UserRolesContext);
   const programsReady = !!programsCtx?.programs?.length;
   const rolesReady = !!rolesCtx?.userRoles?.length;
-  const [isMobile, setIsMobile] = useState$q(() => window.innerWidth <= 576);
-  useEffect$o(() => {
+  const [isMobile, setIsMobile] = useState$r(() => window.innerWidth <= 576);
+  useEffect$p(() => {
     const onResize = () => setIsMobile(window.innerWidth <= 576);
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
@@ -149610,7 +149935,7 @@ function EnrollmentAccessSettings() {
       return null;
     }
   };
-  useEffect$o(() => {
+  useEffect$p(() => {
     const load = async () => {
       if (!programsReady || !rolesReady) return;
       const cached = readCache();
@@ -149884,30 +150209,30 @@ const Geolocation = registerPlugin('Geolocation', {
 });
 f$4();
 
-const React$m = await importShared('react');
-const {useContext: useContext$e,useEffect: useEffect$n,useMemo: useMemo$c,useState: useState$p} = React$m;
+const React$n = await importShared('react');
+const {useContext: useContext$e,useEffect: useEffect$o,useMemo: useMemo$c,useState: useState$q} = React$n;
 const PAGE_SIZE$3 = 50;
 const MOBILE_BREAKPOINT$3 = 768;
 const WardsSettings = () => {
   const userRoleCanAdd = "vGr0Exf3SRX";
   const { fetchOrgUnits } = useContext$e(MEMISContext.UserContext);
   const { refreshUser } = useContext$e(MEMISContext.UserRolesContext);
-  const [wards, setWards] = useState$p([]);
-  const [memisFacilities, setMemisFacilities] = useState$p([]);
-  const [availableFacilities, setAvailableFacilities] = useState$p([]);
-  const [memisGroupId, setMemisGroupId] = useState$p(null);
-  const [parentFacilities, setParentFacilities] = useState$p([]);
-  const [hasAdminRole, setHasAdminRole] = useState$p(false);
-  const [isLoading, setIsLoading] = useState$p(false);
-  const [openModal, setOpenModal] = useState$p(false);
-  const [openFacilityModal, setOpenFacilityModal] = useState$p(false);
-  const [search, setSearch] = useState$p("");
-  const [page, setPage] = useState$p(1);
-  const [locating, setLocating] = useState$p(false);
-  const [isMobile, setIsMobile] = useState$p(
+  const [wards, setWards] = useState$q([]);
+  const [memisFacilities, setMemisFacilities] = useState$q([]);
+  const [availableFacilities, setAvailableFacilities] = useState$q([]);
+  const [memisGroupId, setMemisGroupId] = useState$q(null);
+  const [parentFacilities, setParentFacilities] = useState$q([]);
+  const [hasAdminRole, setHasAdminRole] = useState$q(false);
+  const [isLoading, setIsLoading] = useState$q(false);
+  const [openModal, setOpenModal] = useState$q(false);
+  const [openFacilityModal, setOpenFacilityModal] = useState$q(false);
+  const [search, setSearch] = useState$q("");
+  const [page, setPage] = useState$q(1);
+  const [locating, setLocating] = useState$q(false);
+  const [isMobile, setIsMobile] = useState$q(
     window.innerWidth < MOBILE_BREAKPOINT$3
   );
-  const [form, setForm] = useState$p({
+  const [form, setForm] = useState$q({
     name: "",
     code: "",
     shortName: "",
@@ -149916,23 +150241,23 @@ const WardsSettings = () => {
     latitude: "",
     longitude: ""
   });
-  const [saving, setSaving] = useState$p(false);
-  const [toast, setToast] = useState$p({
+  const [saving, setSaving] = useState$q(false);
+  const [toast, setToast] = useState$q({
     open: false,
     message: "",
     color: "success"
   });
-  const [selectedUser, setSelectedUser] = useState$p(null);
-  const [selectedWard, setSelectedWard] = useState$p(null);
-  const [selectedFacility, setSelectedFacility] = useState$p(null);
-  const [errors, setErrors] = useState$p({});
-  const [submitted, setSubmitted] = useState$p(false);
-  const [viewMode, setViewMode] = useState$p("user");
+  const [selectedUser, setSelectedUser] = useState$q(null);
+  const [selectedWard, setSelectedWard] = useState$q(null);
+  const [selectedFacility, setSelectedFacility] = useState$q(null);
+  const [errors, setErrors] = useState$q({});
+  const [submitted, setSubmitted] = useState$q(false);
+  const [viewMode, setViewMode] = useState$q("user");
   const navigate = useNavigate();
-  const [users, setUsers] = useState$p([]);
-  const [wardUsers, setWardUsers] = useState$p([]);
-  const [usersToRemove, setUsersToRemove] = useState$p([]);
-  const [confirmDelete, setConfirmDelete] = useState$p({
+  const [users, setUsers] = useState$q([]);
+  const [wardUsers, setWardUsers] = useState$q([]);
+  const [usersToRemove, setUsersToRemove] = useState$q([]);
+  const [confirmDelete, setConfirmDelete] = useState$q({
     open: false,
     facility: null
   });
@@ -149991,15 +150316,15 @@ const WardsSettings = () => {
       console.log({ error });
     }
   };
-  useEffect$n(() => {
+  useEffect$o(() => {
     getOrganisationUnits();
   }, []);
-  useEffect$n(() => {
+  useEffect$o(() => {
     if (selectedFacility) {
       getUsers();
     }
   }, [selectedFacility]);
-  useEffect$n(() => {
+  useEffect$o(() => {
     const resize = () => {
       setIsMobile(window.innerWidth < MOBILE_BREAKPOINT$3);
     };
@@ -150018,7 +150343,7 @@ const WardsSettings = () => {
     const end = start + PAGE_SIZE$3;
     return filteredWards.slice(start, end);
   }, [filteredWards, page]);
-  useEffect$n(() => {
+  useEffect$o(() => {
     setPage(1);
   }, [search]);
   const nextPage = () => {
@@ -150348,12 +150673,12 @@ const WardsSettings = () => {
       setWardUsers([]);
     }
   };
-  useEffect$n(() => {
+  useEffect$o(() => {
     if (selectedWard) {
       getWardUsers(selectedWard);
     }
   }, [selectedWard]);
-  useEffect$n(() => {
+  useEffect$o(() => {
     const load = async () => {
       const res = await LocalForageServiceInstance.getItem("userRes", "user");
       const hasRole = res?.userRoles?.some(
@@ -151121,8 +151446,8 @@ const cardRow = {
   fontSize: "14px"
 };
 
-const React$l = await importShared('react');
-const {useEffect: useEffect$m,useMemo: useMemo$b,useState: useState$o} = React$l;
+const React$m = await importShared('react');
+const {useEffect: useEffect$n,useMemo: useMemo$b,useState: useState$p} = React$m;
 const MOBILE_BREAKPOINT$2 = 992;
 const PAGE_SIZE$2 = 50;
 const MetadataSettings = () => {
@@ -151138,25 +151463,25 @@ const MetadataSettings = () => {
       position: "top"
     });
   };
-  const [optionSets, setOptionSets] = useState$o([]);
-  const [selectedSetId, setSelectedSetId] = useState$o(null);
-  const [searchOptionSet, setSearchOptionSet] = useState$o("");
-  const [searchOptions, setSearchOptions] = useState$o("");
-  const [isLoading, setIsLoading] = useState$o(false);
-  const [isSubmitting, setIsSubmitting] = useState$o(false);
-  const [loadingMessage, setLoadingMessage] = useState$o("");
-  const [page, setPage] = useState$o(1);
-  const [isMobile, setIsMobile] = useState$o(
+  const [optionSets, setOptionSets] = useState$p([]);
+  const [selectedSetId, setSelectedSetId] = useState$p(null);
+  const [searchOptionSet, setSearchOptionSet] = useState$p("");
+  const [searchOptions, setSearchOptions] = useState$p("");
+  const [isLoading, setIsLoading] = useState$p(false);
+  const [isSubmitting, setIsSubmitting] = useState$p(false);
+  const [loadingMessage, setLoadingMessage] = useState$p("");
+  const [page, setPage] = useState$p(1);
+  const [isMobile, setIsMobile] = useState$p(
     window.innerWidth < MOBILE_BREAKPOINT$2
   );
-  const [showAddModal, setShowAddModal] = useState$o(false);
-  const [showBulkModal, setShowBulkModal] = useState$o(false);
-  const [newOption, setNewOption] = useState$o({
+  const [showAddModal, setShowAddModal] = useState$p(false);
+  const [showBulkModal, setShowBulkModal] = useState$p(false);
+  const [newOption, setNewOption] = useState$p({
     name: "",
     code: ""
   });
-  const [bulkText, setBulkText] = useState$o("");
-  useEffect$m(() => {
+  const [bulkText, setBulkText] = useState$p("");
+  useEffect$n(() => {
     const resize = () => {
       setIsMobile(window.innerWidth < MOBILE_BREAKPOINT$2);
     };
@@ -151199,7 +151524,7 @@ const MetadataSettings = () => {
       setIsLoading(false);
     }
   };
-  useEffect$m(() => {
+  useEffect$n(() => {
     loadMetadata();
   }, []);
   const persistOptionSets = async (data) => {
@@ -151233,7 +151558,7 @@ const MetadataSettings = () => {
     const end = start + PAGE_SIZE$2;
     return filteredOptions.slice(start, end);
   }, [filteredOptions, page]);
-  useEffect$m(() => {
+  useEffect$n(() => {
     setPage(1);
   }, [searchOptions, selectedSetId]);
   const totalOptions = useMemo$b(() => {
@@ -152015,16 +152340,16 @@ const DatasetGeneralForm = ({
   );
 };
 
-const React$k = await importShared('react');
-const {useState: useState$n,useEffect: useEffect$l,useMemo: useMemo$a} = React$k;
+const React$l = await importShared('react');
+const {useState: useState$o,useEffect: useEffect$m,useMemo: useMemo$a} = React$l;
 const StockThresholdSettings = () => {
-  const [loading, setLoading] = useState$n(true);
-  const [dataSets, setDataSets] = useState$n([]);
-  const [selectedDataSet, setSelectedDataSet] = useState$n("");
-  const [selectedFacility, setSelectedFacility] = useState$n("");
-  const [selectedPeriod, setSelectedPeriod] = useState$n("");
-  const [formData, setFormData] = useState$n({});
-  const [userFacility, setUserFacility] = useState$n([]);
+  const [loading, setLoading] = useState$o(true);
+  const [dataSets, setDataSets] = useState$o([]);
+  const [selectedDataSet, setSelectedDataSet] = useState$o("");
+  const [selectedFacility, setSelectedFacility] = useState$o("");
+  const [selectedPeriod, setSelectedPeriod] = useState$o("");
+  const [formData, setFormData] = useState$o({});
+  const [userFacility, setUserFacility] = useState$o([]);
   const selectedDatasetObject = useMemo$a(() => {
     return dataSets.find((dts) => dts?.id === selectedDataSet);
   }, [selectedDataSet, dataSets]);
@@ -152042,7 +152367,7 @@ const StockThresholdSettings = () => {
       setLoading(false);
     }
   };
-  useEffect$l(() => {
+  useEffect$m(() => {
     loadData();
   }, []);
   const handleChange = (id, value) => {
@@ -152199,8 +152524,8 @@ const StockThresholdSettings = () => {
   ] });
 };
 
-const React$j = await importShared('react');
-const {useEffect: useEffect$k,useMemo: useMemo$9,useState: useState$m} = React$j;
+const React$k = await importShared('react');
+const {useEffect: useEffect$l,useMemo: useMemo$9,useState: useState$n} = React$k;
 const MOBILE_BREAKPOINT$1 = 992;
 const PAGE_SIZE$1 = 20;
 const TRANSFER_OUTSIDE_FACILITY_ID = "JatHbI81626";
@@ -152208,18 +152533,18 @@ const UsersSettings = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const queryParams = new URLSearchParams(location.search);
-  const [users, setUsers] = useState$m([]);
-  const [userRoles, setUserRoles] = useState$m([]);
-  const [selectedRoleId, setSelectedRoleId] = useState$m(null);
-  const [processingUserId, setProcessingUserId] = useState$m(null);
-  const [searchRole, setSearchRole] = useState$m("");
-  const [searchUser, setSearchUser] = useState$m("");
-  const [isLoading, setIsLoading] = useState$m(false);
-  const [page, setPage] = useState$m(1);
-  const [isMobile, setIsMobile] = useState$m(
+  const [users, setUsers] = useState$n([]);
+  const [userRoles, setUserRoles] = useState$n([]);
+  const [selectedRoleId, setSelectedRoleId] = useState$n(null);
+  const [processingUserId, setProcessingUserId] = useState$n(null);
+  const [searchRole, setSearchRole] = useState$n("");
+  const [searchUser, setSearchUser] = useState$n("");
+  const [isLoading, setIsLoading] = useState$n(false);
+  const [page, setPage] = useState$n(1);
+  const [isMobile, setIsMobile] = useState$n(
     window.innerWidth < MOBILE_BREAKPOINT$1
   );
-  useEffect$k(() => {
+  useEffect$l(() => {
     const resize = () => setIsMobile(window.innerWidth < MOBILE_BREAKPOINT$1);
     window.addEventListener("resize", resize);
     return () => window.removeEventListener("resize", resize);
@@ -152242,7 +152567,7 @@ const UsersSettings = () => {
       setIsLoading(false);
     }
   };
-  useEffect$k(() => {
+  useEffect$l(() => {
     loadUsers();
   }, [location]);
   const canManageTransferOutside = (user) => {
@@ -152272,7 +152597,7 @@ const UsersSettings = () => {
     const start = (page - 1) * PAGE_SIZE$1;
     return filteredUsers.slice(start, start + PAGE_SIZE$1);
   }, [filteredUsers, page]);
-  useEffect$k(() => {
+  useEffect$l(() => {
     setPage(1);
   }, [searchUser, selectedRoleId]);
   const handleManageTransferOutside = async (user) => {
@@ -152564,12 +152889,12 @@ const loaderStyle = {
   height: "100%"
 };
 
-const React$i = await importShared('react');
-const {useEffect: useEffect$j,useState: useState$l} = React$i;
+const React$j = await importShared('react');
+const {useEffect: useEffect$k,useState: useState$m} = React$j;
 function Settings() {
   const navigate = useNavigate();
-  const [hasAccess, setHasAccess] = useState$l(null);
-  useEffect$j(() => {
+  const [hasAccess, setHasAccess] = useState$m(null);
+  useEffect$k(() => {
     const loadAccess = async () => {
       try {
         const res = await canAccessSettings();
@@ -152627,8 +152952,8 @@ function Settings() {
   ] });
 }
 
-const React$h = await importShared('react');
-const {useContext: useContext$d,useMemo: useMemo$8} = React$h;
+const React$i = await importShared('react');
+const {useContext: useContext$d,useMemo: useMemo$8} = React$i;
 function ProgramAccessGuard({ children, programId }) {
   const { program } = useParams();
   const permissions = useContext$d(MEMISContext.PermissionContext);
@@ -152657,8 +152982,8 @@ function ProgramAccessGuard({ children, programId }) {
   return children;
 }
 
-const React$g = await importShared('react');
-const {useContext: useContext$c,useEffect: useEffect$i,useState: useState$k} = React$g;
+const React$h = await importShared('react');
+const {useContext: useContext$c,useEffect: useEffect$j,useState: useState$l} = React$h;
 const ON_BEHALF_CHECKBOX_ID = "FZ6Ok8cxUAK";
 const ON_BEHALF_FIELDS = ["nqyZpADgXvK", "l9p0GYnmzpm"];
 const A$3 = (x) => Array.isArray(x) ? x : [];
@@ -152671,21 +152996,21 @@ function UpdateCollectionStatus({
   buttonPositiveName = "Save"
 }) {
   const { program, tei, stage, evnt } = useParams();
-  const [fields, setFields] = useState$k([]);
-  const [formData, setFormData] = useState$k({});
-  const [loading, setLoading] = useState$k(true);
-  const [saving, setSaving] = useState$k(false);
-  const [error, setError] = useState$k(null);
-  const [openModal, setOpenModal] = useState$k(false);
-  const [visibleFields, setVisibleFields] = useState$k([]);
-  const [targetProgram, setTargetProgram] = useState$k(null);
-  const [equipmentOptions, setEquipmentOptions] = useState$k({});
-  const [programDataTEI, setProgramDataTEI] = useState$k([]);
-  const [facilityUsers, setFacilityUsers] = useState$k([]);
-  const [currentUsername, setCurrentUsername] = useState$k("");
-  const [autofillConfig, setAutofillConfig] = useState$k(null);
-  const [collectingOnBehalf, setCollectingOnBehalf] = useState$k(false);
-  useEffect$i(() => {
+  const [fields, setFields] = useState$l([]);
+  const [formData, setFormData] = useState$l({});
+  const [loading, setLoading] = useState$l(true);
+  const [saving, setSaving] = useState$l(false);
+  const [error, setError] = useState$l(null);
+  const [openModal, setOpenModal] = useState$l(false);
+  const [visibleFields, setVisibleFields] = useState$l([]);
+  const [targetProgram, setTargetProgram] = useState$l(null);
+  const [equipmentOptions, setEquipmentOptions] = useState$l({});
+  const [programDataTEI, setProgramDataTEI] = useState$l([]);
+  const [facilityUsers, setFacilityUsers] = useState$l([]);
+  const [currentUsername, setCurrentUsername] = useState$l("");
+  const [autofillConfig, setAutofillConfig] = useState$l(null);
+  const [collectingOnBehalf, setCollectingOnBehalf] = useState$l(false);
+  useEffect$j(() => {
     const userData = localStorage.getItem("memisCredentials");
     if (userData) {
       try {
@@ -152998,13 +153323,13 @@ function UpdateCollectionStatus({
     setOpenModal(false);
     setCollectingOnBehalf(false);
   };
-  useEffect$i(() => {
+  useEffect$j(() => {
     getFields();
   }, []);
-  useEffect$i(() => {
+  useEffect$j(() => {
     getUsers();
   }, [fields]);
-  useEffect$i(() => {
+  useEffect$j(() => {
     if (openModal && fields.length > 0 && autofillConfig) {
       setVisibleFields(fields.map((f) => f.id));
       const initialData = {};
@@ -153093,8 +153418,8 @@ const prefillAcknowledgingReceiver = async (allocationData) => {
   }
 };
 
-const React$f = await importShared('react');
-const {useContext: useContext$b,useEffect: useEffect$h,useState: useState$j} = React$f;
+const React$g = await importShared('react');
+const {useContext: useContext$b,useEffect: useEffect$i,useState: useState$k} = React$g;
 const A$2 = (x) => Array.isArray(x) ? x : [];
 function AcknowledgeCollectionStatus({
   program,
@@ -153105,19 +153430,19 @@ function AcknowledgeCollectionStatus({
   buttonPositiveName = "Save",
   prefillReceiverName
 }) {
-  const [fields, setFields] = useState$j([]);
-  const [formData, setFormData] = useState$j({});
-  const [loading, setLoading] = useState$j(true);
-  const [disabledList, setDisabledList] = useState$j([]);
-  const [saving, setSaving] = useState$j(false);
-  const [error, setError] = useState$j(null);
-  const [openModal, setOpenModal] = useState$j(false);
-  const [visibleFields, setVisibleFields] = useState$j([]);
-  const [targetProgram, setTargetProgram] = useState$j(null);
-  const [equipmentOptions, setEquipmentOptions] = useState$j({});
-  const [programDataTEI, setProgramDataTEI] = useState$j([]);
-  const [facilityUsers, setFacilityUsers] = useState$j([]);
-  useEffect$h(() => {
+  const [fields, setFields] = useState$k([]);
+  const [formData, setFormData] = useState$k({});
+  const [loading, setLoading] = useState$k(true);
+  const [disabledList, setDisabledList] = useState$k([]);
+  const [saving, setSaving] = useState$k(false);
+  const [error, setError] = useState$k(null);
+  const [openModal, setOpenModal] = useState$k(false);
+  const [visibleFields, setVisibleFields] = useState$k([]);
+  const [targetProgram, setTargetProgram] = useState$k(null);
+  const [equipmentOptions, setEquipmentOptions] = useState$k({});
+  const [programDataTEI, setProgramDataTEI] = useState$k([]);
+  const [facilityUsers, setFacilityUsers] = useState$k([]);
+  useEffect$i(() => {
     const load = async () => {
       try {
         const res = await getUsersForAssignment();
@@ -153346,10 +153671,10 @@ function AcknowledgeCollectionStatus({
     setError(null);
     setOpenModal(false);
   };
-  useEffect$h(() => {
+  useEffect$i(() => {
     getFields();
   }, []);
-  useEffect$h(() => {
+  useEffect$i(() => {
     const load = async () => {
       if (openModal && fields.length > 0) {
         const initial = {};
@@ -153398,41 +153723,41 @@ function AcknowledgeCollectionStatus({
   ] });
 }
 
-const {useContext: useContext$a,useEffect: useEffect$g,useState: useState$i} = await importShared('react');
+const {useContext: useContext$a,useEffect: useEffect$h,useState: useState$j} = await importShared('react');
 const {createPortal} = await importShared('react-dom');
 const displayVal = (val) => val === null || val === void 0 || val === "" ? "N/A" : val;
 function DeregistrationEventView() {
   const { program, tei, stage, evnt } = useParams();
   useSearchParams();
   const navigate = useNavigate();
-  const [pg, setPg] = useState$i();
-  const [event, setEvent] = useState$i();
-  const [orgUnit, setOu] = useState$i();
-  const [programData, setProgramData] = useState$i(null);
-  const [ouName, setName] = useState$i();
-  const [crumbs, setCrumbs] = useState$i([{
+  const [pg, setPg] = useState$j();
+  const [event, setEvent] = useState$j();
+  const [orgUnit, setOu] = useState$j();
+  const [programData, setProgramData] = useState$j(null);
+  const [ouName, setName] = useState$j();
+  const [crumbs, setCrumbs] = useState$j([{
     label: "Home",
     ref: "/memis"
   }]);
   const { user } = useContext$a(MEMISContext.UserRolesContext);
-  const [currentUser, setCurrentUser] = useState$i(null);
-  const [confirmingDeregistration, setConfirmingDeregistration] = useState$i(false);
-  const [showConfirmAlert, setShowConfirmAlert] = useState$i(false);
-  const [equipmentState, setEquipmentState] = useState$i(null);
-  const [activeSectionModal, setActiveSectionModal] = useState$i(null);
-  const [modalSectionData, setModalSectionData] = useState$i(null);
-  const [sectionFormData, setSectionFormData] = useState$i({});
-  const [savingSectionData, setSavingSectionData] = useState$i(false);
-  const [filePreviewOpen, setFilePreviewOpen] = useState$i(false);
-  const [previewFileId, setPreviewFileId] = useState$i(null);
-  const [previewFileName, setPreviewFileName] = useState$i(null);
-  const [previewValueType, setPreviewValueType] = useState$i(null);
-  const [previewAttributeId, setPreviewAttributeId] = useState$i(null);
-  const [infoCardExpanded, setInfoCardExpanded] = useState$i(false);
-  const [expandedSections, setExpandedSections] = useState$i({});
-  const [dataStoreData, setDataStoreData] = useState$i({});
-  const [programsLocalData, setProgramsLocalData] = useState$i([]);
-  const [userOrganisationUnits, setUserOrganisationUnits] = useState$i([]);
+  const [currentUser, setCurrentUser] = useState$j(null);
+  const [confirmingDeregistration, setConfirmingDeregistration] = useState$j(false);
+  const [showConfirmAlert, setShowConfirmAlert] = useState$j(false);
+  const [equipmentState, setEquipmentState] = useState$j(null);
+  const [activeSectionModal, setActiveSectionModal] = useState$j(null);
+  const [modalSectionData, setModalSectionData] = useState$j(null);
+  const [sectionFormData, setSectionFormData] = useState$j({});
+  const [savingSectionData, setSavingSectionData] = useState$j(false);
+  const [filePreviewOpen, setFilePreviewOpen] = useState$j(false);
+  const [previewFileId, setPreviewFileId] = useState$j(null);
+  const [previewFileName, setPreviewFileName] = useState$j(null);
+  const [previewValueType, setPreviewValueType] = useState$j(null);
+  const [previewAttributeId, setPreviewAttributeId] = useState$j(null);
+  const [infoCardExpanded, setInfoCardExpanded] = useState$j(false);
+  const [expandedSections, setExpandedSections] = useState$j({});
+  const [dataStoreData, setDataStoreData] = useState$j({});
+  const [programsLocalData, setProgramsLocalData] = useState$j([]);
+  const [userOrganisationUnits, setUserOrganisationUnits] = useState$j([]);
   const formatDate = (isoString) => {
     if (!isoString) return "";
     const date = new Date(isoString);
@@ -153581,12 +153906,12 @@ function DeregistrationEventView() {
       [id]: !prev[id]
     }));
   };
-  useEffect$g(() => {
+  useEffect$h(() => {
     getEventDetails(evnt, stage);
     getCurrentUser();
     fetchEquipmentState();
   }, [evnt, stage, dataStoreData, programsLocalData, userOrganisationUnits]);
-  useEffect$g(() => {
+  useEffect$h(() => {
     fetchOuValues();
   }, [event, pg]);
   const getSectionAccess = (sectionId) => {
@@ -154046,7 +154371,7 @@ function DeregistrationEventView() {
     return { status: "pending", label: "Pending Review", color: "medium", icon: timeOutline };
   };
   const eventStatus = getEventStatus();
-  useEffect$g(() => {
+  useEffect$h(() => {
     const load = async () => {
       try {
         const [dataStoreResponse, programsResponse, userOrganisationUnitsResponse] = await Promise.all([
@@ -154341,17 +154666,17 @@ function DeregistrationEventView() {
   ] });
 }
 
-const React$e = await importShared('react');
-const {useCallback: useCallback$3,useEffect: useEffect$f,useMemo: useMemo$7,useState: useState$h} = React$e;
+const React$f = await importShared('react');
+const {useCallback: useCallback$3,useEffect: useEffect$g,useMemo: useMemo$7,useState: useState$i} = React$f;
 function ConfirmMaintenanceModal({ program, event, section, getEventDetails, buttonLabel }) {
-  const [open, setOpen] = useState$h(false);
-  const [matches, setMatches] = useState$h([]);
-  const [saving, setSaving] = useState$h(false);
-  const [loading, setLoading] = useState$h(true);
-  const [decisionValue, setDecisionValue] = useState$h("");
-  const [user, setUser] = useState$h(null);
-  const [maintenanceCfg, setMaintenanceCfg] = useState$h(null);
-  useEffect$f(() => {
+  const [open, setOpen] = useState$i(false);
+  const [matches, setMatches] = useState$i([]);
+  const [saving, setSaving] = useState$i(false);
+  const [loading, setLoading] = useState$i(true);
+  const [decisionValue, setDecisionValue] = useState$i("");
+  const [user, setUser] = useState$i(null);
+  const [maintenanceCfg, setMaintenanceCfg] = useState$i(null);
+  useEffect$g(() => {
     (async () => {
       setLoading(true);
       try {
@@ -154366,7 +154691,7 @@ function ConfirmMaintenanceModal({ program, event, section, getEventDetails, but
       }
     })();
   }, [program?.id, section?.id, event?.programStage]);
-  useEffect$f(() => {
+  useEffect$g(() => {
     (async () => {
       try {
         const me = await dataStore.get(
@@ -154624,8 +154949,8 @@ const hideAcknowledgeButton = async (allocationData) => {
   }
 };
 
-const React$d = await importShared('react');
-const {useEffect: useEffect$e,useState: useState$g} = React$d;
+const React$e = await importShared('react');
+const {useEffect: useEffect$f,useState: useState$h} = React$e;
 const A$1 = (x) => Array.isArray(x) ? x : [];
 function Asseng({
   event,
@@ -154634,12 +154959,12 @@ function Asseng({
   getVal,
   elements
 }) {
-  const [openModal, setOpenModal] = useState$g(false);
-  const [formData, setFormData] = useState$g({});
-  const [options, setOptions] = useState$g([]);
-  const [saving, setSaving] = useState$g(false);
-  const [error, setError] = useState$g(null);
-  const [facilityUsers, setFacilityUsers] = useState$g([]);
+  const [openModal, setOpenModal] = useState$h(false);
+  const [formData, setFormData] = useState$h({});
+  const [options, setOptions] = useState$h([]);
+  const [saving, setSaving] = useState$h(false);
+  const [error, setError] = useState$h(null);
+  const [facilityUsers, setFacilityUsers] = useState$h([]);
   let buttonPositiveName = "Save";
   const responsibleEngineer = section?.dataElements.find(
     (e) => e.id === "ikEZkhoaTTU"
@@ -154702,10 +155027,10 @@ function Asseng({
       setSaving(false);
     }
   };
-  useEffect$e(() => {
+  useEffect$f(() => {
     setOptions(responsibleEngineer?.optionSet?.options || []);
   }, [responsibleEngineer]);
-  useEffect$e(() => {
+  useEffect$f(() => {
     const load = async () => {
       try {
         const res = await getUsersForAssignment();
@@ -154721,7 +155046,7 @@ function Asseng({
     const label = field?.formName || field?.name || field?.id;
     let attr = null;
     if (field?.attributeValues?.length > 0) {
-      attr = field?.attributeValues?.find((att) => att?.value === "ENGINEERS");
+      attr = field?.attributeValues?.find((att) => att?.value === "ALL");
     }
     switch (type) {
       case "BOOLEAN":
@@ -154834,7 +155159,7 @@ function Asseng({
         isOpen: openModal,
         onClose: () => setOpenModal(false),
         onSave: handleSubmit,
-        height: "40%",
+        height: "50%",
         width: "30%",
         positiveButtonText: saving ? /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { style: { display: "flex", alignItems: "center", gap: "6px" }, children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx(IonSpinner, { name: "crescent" }),
@@ -154847,8 +155172,8 @@ function Asseng({
   ] });
 }
 
-const React$c = await importShared('react');
-const {useEffect: useEffect$d,useState: useState$f} = React$c;
+const React$d = await importShared('react');
+const {useEffect: useEffect$e,useState: useState$g} = React$d;
 function Schedule({
   event,
   section,
@@ -154856,10 +155181,10 @@ function Schedule({
   getVal,
   elements
 }) {
-  const [openModal, setOpenModal] = useState$f(false);
-  const [formData, setFormData] = useState$f({});
-  const [saving, setSaving] = useState$f(false);
-  const [dataElements, setDataElements] = useState$f([]);
+  const [openModal, setOpenModal] = useState$g(false);
+  const [formData, setFormData] = useState$g({});
+  const [saving, setSaving] = useState$g(false);
+  const [dataElements, setDataElements] = useState$g([]);
   let buttonPositiveName = "Save";
   const handleChange = (fieldId, value) => {
     setFormData((prev) => ({
@@ -154887,6 +155212,32 @@ function Schedule({
       const result = await dataStore.post("tracker?async=false&importStrategy=UPDATE", { events: [payload] });
       if (result?.status === 200) {
         showToast("Saved", "success");
+        const RESPONSIBLE = "ikEZkhoaTTU";
+        const isMaintened = String(formData[RESPONSIBLE] || getVal(RESPONSIBLE) || "").trim().toLowerCase();
+        const canSchedule = isMaintened !== null || isMaintened?.trim() !== "" || isMaintened !== void 0;
+        console.log({ formData, canSchedule });
+        if (canSchedule) {
+          const teiRes = await dataStore.get(`tracker/trackedEntities/${event.trackedEntity}?program=${event.program}&fields=trackedEntityType,orgUnit,attributes[*]`);
+          if (teiRes?.data) {
+            const { trackedEntityType, orgUnit, attributes: existingAttributes = [] } = teiRes.data;
+            const updatedAttributes = [...existingAttributes];
+            const attrState = updatedAttributes.findIndex((a) => a.attribute === "rXIdO0bLQvD");
+            if (attrState !== -1) {
+              updatedAttributes[attrState] = { ...updatedAttributes[attrState], value: "SCHEDULED_FOR_MAINTENANCE" };
+            } else {
+              updatedAttributes.push({ attribute: "rXIdO0bLQvD", value: "SCHEDULED_FOR_MAINTENANCE" });
+            }
+            const tePayload = {
+              trackedEntities: [{
+                trackedEntity: event.trackedEntity,
+                trackedEntityType,
+                orgUnit,
+                attributes: updatedAttributes
+              }]
+            };
+            await dataStore.post("tracker?async=false&importStrategy=UPDATE", tePayload);
+          }
+        }
         try {
           const configData = await getNotificationEvent(event?.program, "MAINTENANCE_SCHEDULE");
           console.log("MAINTENANCE_SCHEDULE config:", configData);
@@ -154913,7 +155264,7 @@ function Schedule({
       setSaving(false);
     }
   };
-  useEffect$d(() => {
+  useEffect$e(() => {
     setDataElements(section?.dataElements.filter((de) => elements.some((el) => el === de.id)));
   }, [openModal]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
@@ -154960,8 +155311,8 @@ function Schedule({
   ] });
 }
 
-const React$b = await importShared('react');
-const {useContext: useContext$9,useEffect: useEffect$c,useState: useState$e} = React$b;
+const React$c = await importShared('react');
+const {useContext: useContext$9,useEffect: useEffect$d,useState: useState$f} = React$c;
 const COMPLAINT_BY_DE_ID = "W51uFi0iMbu";
 const REQUESTER_DE_ID = "M074NJAYjb6";
 const COMMENTS_DE_ID = "UtJtorxMNgT";
@@ -154981,11 +155332,11 @@ function JobCardGenerate({
   elements,
   maintenanceCfg
 }) {
-  const [openModal, setOpenModal] = useState$e(false);
-  const [formData, setFormData] = useState$e({});
-  const [saving, setSaving] = useState$e(false);
-  const [error, setError] = useState$e(null);
-  const [dataElements, setDataElements] = useState$e([]);
+  const [openModal, setOpenModal] = useState$f(false);
+  const [formData, setFormData] = useState$f({});
+  const [saving, setSaving] = useState$f(false);
+  const [error, setError] = useState$f(null);
+  const [dataElements, setDataElements] = useState$f([]);
   let buttonPositiveName = "Save";
   const handleChange = (fieldId, value) => {
     setFormData((prev) => ({
@@ -155016,31 +155367,6 @@ function JobCardGenerate({
       const res = await dataStore.post("tracker?async=false&importStrategy=UPDATE", { events: [payload] });
       if (res?.status === 200 || res?.status === "OK" || res?.data?.status === "OK") {
         getEventDetails(event?.event, event?.programStage);
-        const JOB_CARD_FUNCTION = "GzItPqhKIUO";
-        const functionVal = String(formData[JOB_CARD_FUNCTION] || getVal(JOB_CARD_FUNCTION) || "").trim().toLowerCase();
-        const isFunctional = functionVal === "true" || functionVal === "yes" || functionVal === "1" || formData[JOB_CARD_FUNCTION] === true;
-        if (isFunctional) {
-          const teiRes = await dataStore.get(`tracker/trackedEntities/${event.trackedEntity}?program=${event.program}&fields=trackedEntityType,orgUnit,attributes[*]`);
-          if (teiRes?.data) {
-            const { trackedEntityType, orgUnit, attributes: existingAttributes = [] } = teiRes.data;
-            const updatedAttributes = [...existingAttributes];
-            const attrIndex = updatedAttributes.findIndex((a) => a.attribute === "KFZ35H4ZHrk");
-            if (attrIndex !== -1) {
-              updatedAttributes[attrIndex] = { ...updatedAttributes[attrIndex], value: "FULLY_FUNCTIONAL" };
-            } else {
-              updatedAttributes.push({ attribute: "KFZ35H4ZHrk", value: "FULLY_FUNCTIONAL" });
-            }
-            const tePayload = {
-              trackedEntities: [{
-                trackedEntity: event.trackedEntity,
-                trackedEntityType,
-                orgUnit,
-                attributes: updatedAttributes
-              }]
-            };
-            const teUpdateRes = await dataStore.post("tracker?async=false&importStrategy=UPDATE", tePayload);
-          }
-        }
         showToast("Saved", "success");
         setOpenModal(false);
       } else {
@@ -155058,12 +155384,12 @@ function JobCardGenerate({
     const opt = options.find((opti) => opti?.id === optionSet);
     return opt.options || [];
   };
-  useEffect$c(() => {
-    const des = section?.dataElements.filter((de) => elements.some((el) => el === de.id));
+  useEffect$d(() => {
+    const des = section?.dataElements?.filter((de) => elements?.some((el) => el === de.id));
     setDataElements(des);
     if (openModal) {
-      const requester = event?.dataValues?.find((dv) => dv.dataElement === REQUESTER_DE_ID)?.value || event?.createdBy?.username || "";
-      const existingJCN = event?.dataValues?.find((dv) => dv.dataElement === JOB_CARD_NUMBER_DE)?.value;
+      const requester = event?.dataValues?.find((dv) => dv?.dataElement === REQUESTER_DE_ID)?.value || event?.createdBy?.username || "";
+      const existingJCN = event?.dataValues?.find((dv) => dv?.dataElement === JOB_CARD_NUMBER_DE)?.value;
       const jcn = existingJCN || `JC-${event?.trackedEntity?.slice(0, 6)}-${Date.now()}`;
       setFormData((prev) => ({
         ...prev,
@@ -155142,19 +155468,19 @@ function JobCardGenerate({
   ] });
 }
 
-const React$a = await importShared('react');
-const {useContext: useContext$8,useEffect: useEffect$b,useState: useState$d} = React$a;
+const React$b = await importShared('react');
+const {useContext: useContext$8,useEffect: useEffect$c,useState: useState$e} = React$b;
 function Approve({
   event,
   section,
   getEventDetails,
   getVal
 }) {
-  const [openModal, setOpenModal] = useState$d(false);
-  const [formData, setFormData] = useState$d({});
-  const [saving, setSaving] = useState$d(false);
-  const [error, setError] = useState$d(null);
-  const [dataElements, setDataElements] = useState$d([]);
+  const [openModal, setOpenModal] = useState$e(false);
+  const [formData, setFormData] = useState$e({});
+  const [saving, setSaving] = useState$e(false);
+  const [error, setError] = useState$e(null);
+  const [dataElements, setDataElements] = useState$e([]);
   let buttonPositiveName = "Save";
   const handleChange = (fieldId, value) => {
     setFormData((prev) => ({
@@ -155214,7 +155540,7 @@ function Approve({
     const opt = await dataStore.query(`optionSets/${optionSet}?fields=options[id,code,name]`);
     return opt.options || [];
   };
-  useEffect$b(() => {
+  useEffect$c(() => {
     setDataElements(section?.dataElements);
   }, [openModal]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
@@ -155265,8 +155591,8 @@ function Approve({
   ] });
 }
 
-const React$9 = await importShared('react');
-const {useContext: useContext$7,useEffect: useEffect$a,useState: useState$c} = React$9;
+const React$a = await importShared('react');
+const {useContext: useContext$7,useEffect: useEffect$b,useState: useState$d} = React$a;
 function ConfirmMaintenance({
   event,
   section,
@@ -155274,11 +155600,11 @@ function ConfirmMaintenance({
   getVal,
   elements
 }) {
-  const [openModal, setOpenModal] = useState$c(false);
-  const [formData, setFormData] = useState$c({});
-  const [saving, setSaving] = useState$c(false);
-  const [error, setError] = useState$c(null);
-  const [dataElements, setDataElements] = useState$c([]);
+  const [openModal, setOpenModal] = useState$d(false);
+  const [formData, setFormData] = useState$d({});
+  const [saving, setSaving] = useState$d(false);
+  const [error, setError] = useState$d(null);
+  const [dataElements, setDataElements] = useState$d([]);
   let buttonPositiveName = "Save";
   const handleChange = (fieldId, value) => {
     setFormData((prev) => ({
@@ -155303,6 +155629,36 @@ function ConfirmMaintenance({
         status: "ACTIVE",
         dataValues: values
       };
+      const JOB_CARD_FUNCTION = "GzItPqhKIUO";
+      const functionVal = String(formData[JOB_CARD_FUNCTION] || getVal(JOB_CARD_FUNCTION) || "").trim().toLowerCase();
+      const isMaintened = String(formData[JOB_CARD_FUNCTION] || getVal(JOB_CARD_FUNCTION) || "").trim().toLowerCase();
+      const isFunctional = functionVal === "true" || functionVal === "yes" || functionVal === "1" || formData[JOB_CARD_FUNCTION] === true;
+      const isConfirmed = isMaintened === "true" || isMaintened === "yes" || isMaintened === "1" || formData[JOB_CARD_FUNCTION] === true;
+      if (isFunctional && isConfirmed) {
+        const teiRes = await dataStore.get(`tracker/trackedEntities/${event.trackedEntity}?program=${event.program}&fields=trackedEntityType,orgUnit,attributes[*]`);
+        if (teiRes?.data) {
+          const { trackedEntityType, orgUnit, attributes: existingAttributes = [] } = teiRes.data;
+          const updatedAttributes = [...existingAttributes];
+          const attrIndex = updatedAttributes.findIndex((a) => a.attribute === "KFZ35H4ZHrk");
+          const attrState = updatedAttributes.findIndex((a) => a.attribute === "rXIdO0bLQvD");
+          if (attrIndex !== -1) {
+            updatedAttributes[attrIndex] = { ...updatedAttributes[attrIndex], value: "FULLY_FUNCTIONAL" };
+            updatedAttributes[attrState] = { ...updatedAttributes[attrState], value: "ACTIVE" };
+          } else {
+            updatedAttributes.push({ attribute: "KFZ35H4ZHrk", value: "FULLY_FUNCTIONAL" });
+            updatedAttributes.push({ attribute: "rXIdO0bLQvD", value: "ACTIVE" });
+          }
+          const tePayload = {
+            trackedEntities: [{
+              trackedEntity: event.trackedEntity,
+              trackedEntityType,
+              orgUnit,
+              attributes: updatedAttributes
+            }]
+          };
+          await dataStore.post("tracker?async=false&importStrategy=UPDATE", tePayload);
+        }
+      }
       const result = await dataStore.post("tracker?async=false&importStrategy=UPDATE", { events: [payload] });
       if (result?.status === 200) {
         showToast("Saved", "success");
@@ -155316,7 +155672,7 @@ function ConfirmMaintenance({
       setSaving(false);
     }
   };
-  useEffect$a(() => {
+  useEffect$b(() => {
     setDataElements(section?.dataElements?.filter((de) => elements?.some((el) => el === de?.id)));
   }, [openModal]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
@@ -155341,7 +155697,6 @@ function ConfirmMaintenance({
             className: "ion-padding",
             style: { position: "relative", minHeight: 300 },
             children: dataElements.map((de) => {
-              console.log("de", de?.optionSet?.options);
               if (getVal("EbJI5Loxjbl") === "Corrective_maintenance" && de.id === "rq944zY0g89") {
                 return null;
               }
@@ -268793,9 +269148,9 @@ function r(e){return e&&e.__esModule&&Object.prototype.hasOwnProperty.call(e,"de
  */
 i=a).exports=function n(r){var l=e,a=t,o=u;function f(e){for(var t="https://reactjs.org/docs/error-decoder.html?invariant="+e,n=1;n<arguments.length;n++)t+="&args[]="+encodeURIComponent(arguments[n]);return "Minified React error #"+e+"; visit "+t+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}var c=a.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED;c.hasOwnProperty("ReactCurrentDispatcher")||(c.ReactCurrentDispatcher={current:null}),c.hasOwnProperty("ReactCurrentBatchConfig")||(c.ReactCurrentBatchConfig={suspense:null});var s="function"==typeof Symbol&&Symbol.for,d=s?Symbol.for("react.element"):60103,p=s?Symbol.for("react.portal"):60106,m=s?Symbol.for("react.fragment"):60107,h=s?Symbol.for("react.strict_mode"):60108,g=s?Symbol.for("react.profiler"):60114,b=s?Symbol.for("react.provider"):60109,y=s?Symbol.for("react.context"):60110,v=s?Symbol.for("react.concurrent_mode"):60111,T=s?Symbol.for("react.forward_ref"):60112,x=s?Symbol.for("react.suspense"):60113,E=s?Symbol.for("react.suspense_list"):60120,k=s?Symbol.for("react.memo"):60115,S=s?Symbol.for("react.lazy"):60116,C="function"==typeof Symbol&&Symbol.iterator;function w(e){return null===e||"object"!=typeof e?null:"function"==typeof(e=C&&e[C]||e["@@iterator"])?e:null}function z(e){if(null==e)return null;if("function"==typeof e)return e.displayName||e.name||null;if("string"==typeof e)return e;switch(e){case m:return "Fragment";case p:return "Portal";case g:return "Profiler";case h:return "StrictMode";case x:return "Suspense";case E:return "SuspenseList"}if("object"==typeof e)switch(e.$$typeof){case y:return "Context.Consumer";case b:return "Context.Provider";case T:var t=e.render;return t=t.displayName||t.name||"",e.displayName||(""!==t?"ForwardRef("+t+")":"ForwardRef");case k:return z(e.type);case S:if(e=1===e._status?e._result:null)return z(e)}return null}function P(e){var t=e,n=e;if(e.alternate)for(;t.return;)t=t.return;else {e=t;do{0!=(1026&(t=e).effectTag)&&(n=t.return),e=t.return;}while(e)}return 3===t.tag?n:null}function _(e){if(P(e)!==e)throw Error(f(188))}function N(e){var t=e.alternate;if(!t){if(null===(t=P(e)))throw Error(f(188));return t!==e?null:e}for(var n=e,r=t;;){var l=n.return;if(null===l)break;var i=l.alternate;if(null===i){if(null!==(r=l.return)){n=r;continue}break}if(l.child===i.child){for(i=l.child;i;){if(i===n)return _(l),e;if(i===r)return _(l),t;i=i.sibling;}throw Error(f(188))}if(n.return!==r.return)n=l,r=i;else {for(var a=false,u=l.child;u;){if(u===n){a=true,n=l,r=i;break}if(u===r){a=true,r=l,n=i;break}u=u.sibling;}if(!a){for(u=i.child;u;){if(u===n){a=true,n=i,r=l;break}if(u===r){a=true,r=i,n=l;break}u=u.sibling;}if(!a)throw Error(f(189))}}if(n.alternate!==r)throw Error(f(190))}if(3!==n.tag)throw Error(f(188));return n.stateNode.current===n?e:t}function U(e){if(!(e=N(e)))return null;for(var t=e;;){if(5===t.tag||6===t.tag)return t;if(t.child)t.child.return=t,t=t.child;else {if(t===e)break;for(;!t.sibling;){if(!t.return||t.return===e)return null;t=t.return;}t.sibling.return=t.return,t=t.sibling;}}return null}var R=r.getPublicInstance,I=r.getRootHostContext,M=r.getChildHostContext,F=r.prepareForCommit,Q=r.resetAfterCommit,D=r.createInstance,W=r.appendInitialChild,j=r.finalizeInitialChildren,O=r.prepareUpdate,B=r.shouldSetTextContent,H=r.createTextInstance,A=null,L=null,$=r.noTimeout,q=true,V=null,K=r.appendChild,G=r.appendChildToContainer,Y=r.commitTextUpdate,J=null,X=r.commitUpdate,Z=r.insertBefore,ee=null,te=r.removeChild,ne=r.removeChildFromContainer,re=r.resetTextContent,le=null,ie=null,ae=null,ue=null,oe=null,fe=null,ce=/^(.*)[\\\/]/;function se(e){var t="";do{e:switch(e.tag){case 3:case 4:case 6:case 7:case 10:case 9:var n="";break e;default:var r=e._debugOwner,l=e._debugSource,i=z(e.type);n=null,r&&(n=z(r.type)),r=i,i="",l?i=" (at "+l.fileName.replace(ce,"")+":"+l.lineNumber+")":n&&(i=" (created by "+n+")"),n="\n    in "+(r||"Unknown")+i;}t+=n,e=e.return;}while(e);return t}var de=[],pe=-1;function me(e){0>pe||(e.current=de[pe],de[pe]=null,pe--);}function he(e,t){pe++,de[pe]=e.current,e.current=t;}var ge={},be={current:ge},ye={current:false},ve=ge;function Te(e,t){var n=e.type.contextTypes;if(!n)return ge;var r=e.stateNode;if(r&&r.__reactInternalMemoizedUnmaskedChildContext===t)return r.__reactInternalMemoizedMaskedChildContext;var l,i={};for(l in n)i[l]=t[l];return r&&((e=e.stateNode).__reactInternalMemoizedUnmaskedChildContext=t,e.__reactInternalMemoizedMaskedChildContext=i),i}function xe(e){return null!=(e=e.childContextTypes)}function Ee(e){me(ye),me(be);}function ke(e){me(ye),me(be);}function Se(e,t,n){if(be.current!==ge)throw Error(f(168));he(be,t),he(ye,n);}function Ce(e,t,n){var r=e.stateNode;if(e=t.childContextTypes,"function"!=typeof r.getChildContext)return n;for(var i in r=r.getChildContext())if(!(i in e))throw Error(f(108,z(t)||"Unknown",i));return l({},n,{},r)}function we(e){var t=e.stateNode;return t=t&&t.__reactInternalMemoizedMergedChildContext||ge,ve=be.current,he(be,t),he(ye,ye.current),true}function ze(e,t,n){var r=e.stateNode;if(!r)throw Error(f(169));n?(t=Ce(e,t,ve),r.__reactInternalMemoizedMergedChildContext=t,me(ye),me(be),he(be,t)):me(ye),he(ye,n);}var Pe=o.unstable_runWithPriority,_e=o.unstable_scheduleCallback,Ne=o.unstable_cancelCallback,Ue=o.unstable_shouldYield,Re=o.unstable_requestPaint,Ie=o.unstable_now,Me=o.unstable_getCurrentPriorityLevel,Fe=o.unstable_ImmediatePriority,Qe=o.unstable_UserBlockingPriority,De=o.unstable_NormalPriority,We=o.unstable_LowPriority,je=o.unstable_IdlePriority,Oe={},Be=void 0!==Re?Re:function(){},He=null,Ae=null,Le=false,$e=Ie(),qe=1e4>$e?Ie:function(){return Ie()-$e};function Ve(){switch(Me()){case Fe:return 99;case Qe:return 98;case De:return 97;case We:return 96;case je:return 95;default:throw Error(f(332))}}function Ke(e){switch(e){case 99:return Fe;case 98:return Qe;case 97:return De;case 96:return We;case 95:return je;default:throw Error(f(332))}}function Ge(e,t){return e=Ke(e),Pe(e,t)}function Ye(e,t,n){return e=Ke(e),_e(e,t,n)}function Je(e){return null===He?(He=[e],Ae=_e(Fe,Ze)):He.push(e),Oe}function Xe(){if(null!==Ae){var e=Ae;Ae=null,Ne(e);}Ze();}function Ze(){if(!Le&&null!==He){Le=true;var e=0;try{var t=He;Ge(99,(function(){for(;e<t.length;e++){var n=t[e];do{n=n(!0);}while(null!==n)}})),He=null;}catch(t){throw null!==He&&(He=He.slice(e+1)),_e(Fe,Xe),t}finally{Le=false;}}}var et=3;function tt(e,t,n){return 1073741821-(1+((1073741821-e+t/10)/(n/=10)|0))*n}var nt="function"==typeof Object.is?Object.is:function(e,t){return e===t&&(0!==e||1/e==1/t)||e!=e&&t!=t},rt=Object.prototype.hasOwnProperty;function lt(e,t){if(nt(e,t))return  true;if("object"!=typeof e||null===e||"object"!=typeof t||null===t)return  false;var n=Object.keys(e),r=Object.keys(t);if(n.length!==r.length)return  false;for(r=0;r<n.length;r++)if(!rt.call(t,n[r])||!nt(e[n[r]],t[n[r]]))return  false;return  true}function it(e,t){if(e&&e.defaultProps)for(var n in t=l({},t),e=e.defaultProps) void 0===t[n]&&(t[n]=e[n]);return t}var at={current:null},ut=null,ot=null,ft=null;function ct(){ft=ot=ut=null;}function st(e,t){var n=e.type._context;he(at,n._currentValue2),n._currentValue2=t;}function dt(e){var t=at.current;me(at),(e=e.type._context)._currentValue2=t;}function pt(e,t){for(;null!==e;){var n=e.alternate;if(e.childExpirationTime<t)e.childExpirationTime=t,null!==n&&n.childExpirationTime<t&&(n.childExpirationTime=t);else {if(!(null!==n&&n.childExpirationTime<t))break;n.childExpirationTime=t;}e=e.return;}}function mt(e,t){ut=e,ft=ot=null,null!==(e=e.dependencies)&&null!==e.firstContext&&(e.expirationTime>=t&&(On=true),e.firstContext=null);}function ht(e,t){if(ft!==e&&false!==t&&0!==t)if("number"==typeof t&&1073741823!==t||(ft=e,t=1073741823),t={context:e,observedBits:t,next:null},null===ot){if(null===ut)throw Error(f(308));ot=t,ut.dependencies={expirationTime:0,firstContext:t,responders:null};}else ot=ot.next=t;return e._currentValue2}var gt=false;function bt(e){return {baseState:e,firstUpdate:null,lastUpdate:null,firstCapturedUpdate:null,lastCapturedUpdate:null,firstEffect:null,lastEffect:null,firstCapturedEffect:null,lastCapturedEffect:null}}function yt(e){return {baseState:e.baseState,firstUpdate:e.firstUpdate,lastUpdate:e.lastUpdate,firstCapturedUpdate:null,lastCapturedUpdate:null,firstEffect:null,lastEffect:null,firstCapturedEffect:null,lastCapturedEffect:null}}function vt(e,t){return {expirationTime:e,suspenseConfig:t,tag:0,payload:null,callback:null,next:null,nextEffect:null}}function Tt(e,t){null===e.lastUpdate?e.firstUpdate=e.lastUpdate=t:(e.lastUpdate.next=t,e.lastUpdate=t);}function xt(e,t){var n=e.alternate;if(null===n){var r=e.updateQueue,l=null;null===r&&(r=e.updateQueue=bt(e.memoizedState));}else r=e.updateQueue,l=n.updateQueue,null===r?null===l?(r=e.updateQueue=bt(e.memoizedState),l=n.updateQueue=bt(n.memoizedState)):r=e.updateQueue=yt(l):null===l&&(l=n.updateQueue=yt(r));null===l||r===l?Tt(r,t):null===r.lastUpdate||null===l.lastUpdate?(Tt(r,t),Tt(l,t)):(Tt(r,t),l.lastUpdate=t);}function Et(e,t){var n=e.updateQueue;null===(n=null===n?e.updateQueue=bt(e.memoizedState):kt(e,n)).lastCapturedUpdate?n.firstCapturedUpdate=n.lastCapturedUpdate=t:(n.lastCapturedUpdate.next=t,n.lastCapturedUpdate=t);}function kt(e,t){var n=e.alternate;return null!==n&&t===n.updateQueue&&(t=e.updateQueue=yt(t)),t}function St(e,t,n,r,i,a){switch(n.tag){case 1:return "function"==typeof(e=n.payload)?e.call(a,r,i):e;case 3:e.effectTag=-4097&e.effectTag|64;case 0:if(null==(i="function"==typeof(e=n.payload)?e.call(a,r,i):e))break;return l({},r,i);case 2:gt=true;}return r}function Ct(e,t,n,r,l){gt=false;for(var i=(t=kt(e,t)).baseState,a=null,u=0,o=t.firstUpdate,f=i;null!==o;){var c=o.expirationTime;c<l?(null===a&&(a=o,i=f),u<c&&(u=c)):(El(c,o.suspenseConfig),f=St(e,0,o,f,n,r),null!==o.callback&&(e.effectTag|=32,o.nextEffect=null,null===t.lastEffect?t.firstEffect=t.lastEffect=o:(t.lastEffect.nextEffect=o,t.lastEffect=o))),o=o.next;}for(c=null,o=t.firstCapturedUpdate;null!==o;){var s=o.expirationTime;s<l?(null===c&&(c=o,null===a&&(i=f)),u<s&&(u=s)):(f=St(e,0,o,f,n,r),null!==o.callback&&(e.effectTag|=32,o.nextEffect=null,null===t.lastCapturedEffect?t.firstCapturedEffect=t.lastCapturedEffect=o:(t.lastCapturedEffect.nextEffect=o,t.lastCapturedEffect=o))),o=o.next;}null===a&&(t.lastUpdate=null),null===c?t.lastCapturedUpdate=null:e.effectTag|=32,null===a&&null===c&&(i=f),t.baseState=i,t.firstUpdate=a,t.firstCapturedUpdate=c,kl(u),e.expirationTime=u,e.memoizedState=f;}function wt(e,t,n){null!==t.firstCapturedUpdate&&(null!==t.lastUpdate&&(t.lastUpdate.next=t.firstCapturedUpdate,t.lastUpdate=t.lastCapturedUpdate),t.firstCapturedUpdate=t.lastCapturedUpdate=null),zt(t.firstEffect,n),t.firstEffect=t.lastEffect=null,zt(t.firstCapturedEffect,n),t.firstCapturedEffect=t.lastCapturedEffect=null;}function zt(e,t){for(;null!==e;){var n=e.callback;if(null!==n){e.callback=null;var r=t;if("function"!=typeof n)throw Error(f(191,n));n.call(r);}e=e.nextEffect;}}var Pt=c.ReactCurrentBatchConfig,_t=(new a.Component).refs;function Nt(e,t,n,r){n=null==(n=n(r,t=e.memoizedState))?t:l({},t,n),e.memoizedState=n,null!==(r=e.updateQueue)&&0===e.expirationTime&&(r.baseState=n);}var Ut={isMounted:function(e){return !!(e=e._reactInternalFiber)&&P(e)===e},enqueueSetState:function(e,t,n){e=e._reactInternalFiber;var r=cl(),l=Pt.suspense;(l=vt(r=sl(r,e,l),l)).payload=t,null!=n&&(l.callback=n),xt(e,l),dl(e,r);},enqueueReplaceState:function(e,t,n){e=e._reactInternalFiber;var r=cl(),l=Pt.suspense;(l=vt(r=sl(r,e,l),l)).tag=1,l.payload=t,null!=n&&(l.callback=n),xt(e,l),dl(e,r);},enqueueForceUpdate:function(e,t){e=e._reactInternalFiber;var n=cl(),r=Pt.suspense;(r=vt(n=sl(n,e,r),r)).tag=2,null!=t&&(r.callback=t),xt(e,r),dl(e,n);}};function Rt(e,t,n,r,l,i,a){return "function"==typeof(e=e.stateNode).shouldComponentUpdate?e.shouldComponentUpdate(r,i,a):!(t.prototype&&t.prototype.isPureReactComponent&&lt(n,r)&&lt(l,i))}function It(e,t,n){var r=false,l=ge,i=t.contextType;return "object"==typeof i&&null!==i?i=ht(i):(l=xe(t)?ve:be.current,i=(r=null!=(r=t.contextTypes))?Te(e,l):ge),t=new t(n,i),e.memoizedState=null!==t.state&&void 0!==t.state?t.state:null,t.updater=Ut,e.stateNode=t,t._reactInternalFiber=e,r&&((e=e.stateNode).__reactInternalMemoizedUnmaskedChildContext=l,e.__reactInternalMemoizedMaskedChildContext=i),t}function Mt(e,t,n,r){e=t.state,"function"==typeof t.componentWillReceiveProps&&t.componentWillReceiveProps(n,r),"function"==typeof t.UNSAFE_componentWillReceiveProps&&t.UNSAFE_componentWillReceiveProps(n,r),t.state!==e&&Ut.enqueueReplaceState(t,t.state,null);}function Ft(e,t,n,r){var l=e.stateNode;l.props=n,l.state=e.memoizedState,l.refs=_t;var i=t.contextType;"object"==typeof i&&null!==i?l.context=ht(i):(i=xe(t)?ve:be.current,l.context=Te(e,i)),null!==(i=e.updateQueue)&&(Ct(e,i,n,l,r),l.state=e.memoizedState),"function"==typeof(i=t.getDerivedStateFromProps)&&(Nt(e,t,i,n),l.state=e.memoizedState),"function"==typeof t.getDerivedStateFromProps||"function"==typeof l.getSnapshotBeforeUpdate||"function"!=typeof l.UNSAFE_componentWillMount&&"function"!=typeof l.componentWillMount||(t=l.state,"function"==typeof l.componentWillMount&&l.componentWillMount(),"function"==typeof l.UNSAFE_componentWillMount&&l.UNSAFE_componentWillMount(),t!==l.state&&Ut.enqueueReplaceState(l,l.state,null),null!==(i=e.updateQueue)&&(Ct(e,i,n,l,r),l.state=e.memoizedState)),"function"==typeof l.componentDidMount&&(e.effectTag|=4);}var Qt=Array.isArray;function Dt(e,t,n){if(null!==(e=n.ref)&&"function"!=typeof e&&"object"!=typeof e){if(n._owner){if(n=n._owner){if(1!==n.tag)throw Error(f(309));var r=n.stateNode;}if(!r)throw Error(f(147,e));var l=""+e;return null!==t&&null!==t.ref&&"function"==typeof t.ref&&t.ref._stringRef===l?t.ref:(t=function(e){var t=r.refs;t===_t&&(t=r.refs={}),null===e?delete t[l]:t[l]=e;},t._stringRef=l,t)}if("string"!=typeof e)throw Error(f(284));if(!n._owner)throw Error(f(290,e))}return e}function Wt(e,t){if("textarea"!==e.type)throw Error(f(31,"[object Object]"===Object.prototype.toString.call(t)?"object with keys {"+Object.keys(t).join(", ")+"}":t,""))}function jt(e){function t(t,n){if(e){var r=t.lastEffect;null!==r?(r.nextEffect=n,t.lastEffect=n):t.firstEffect=t.lastEffect=n,n.nextEffect=null,n.effectTag=8;}}function n(n,r){if(!e)return null;for(;null!==r;)t(n,r),r=r.sibling;return null}function r(e,t){for(e=new Map;null!==t;)null!==t.key?e.set(t.key,t):e.set(t.index,t),t=t.sibling;return e}function l(e,t,n){return (e=Al(e,t)).index=0,e.sibling=null,e}function i(t,n,r){return t.index=r,e?null!==(r=t.alternate)?(r=r.index)<n?(t.effectTag=2,n):r:(t.effectTag=2,n):n}function a(t){return e&&null===t.alternate&&(t.effectTag=2),t}function u(e,t,n,r){return null===t||6!==t.tag?((t=ql(n,e.mode,r)).return=e,t):((t=l(t,n)).return=e,t)}function o(e,t,n,r){return null!==t&&t.elementType===n.type?((r=l(t,n.props)).ref=Dt(e,t,n),r.return=e,r):((r=Ll(n.type,n.key,n.props,null,e.mode,r)).ref=Dt(e,t,n),r.return=e,r)}function c(e,t,n,r){return null===t||4!==t.tag||t.stateNode.containerInfo!==n.containerInfo||t.stateNode.implementation!==n.implementation?((t=Vl(n,e.mode,r)).return=e,t):((t=l(t,n.children||[])).return=e,t)}function s(e,t,n,r,i){return null===t||7!==t.tag?((t=$l(n,e.mode,r,i)).return=e,t):((t=l(t,n)).return=e,t)}function h(e,t,n){if("string"==typeof t||"number"==typeof t)return (t=ql(""+t,e.mode,n)).return=e,t;if("object"==typeof t&&null!==t){switch(t.$$typeof){case d:return (n=Ll(t.type,t.key,t.props,null,e.mode,n)).ref=Dt(e,null,t),n.return=e,n;case p:return (t=Vl(t,e.mode,n)).return=e,t}if(Qt(t)||w(t))return (t=$l(t,e.mode,n,null)).return=e,t;Wt(e,t);}return null}function g(e,t,n,r){var l=null!==t?t.key:null;if("string"==typeof n||"number"==typeof n)return null!==l?null:u(e,t,""+n,r);if("object"==typeof n&&null!==n){switch(n.$$typeof){case d:return n.key===l?n.type===m?s(e,t,n.props.children,r,l):o(e,t,n,r):null;case p:return n.key===l?c(e,t,n,r):null}if(Qt(n)||w(n))return null!==l?null:s(e,t,n,r,null);Wt(e,n);}return null}function b(e,t,n,r,l){if("string"==typeof r||"number"==typeof r)return u(t,e=e.get(n)||null,""+r,l);if("object"==typeof r&&null!==r){switch(r.$$typeof){case d:return e=e.get(null===r.key?n:r.key)||null,r.type===m?s(t,e,r.props.children,l,r.key):o(t,e,r,l);case p:return c(t,e=e.get(null===r.key?n:r.key)||null,r,l)}if(Qt(r)||w(r))return s(t,e=e.get(n)||null,r,l,null);Wt(t,r);}return null}function y(l,a,u,o){for(var f=null,c=null,s=a,d=a=0,p=null;null!==s&&d<u.length;d++){s.index>d?(p=s,s=null):p=s.sibling;var m=g(l,s,u[d],o);if(null===m){null===s&&(s=p);break}e&&s&&null===m.alternate&&t(l,s),a=i(m,a,d),null===c?f=m:c.sibling=m,c=m,s=p;}if(d===u.length)return n(l,s),f;if(null===s){for(;d<u.length;d++)null!==(s=h(l,u[d],o))&&(a=i(s,a,d),null===c?f=s:c.sibling=s,c=s);return f}for(s=r(l,s);d<u.length;d++)null!==(p=b(s,l,d,u[d],o))&&(e&&null!==p.alternate&&s.delete(null===p.key?d:p.key),a=i(p,a,d),null===c?f=p:c.sibling=p,c=p);return e&&s.forEach((function(e){return t(l,e)})),f}function v(l,a,u,o){var c=w(u);if("function"!=typeof c)throw Error(f(150));if(null==(u=c.call(u)))throw Error(f(151));for(var s=c=null,d=a,p=a=0,m=null,y=u.next();null!==d&&!y.done;p++,y=u.next()){d.index>p?(m=d,d=null):m=d.sibling;var v=g(l,d,y.value,o);if(null===v){null===d&&(d=m);break}e&&d&&null===v.alternate&&t(l,d),a=i(v,a,p),null===s?c=v:s.sibling=v,s=v,d=m;}if(y.done)return n(l,d),c;if(null===d){for(;!y.done;p++,y=u.next())null!==(y=h(l,y.value,o))&&(a=i(y,a,p),null===s?c=y:s.sibling=y,s=y);return c}for(d=r(l,d);!y.done;p++,y=u.next())null!==(y=b(d,l,p,y.value,o))&&(e&&null!==y.alternate&&d.delete(null===y.key?p:y.key),a=i(y,a,p),null===s?c=y:s.sibling=y,s=y);return e&&d.forEach((function(e){return t(l,e)})),c}return function(e,r,i,u){var o="object"==typeof i&&null!==i&&i.type===m&&null===i.key;o&&(i=i.props.children);var c="object"==typeof i&&null!==i;if(c)switch(i.$$typeof){case d:e:{for(c=i.key,o=r;null!==o;){if(o.key===c){if(7===o.tag?i.type===m:o.elementType===i.type){n(e,o.sibling),(r=l(o,i.type===m?i.props.children:i.props)).ref=Dt(e,o,i),r.return=e,e=r;break e}n(e,o);break}t(e,o),o=o.sibling;}i.type===m?((r=$l(i.props.children,e.mode,u,i.key)).return=e,e=r):((u=Ll(i.type,i.key,i.props,null,e.mode,u)).ref=Dt(e,r,i),u.return=e,e=u);}return a(e);case p:e:{for(o=i.key;null!==r;){if(r.key===o){if(4===r.tag&&r.stateNode.containerInfo===i.containerInfo&&r.stateNode.implementation===i.implementation){n(e,r.sibling),(r=l(r,i.children||[])).return=e,e=r;break e}n(e,r);break}t(e,r),r=r.sibling;}(r=Vl(i,e.mode,u)).return=e,e=r;}return a(e)}if("string"==typeof i||"number"==typeof i)return i=""+i,null!==r&&6===r.tag?(n(e,r.sibling),(r=l(r,i)).return=e,e=r):(n(e,r),(r=ql(i,e.mode,u)).return=e,e=r),a(e);if(Qt(i))return y(e,r,i,u);if(w(i))return v(e,r,i,u);if(c&&Wt(e,i),void 0===i&&!o)switch(e.tag){case 1:case 0:throw e=e.type,Error(f(152,e.displayName||e.name||"Component"))}return n(e,r)}}var Ot=jt(true),Bt=jt(false),Ht={},At={current:Ht},Lt={current:Ht},$t={current:Ht};function qt(e){if(e===Ht)throw Error(f(174));return e}function Vt(e,t){he($t,t),he(Lt,e),he(At,Ht),t=I(t),me(At),he(At,t);}function Kt(e){me(At),me(Lt),me($t);}function Gt(e){var t=qt($t.current),n=qt(At.current);n!==(t=M(n,e.type,t))&&(he(Lt,e),he(At,t));}function Yt(e){Lt.current===e&&(me(At),me(Lt));}var Jt={current:0};function Xt(e){for(var t=e;null!==t;){if(13===t.tag){var n=t.memoizedState;if(null!==n&&(null===(n=n.dehydrated)||oe(n)||fe(n)))return t}else if(19===t.tag&&void 0!==t.memoizedProps.revealOrder){if(0!=(64&t.effectTag))return t}else if(null!==t.child){t.child.return=t,t=t.child;continue}if(t===e)break;for(;null===t.sibling;){if(null===t.return||t.return===e)return null;t=t.return;}t.sibling.return=t.return,t=t.sibling;}return null}function Zt(e,t){return {responder:e,props:t}}var en=c.ReactCurrentDispatcher,tn=c.ReactCurrentBatchConfig,nn=0,rn=null,ln=null,an=null,un=null,on=null,fn=null,cn=0,sn=null,dn=0,pn=false,mn=null,hn=0;function gn(){throw Error(f(321))}function bn(e,t){if(null===t)return  false;for(var n=0;n<t.length&&n<e.length;n++)if(!nt(e[n],t[n]))return  false;return  true}function yn(e,t,n,r,l,i){if(nn=i,rn=t,an=null!==e?e.memoizedState:null,en.current=null===an?Dn:Wn,t=n(r,l),pn){do{pn=false,hn+=1,an=null!==e?e.memoizedState:null,fn=un,sn=on=ln=null,en.current=Wn,t=n(r,l);}while(pn);mn=null,hn=0;}if(en.current=Qn,(e=rn).memoizedState=un,e.expirationTime=cn,e.updateQueue=sn,e.effectTag|=dn,e=null!==ln&&null!==ln.next,nn=0,fn=on=un=an=ln=rn=null,cn=0,sn=null,dn=0,e)throw Error(f(300));return t}function vn(){en.current=Qn,nn=0,fn=on=un=an=ln=rn=null,cn=0,sn=null,dn=0,pn=false,mn=null,hn=0;}function Tn(){var e={memoizedState:null,baseState:null,queue:null,baseUpdate:null,next:null};return null===on?un=on=e:on=on.next=e,on}function xn(){if(null!==fn)fn=(on=fn).next,an=null!==(ln=an)?ln.next:null;else {if(null===an)throw Error(f(310));var e={memoizedState:(ln=an).memoizedState,baseState:ln.baseState,queue:ln.queue,baseUpdate:ln.baseUpdate,next:null};on=null===on?un=e:on.next=e,an=ln.next;}return on}function En(e,t){return "function"==typeof t?t(e):t}function kn(e){var t=xn(),n=t.queue;if(null===n)throw Error(f(311));if(n.lastRenderedReducer=e,0<hn){var r=n.dispatch;if(null!==mn){var l=mn.get(n);if(void 0!==l){mn.delete(n);var i=t.memoizedState;do{i=e(i,l.action),l=l.next;}while(null!==l);return nt(i,t.memoizedState)||(On=true),t.memoizedState=i,t.baseUpdate===n.last&&(t.baseState=i),n.lastRenderedState=i,[i,r]}}return [t.memoizedState,r]}r=n.last;var a=t.baseUpdate;if(i=t.baseState,null!==a?(null!==r&&(r.next=null),r=a.next):r=null!==r?r.next:null,null!==r){var u=l=null,o=r,c=false;do{var s=o.expirationTime;s<nn?(c||(c=true,u=a,l=i),s>cn&&kl(cn=s)):(El(s,o.suspenseConfig),i=o.eagerReducer===e?o.eagerState:e(i,o.action)),a=o,o=o.next;}while(null!==o&&o!==r);c||(u=a,l=i),nt(i,t.memoizedState)||(On=true),t.memoizedState=i,t.baseUpdate=u,t.baseState=l,n.lastRenderedState=i;}return [t.memoizedState,n.dispatch]}function Sn(e){var t=Tn();return "function"==typeof e&&(e=e()),t.memoizedState=t.baseState=e,e=(e=t.queue={last:null,dispatch:null,lastRenderedReducer:En,lastRenderedState:e}).dispatch=Fn.bind(null,rn,e),[t.memoizedState,e]}function Cn(e){return kn(En)}function wn(e,t,n,r){return e={tag:e,create:t,destroy:n,deps:r,next:null},null===sn?(sn={lastEffect:null}).lastEffect=e.next=e:null===(t=sn.lastEffect)?sn.lastEffect=e.next=e:(n=t.next,t.next=e,e.next=n,sn.lastEffect=e),e}function zn(e,t,n,r){var l=Tn();dn|=e,l.memoizedState=wn(t,n,void 0,void 0===r?null:r);}function Pn(e,t,n,r){var l=xn();r=void 0===r?null:r;var i=void 0;if(null!==ln){var a=ln.memoizedState;if(i=a.destroy,null!==r&&bn(r,a.deps))return void wn(0,n,i,r)}dn|=e,l.memoizedState=wn(t,n,i,r);}function _n(e,t){return zn(516,192,e,t)}function Nn(e,t){return Pn(516,192,e,t)}function Un(e,t){return "function"==typeof t?(e=e(),t(e),function(){t(null);}):null!=t?(e=e(),t.current=e,function(){t.current=null;}):void 0}function Rn(){}function In(e,t){return Tn().memoizedState=[e,void 0===t?null:t],e}function Mn(e,t){var n=xn();t=void 0===t?null:t;var r=n.memoizedState;return null!==r&&null!==t&&bn(t,r[1])?r[0]:(n.memoizedState=[e,t],e)}function Fn(e,t,n){if(!(25>hn))throw Error(f(301));var r=e.alternate;if(e===rn||null!==r&&r===rn)if(pn=true,e={expirationTime:nn,suspenseConfig:null,action:n,eagerReducer:null,eagerState:null,next:null},null===mn&&(mn=new Map),void 0===(n=mn.get(t)))mn.set(t,e);else {for(t=n;null!==t.next;)t=t.next;t.next=e;}else {var l=cl(),i=Pt.suspense;i={expirationTime:l=sl(l,e,i),suspenseConfig:i,action:n,eagerReducer:null,eagerState:null,next:null};var a=t.last;if(null===a)i.next=i;else {var u=a.next;null!==u&&(i.next=u),a.next=i;}if(t.last=i,0===e.expirationTime&&(null===r||0===r.expirationTime)&&null!==(r=t.lastRenderedReducer))try{var o=t.lastRenderedState,c=r(o,n);if(i.eagerReducer=r,i.eagerState=c,nt(c,o))return}catch(e){}dl(e,l);}}var Qn={readContext:ht,useCallback:gn,useContext:gn,useEffect:gn,useImperativeHandle:gn,useLayoutEffect:gn,useMemo:gn,useReducer:gn,useRef:gn,useState:gn,useDebugValue:gn,useResponder:gn,useDeferredValue:gn,useTransition:gn},Dn={readContext:ht,useCallback:In,useContext:ht,useEffect:_n,useImperativeHandle:function(e,t,n){return n=null!=n?n.concat([e]):null,zn(4,36,Un.bind(null,t,e),n)},useLayoutEffect:function(e,t){return zn(4,36,e,t)},useMemo:function(e,t){var n=Tn();return t=void 0===t?null:t,e=e(),n.memoizedState=[e,t],e},useReducer:function(e,t,n){var r=Tn();return t=void 0!==n?n(t):t,r.memoizedState=r.baseState=t,e=(e=r.queue={last:null,dispatch:null,lastRenderedReducer:e,lastRenderedState:t}).dispatch=Fn.bind(null,rn,e),[r.memoizedState,e]},useRef:function(e){return e={current:e},Tn().memoizedState=e},useState:Sn,useDebugValue:Rn,useResponder:Zt,useDeferredValue:function(e,t){var n=Sn(e),r=n[0],l=n[1];return _n((function(){o.unstable_next((function(){var n=tn.suspense;tn.suspense=void 0===t?null:t;try{l(e);}finally{tn.suspense=n;}}));}),[e,t]),r},useTransition:function(e){var t=Sn(false),n=t[0],r=t[1];return [In((function(t){r(true),o.unstable_next((function(){var n=tn.suspense;tn.suspense=void 0===e?null:e;try{r(!1),t();}finally{tn.suspense=n;}}));}),[e,n]),n]}},Wn={readContext:ht,useCallback:Mn,useContext:ht,useEffect:Nn,useImperativeHandle:function(e,t,n){return n=null!=n?n.concat([e]):null,Pn(4,36,Un.bind(null,t,e),n)},useLayoutEffect:function(e,t){return Pn(4,36,e,t)},useMemo:function(e,t){var n=xn();t=void 0===t?null:t;var r=n.memoizedState;return null!==r&&null!==t&&bn(t,r[1])?r[0]:(e=e(),n.memoizedState=[e,t],e)},useReducer:kn,useRef:function(){return xn().memoizedState},useState:Cn,useDebugValue:Rn,useResponder:Zt,useDeferredValue:function(e,t){var n=Cn(),r=n[0],l=n[1];return Nn((function(){o.unstable_next((function(){var n=tn.suspense;tn.suspense=void 0===t?null:t;try{l(e);}finally{tn.suspense=n;}}));}),[e,t]),r},useTransition:function(e){var t=Cn(),n=t[0],r=t[1];return [Mn((function(t){r(true),o.unstable_next((function(){var n=tn.suspense;tn.suspense=void 0===e?null:e;try{r(!1),t();}finally{tn.suspense=n;}}));}),[e,n]),n]}},jn=c.ReactCurrentOwner,On=false;function Bn(e,t,n,r){t.child=null===e?Bt(t,null,n,r):Ot(t,e.child,n,r);}function Hn(e,t,n,r,l){n=n.render;var i=t.ref;return mt(t,l),r=yn(e,t,n,r,i,l),null===e||On?(t.effectTag|=1,Bn(e,t,r,l),t.child):(t.updateQueue=e.updateQueue,t.effectTag&=-517,e.expirationTime<=l&&(e.expirationTime=0),ir(e,t,l))}function An(e,t,n,r,l,i){if(null===e){var a=n.type;return "function"!=typeof a||Hl(a)||void 0!==a.defaultProps||null!==n.compare||void 0!==n.defaultProps?((e=Ll(n.type,null,r,null,t.mode,i)).ref=t.ref,e.return=t,t.child=e):(t.tag=15,t.type=a,Ln(e,t,a,r,l,i))}return a=e.child,l<i&&(l=a.memoizedProps,(n=null!==(n=n.compare)?n:lt)(l,r)&&e.ref===t.ref)?ir(e,t,i):(t.effectTag|=1,(e=Al(a,r)).ref=t.ref,e.return=t,t.child=e)}function Ln(e,t,n,r,l,i){return null!==e&&lt(e.memoizedProps,r)&&e.ref===t.ref&&(On=false,l<i)?ir(e,t,i):qn(e,t,n,r,i)}function $n(e,t){var n=t.ref;(null===e&&null!==n||null!==e&&e.ref!==n)&&(t.effectTag|=128);}function qn(e,t,n,r,l){var i=xe(n)?ve:be.current;return i=Te(t,i),mt(t,l),n=yn(e,t,n,r,i,l),null===e||On?(t.effectTag|=1,Bn(e,t,n,l),t.child):(t.updateQueue=e.updateQueue,t.effectTag&=-517,e.expirationTime<=l&&(e.expirationTime=0),ir(e,t,l))}function Vn(e,t,n,r,l){if(xe(n)){var i=true;we(t);}else i=false;if(mt(t,l),null===t.stateNode)null!==e&&(e.alternate=null,t.alternate=null,t.effectTag|=2),It(t,n,r),Ft(t,n,r,l),r=true;else if(null===e){var a=t.stateNode,u=t.memoizedProps;a.props=u;var o=a.context,f=n.contextType;f="object"==typeof f&&null!==f?ht(f):Te(t,f=xe(n)?ve:be.current);var c=n.getDerivedStateFromProps,s="function"==typeof c||"function"==typeof a.getSnapshotBeforeUpdate;s||"function"!=typeof a.UNSAFE_componentWillReceiveProps&&"function"!=typeof a.componentWillReceiveProps||(u!==r||o!==f)&&Mt(t,a,r,f),gt=false;var d=t.memoizedState;o=a.state=d;var p=t.updateQueue;null!==p&&(Ct(t,p,r,a,l),o=t.memoizedState),u!==r||d!==o||ye.current||gt?("function"==typeof c&&(Nt(t,n,c,r),o=t.memoizedState),(u=gt||Rt(t,n,u,r,d,o,f))?(s||"function"!=typeof a.UNSAFE_componentWillMount&&"function"!=typeof a.componentWillMount||("function"==typeof a.componentWillMount&&a.componentWillMount(),"function"==typeof a.UNSAFE_componentWillMount&&a.UNSAFE_componentWillMount()),"function"==typeof a.componentDidMount&&(t.effectTag|=4)):("function"==typeof a.componentDidMount&&(t.effectTag|=4),t.memoizedProps=r,t.memoizedState=o),a.props=r,a.state=o,a.context=f,r=u):("function"==typeof a.componentDidMount&&(t.effectTag|=4),r=false);}else a=t.stateNode,u=t.memoizedProps,a.props=t.type===t.elementType?u:it(t.type,u),o=a.context,f="object"==typeof(f=n.contextType)&&null!==f?ht(f):Te(t,f=xe(n)?ve:be.current),(s="function"==typeof(c=n.getDerivedStateFromProps)||"function"==typeof a.getSnapshotBeforeUpdate)||"function"!=typeof a.UNSAFE_componentWillReceiveProps&&"function"!=typeof a.componentWillReceiveProps||(u!==r||o!==f)&&Mt(t,a,r,f),gt=false,o=t.memoizedState,d=a.state=o,null!==(p=t.updateQueue)&&(Ct(t,p,r,a,l),d=t.memoizedState),u!==r||o!==d||ye.current||gt?("function"==typeof c&&(Nt(t,n,c,r),d=t.memoizedState),(c=gt||Rt(t,n,u,r,o,d,f))?(s||"function"!=typeof a.UNSAFE_componentWillUpdate&&"function"!=typeof a.componentWillUpdate||("function"==typeof a.componentWillUpdate&&a.componentWillUpdate(r,d,f),"function"==typeof a.UNSAFE_componentWillUpdate&&a.UNSAFE_componentWillUpdate(r,d,f)),"function"==typeof a.componentDidUpdate&&(t.effectTag|=4),"function"==typeof a.getSnapshotBeforeUpdate&&(t.effectTag|=256)):("function"!=typeof a.componentDidUpdate||u===e.memoizedProps&&o===e.memoizedState||(t.effectTag|=4),"function"!=typeof a.getSnapshotBeforeUpdate||u===e.memoizedProps&&o===e.memoizedState||(t.effectTag|=256),t.memoizedProps=r,t.memoizedState=d),a.props=r,a.state=d,a.context=f,r=c):("function"!=typeof a.componentDidUpdate||u===e.memoizedProps&&o===e.memoizedState||(t.effectTag|=4),"function"!=typeof a.getSnapshotBeforeUpdate||u===e.memoizedProps&&o===e.memoizedState||(t.effectTag|=256),r=false);return Kn(e,t,n,r,i,l)}function Kn(e,t,n,r,l,i){$n(e,t);var a=0!=(64&t.effectTag);if(!r&&!a)return l&&ze(t,n,false),ir(e,t,i);r=t.stateNode,jn.current=t;var u=a&&"function"!=typeof n.getDerivedStateFromError?null:r.render();return t.effectTag|=1,null!==e&&a?(t.child=Ot(t,e.child,null,i),t.child=Ot(t,null,u,i)):Bn(e,t,u,i),t.memoizedState=r.state,l&&ze(t,n,true),t.child}function Gn(e){var t=e.stateNode;t.pendingContext?Se(0,t.pendingContext,t.pendingContext!==t.context):t.context&&Se(0,t.context,false),Vt(e,t.containerInfo);}var Yn,Jn,Xn,Zn,er={dehydrated:null,retryTime:0};function tr(e,t,n){var r,l=t.mode,i=t.pendingProps,a=Jt.current,u=false;if((r=0!=(64&t.effectTag))||(r=0!=(2&a)&&(null===e||null!==e.memoizedState)),r?(u=true,t.effectTag&=-65):null!==e&&null===e.memoizedState||void 0===i.fallback||true===i.unstable_avoidThisFallback||(a|=1),he(Jt,1&a),null===e){if(i.fallback,u){if(u=i.fallback,(i=$l(null,l,0,null)).return=t,0==(2&t.mode))for(e=null!==t.memoizedState?t.child.child:t.child,i.child=e;null!==e;)e.return=i,e=e.sibling;return (n=$l(u,l,n,null)).return=t,i.sibling=n,t.memoizedState=er,t.child=i,n}return l=i.children,t.memoizedState=null,t.child=Bt(t,null,l,n)}if(null!==e.memoizedState){if(l=(e=e.child).sibling,u){if(i=i.fallback,(n=Al(e,e.pendingProps)).return=t,0==(2&t.mode)&&(u=null!==t.memoizedState?t.child.child:t.child)!==e.child)for(n.child=u;null!==u;)u.return=n,u=u.sibling;return (l=Al(l,i,l.expirationTime)).return=t,n.sibling=l,n.childExpirationTime=0,t.memoizedState=er,t.child=n,l}return n=Ot(t,e.child,i.children,n),t.memoizedState=null,t.child=n}if(e=e.child,u){if(u=i.fallback,(i=$l(null,l,0,null)).return=t,i.child=e,null!==e&&(e.return=i),0==(2&t.mode))for(e=null!==t.memoizedState?t.child.child:t.child,i.child=e;null!==e;)e.return=i,e=e.sibling;return (n=$l(u,l,n,null)).return=t,i.sibling=n,n.effectTag|=2,i.childExpirationTime=0,t.memoizedState=er,t.child=i,n}return t.memoizedState=null,t.child=Ot(t,e,i.children,n)}function nr(e,t){e.expirationTime<t&&(e.expirationTime=t);var n=e.alternate;null!==n&&n.expirationTime<t&&(n.expirationTime=t),pt(e.return,t);}function rr(e,t,n,r,l,i){var a=e.memoizedState;null===a?e.memoizedState={isBackwards:t,rendering:null,last:r,tail:n,tailExpiration:0,tailMode:l,lastEffect:i}:(a.isBackwards=t,a.rendering=null,a.last=r,a.tail=n,a.tailExpiration=0,a.tailMode=l,a.lastEffect=i);}function lr(e,t,n){var r=t.pendingProps,l=r.revealOrder,i=r.tail;if(Bn(e,t,r.children,n),0!=(2&(r=Jt.current)))r=1&r|2,t.effectTag|=64;else {if(null!==e&&0!=(64&e.effectTag))e:for(e=t.child;null!==e;){if(13===e.tag)null!==e.memoizedState&&nr(e,n);else if(19===e.tag)nr(e,n);else if(null!==e.child){e.child.return=e,e=e.child;continue}if(e===t)break e;for(;null===e.sibling;){if(null===e.return||e.return===t)break e;e=e.return;}e.sibling.return=e.return,e=e.sibling;}r&=1;}if(he(Jt,r),0==(2&t.mode))t.memoizedState=null;else switch(l){case "forwards":for(n=t.child,l=null;null!==n;)null!==(e=n.alternate)&&null===Xt(e)&&(l=n),n=n.sibling;null===(n=l)?(l=t.child,t.child=null):(l=n.sibling,n.sibling=null),rr(t,false,l,n,i,t.lastEffect);break;case "backwards":for(n=null,l=t.child,t.child=null;null!==l;){if(null!==(e=l.alternate)&&null===Xt(e)){t.child=l;break}e=l.sibling,l.sibling=n,n=l,l=e;}rr(t,true,n,null,i,t.lastEffect);break;case "together":rr(t,false,null,null,void 0,t.lastEffect);break;default:t.memoizedState=null;}return t.child}function ir(e,t,n){null!==e&&(t.dependencies=e.dependencies);var r=t.expirationTime;if(0!==r&&kl(r),t.childExpirationTime<n)return null;if(null!==e&&t.child!==e.child)throw Error(f(153));if(null!==t.child){for(n=Al(e=t.child,e.pendingProps,e.expirationTime),t.child=n,n.return=t;null!==e.sibling;)e=e.sibling,(n=n.sibling=Al(e,e.pendingProps,e.expirationTime)).return=t;n.sibling=null;}return t.child}function ar(e){e.effectTag|=4;}function ur(e,t){switch(e.tailMode){case "hidden":t=e.tail;for(var n=null;null!==t;)null!==t.alternate&&(n=t),t=t.sibling;null===n?e.tail=null:n.sibling=null;break;case "collapsed":n=e.tail;for(var r=null;null!==n;)null!==n.alternate&&(r=n),n=n.sibling;null===r?t||null===e.tail?e.tail=null:e.tail.sibling=null:r.sibling=null;}}function or(e){switch(e.tag){case 1:xe(e.type)&&Ee();var t=e.effectTag;return 4096&t?(e.effectTag=-4097&t|64,e):null;case 3:if(Kt(),ke(),0!=(64&(t=e.effectTag)))throw Error(f(285));return e.effectTag=-4097&t|64,e;case 5:return Yt(e),null;case 13:return me(Jt),4096&(t=e.effectTag)?(e.effectTag=-4097&t|64,e):null;case 19:return me(Jt),null;case 4:return Kt(),null;case 10:return dt(e),null;default:return null}}function fr(e,t){return {value:e,source:t,stack:se(t)}}Yn=function(e,t){for(var n=t.child;null!==n;){if(5===n.tag||6===n.tag)W(e,n.stateNode);else if(4!==n.tag&&null!==n.child){n.child.return=n,n=n.child;continue}if(n===t)break;for(;null===n.sibling;){if(null===n.return||n.return===t)return;n=n.return;}n.sibling.return=n.return,n=n.sibling;}},Jn=function(){},Xn=function(e,t,n,r,l){if((e=e.memoizedProps)!==r){var i=t.stateNode,a=qt(At.current);n=O(i,n,e,r,l,a),(t.updateQueue=n)&&ar(t);}},Zn=function(e,t,n,r){n!==r&&ar(t);};var cr="function"==typeof WeakSet?WeakSet:Set;function sr(e,t){var n=t.source,r=t.stack;null===r&&null!==n&&(r=se(n)),null!==n&&z(n.type),t=t.value,null!==e&&1===e.tag&&z(e.type);try{console.error(t);}catch(e){setTimeout((function(){throw e}));}}function dr(e){var t=e.ref;if(null!==t)if("function"==typeof t)try{t(null);}catch(t){Fl(e,t);}else t.current=null;}function pr(e,t){switch(t.tag){case 0:case 11:case 15:mr(2,0,t);break;case 1:if(256&t.effectTag&&null!==e){var n=e.memoizedProps,r=e.memoizedState;t=(e=t.stateNode).getSnapshotBeforeUpdate(t.elementType===t.type?n:it(t.type,n),r),e.__reactInternalSnapshotBeforeUpdate=t;}break;case 3:case 5:case 6:case 4:case 17:break;default:throw Error(f(163))}}function mr(e,t,n){if(null!==(n=null!==(n=n.updateQueue)?n.lastEffect:null)){var r=n=n.next;do{if(0!=(r.tag&e)){var l=r.destroy;r.destroy=void 0,void 0!==l&&l();}0!=(r.tag&t)&&(l=r.create,r.destroy=l()),r=r.next;}while(r!==n)}}function hr(e,t,n){switch("function"==typeof jl&&jl(t),t.tag){case 0:case 11:case 14:case 15:if(null!==(e=t.updateQueue)&&null!==(e=e.lastEffect)){var r=e.next;Ge(97<n?97:n,(function(){var e=r;do{var n=e.destroy;if(void 0!==n){var l=t;try{n();}catch(e){Fl(l,e);}}e=e.next;}while(e!==r)}));}break;case 1:dr(t),"function"==typeof(n=t.stateNode).componentWillUnmount&&function(e,t){try{t.props=e.memoizedProps,t.state=e.memoizedState,t.componentWillUnmount();}catch(t){Fl(e,t);}}(t,n);break;case 5:dr(t);break;case 4:Tr(e,t,n);}}function gr(e,t,n){for(var r=t;;)if(hr(e,r,n),null===r.child||4===r.tag){if(r===t)break;for(;null===r.sibling;){if(null===r.return||r.return===t)return;r=r.return;}r.sibling.return=r.return,r=r.sibling;}else r.child.return=r,r=r.child;}function br(e){var t=e.alternate;e.return=null,e.child=null,e.memoizedState=null,e.updateQueue=null,e.dependencies=null,e.alternate=null,e.firstEffect=null,e.lastEffect=null,e.pendingProps=null,e.memoizedProps=null,null!==t&&br(t);}function yr(e){return 5===e.tag||3===e.tag||4===e.tag}function vr(e){e:{for(var t=e.return;null!==t;){if(yr(t)){var n=t;break e}t=t.return;}throw Error(f(160))}switch(t=n.stateNode,n.tag){case 5:var r=false;break;case 3:case 4:t=t.containerInfo,r=true;break;default:throw Error(f(161))}16&n.effectTag&&(re(t),n.effectTag&=-17);e:t:for(n=e;;){for(;null===n.sibling;){if(null===n.return||yr(n.return)){n=null;break e}n=n.return;}for(n.sibling.return=n.return,n=n.sibling;5!==n.tag&&6!==n.tag&&18!==n.tag;){if(2&n.effectTag)continue t;if(null===n.child||4===n.tag)continue t;n.child.return=n,n=n.child;}if(!(2&n.effectTag)){n=n.stateNode;break e}}for(var l=e;;){var i=5===l.tag||6===l.tag;if(i)i=i?l.stateNode:l.stateNode.instance,n?r?ee(t,i,n):Z(t,i,n):r?G(t,i):K(t,i);else if(4!==l.tag&&null!==l.child){l.child.return=l,l=l.child;continue}if(l===e)break;for(;null===l.sibling;){if(null===l.return||l.return===e)return;l=l.return;}l.sibling.return=l.return,l=l.sibling;}}function Tr(e,t,n){for(var r,l,i=t,a=false;;){if(!a){a=i.return;e:for(;;){if(null===a)throw Error(f(160));switch(r=a.stateNode,a.tag){case 5:l=false;break e;case 3:case 4:r=r.containerInfo,l=true;break e}a=a.return;}a=true;}if(5===i.tag||6===i.tag)gr(e,i,n),l?ne(r,i.stateNode):te(r,i.stateNode);else if(4===i.tag){if(null!==i.child){r=i.stateNode.containerInfo,l=true,i.child.return=i,i=i.child;continue}}else if(hr(e,i,n),null!==i.child){i.child.return=i,i=i.child;continue}if(i===t)break;for(;null===i.sibling;){if(null===i.return||i.return===t)return;4===(i=i.return).tag&&(a=false);}i.sibling.return=i.return,i=i.sibling;}}function xr(e,t){switch(t.tag){case 0:case 11:case 14:case 15:mr(4,8,t);break;case 1:case 3:case 12:case 17:case 20:case 21:break;case 5:var n=t.stateNode;if(null!=n){var r=t.memoizedProps;e=null!==e?e.memoizedProps:r;var l=t.type,i=t.updateQueue;t.updateQueue=null,null!==i&&X(n,i,l,e,r,t);}break;case 6:if(null===t.stateNode)throw Error(f(162));n=t.memoizedProps,Y(t.stateNode,null!==e?e.memoizedProps:n,n);break;case 13:!function(e){var t=e;if(null===e.memoizedState)var n=false;else n=true,t=e.child,Jr=qe();if(null!==t)e:if(e=t,q)for(t=e;;){if(5===t.tag){var r=t.stateNode;n?le(r):ae(t.stateNode,t.memoizedProps);}else if(6===t.tag)r=t.stateNode,n?ie(r):ue(r,t.memoizedProps);else {if(13===t.tag&&null!==t.memoizedState&&null===t.memoizedState.dehydrated){(r=t.child.sibling).return=t,t=r;continue}if(null!==t.child){t.child.return=t,t=t.child;continue}}if(t===e)break e;for(;null===t.sibling;){if(null===t.return||t.return===e)break e;t=t.return;}t.sibling.return=t.return,t=t.sibling;}}(t),Er(t);break;case 19:Er(t);break;default:throw Error(f(163))}}function Er(e){var t=e.updateQueue;if(null!==t){e.updateQueue=null;var n=e.stateNode;null===n&&(n=e.stateNode=new cr),t.forEach((function(t){var r=Dl.bind(null,e,t);n.has(t)||(n.add(t),t.then(r,r));}));}}var kr="function"==typeof WeakMap?WeakMap:Map;function Sr(e,t,n){(n=vt(n,null)).tag=3,n.payload={element:null};var r=t.value;return n.callback=function(){el||(el=true,tl=r),sr(e,t);},n}function Cr(e,t,n){(n=vt(n,null)).tag=3;var r=e.type.getDerivedStateFromError;if("function"==typeof r){var l=t.value;n.payload=function(){return sr(e,t),r(l)};}var i=e.stateNode;return null!==i&&"function"==typeof i.componentDidCatch&&(n.callback=function(){"function"!=typeof r&&(null===nl?nl=new Set([this]):nl.add(this),sr(e,t));var n=t.stack;this.componentDidCatch(t.value,{componentStack:null!==n?n:""});}),n}var wr,zr=Math.ceil,Pr=c.ReactCurrentDispatcher,_r=c.ReactCurrentOwner,Nr=0,Ur=8,Rr=16,Ir=32,Mr=0,Fr=1,Qr=2,Dr=3,Wr=4,jr=5,Or=Nr,Br=null,Hr=null,Ar=0,Lr=Mr,$r=null,qr=1073741823,Vr=1073741823,Kr=null,Gr=0,Yr=false,Jr=0,Xr=500,Zr=null,el=false,tl=null,nl=null,rl=false,ll=null,il=90,al=null,ul=0,ol=null,fl=0;function cl(){return (Or&(Rr|Ir))!==Nr?1073741821-(qe()/10|0):0!==fl?fl:fl=1073741821-(qe()/10|0)}function sl(e,t,n){if(0==(2&(t=t.mode)))return 1073741823;var r=Ve();if(0==(4&t))return 99===r?1073741823:1073741822;if((Or&Rr)!==Nr)return Ar;if(null!==n)e=tt(e,0|n.timeoutMs||5e3,250);else switch(r){case 99:e=1073741823;break;case 98:e=tt(e,150,100);break;case 97:case 96:e=tt(e,5e3,250);break;case 95:e=2;break;default:throw Error(f(326))}return null!==Br&&e===Ar&&--e,e}function dl(e,t){if(50<ul)throw ul=0,ol=null,Error(f(185));if(null!==(e=pl(e,t))){var n=Ve();1073741823===t?(Or&Ur)!==Nr&&(Or&(Rr|Ir))===Nr?bl(e):(hl(e),Or===Nr&&Xe()):hl(e),(4&Or)===Nr||98!==n&&99!==n||(null===al?al=new Map([[e,t]]):(void 0===(n=al.get(e))||n>t)&&al.set(e,t));}}function pl(e,t){e.expirationTime<t&&(e.expirationTime=t);var n=e.alternate;null!==n&&n.expirationTime<t&&(n.expirationTime=t);var r=e.return,l=null;if(null===r&&3===e.tag)l=e.stateNode;else for(;null!==r;){if(n=r.alternate,r.childExpirationTime<t&&(r.childExpirationTime=t),null!==n&&n.childExpirationTime<t&&(n.childExpirationTime=t),null===r.return&&3===r.tag){l=r.stateNode;break}r=r.return;}return null!==l&&(Br===l&&(kl(t),Lr===Wr&&Yl(l,Ar)),Jl(l,t)),l}function ml(e){var t=e.lastExpiredTime;return 0!==t?t:Gl(e,t=e.firstPendingTime)?(t=e.lastPingedTime)>(e=e.nextKnownPendingLevel)?t:e:t}function hl(e){if(0!==e.lastExpiredTime)e.callbackExpirationTime=1073741823,e.callbackPriority=99,e.callbackNode=Je(bl.bind(null,e));else {var t=ml(e),n=e.callbackNode;if(0===t)null!==n&&(e.callbackNode=null,e.callbackExpirationTime=0,e.callbackPriority=90);else {var r=cl();if(r=1073741823===t?99:1===t||2===t?95:0>=(r=10*(1073741821-t)-10*(1073741821-r))?99:250>=r?98:5250>=r?97:95,null!==n){var l=e.callbackPriority;if(e.callbackExpirationTime===t&&l>=r)return;n!==Oe&&Ne(n);}e.callbackExpirationTime=t,e.callbackPriority=r,t=1073741823===t?Je(bl.bind(null,e)):Ye(r,gl.bind(null,e),{timeout:10*(1073741821-t)-qe()}),e.callbackNode=t;}}}function gl(e,t){if(fl=0,t)return Xl(e,t=cl()),hl(e),null;var n=ml(e);if(0!==n){if(t=e.callbackNode,(Or&(Rr|Ir))!==Nr)throw Error(f(327));if(Rl(),e===Br&&n===Ar||vl(e,n),null!==Hr){var r=Or;Or|=Rr;for(var l=xl();;)try{Cl();break}catch(t){Tl(e,t);}if(ct(),Or=r,Pr.current=l,Lr===Fr)throw t=$r,vl(e,n),Yl(e,n),hl(e),t;if(null===Hr)switch(l=e.finishedWork=e.current.alternate,e.finishedExpirationTime=n,r=Lr,Br=null,r){case Mr:case Fr:throw Error(f(345));case Qr:Xl(e,2<n?2:n);break;case Dr:if(Yl(e,n),n===(r=e.lastSuspendedTime)&&(e.nextKnownPendingLevel=Pl(l)),1073741823===qr&&10<(l=Jr+Xr-qe())){if(Yr){var i=e.lastPingedTime;if(0===i||i>=n){e.lastPingedTime=n,vl(e,n);break}}if(0!==(i=ml(e))&&i!==n)break;if(0!==r&&r!==n){e.lastPingedTime=r;break}e.timeoutHandle=A(_l.bind(null,e),l);break}_l(e);break;case Wr:if(Yl(e,n),n===(r=e.lastSuspendedTime)&&(e.nextKnownPendingLevel=Pl(l)),Yr&&(0===(l=e.lastPingedTime)||l>=n)){e.lastPingedTime=n,vl(e,n);break}if(0!==(l=ml(e))&&l!==n)break;if(0!==r&&r!==n){e.lastPingedTime=r;break}if(1073741823!==Vr?r=10*(1073741821-Vr)-qe():1073741823===qr?r=0:(r=10*(1073741821-qr)-5e3,0>(r=(l=qe())-r)&&(r=0),(n=10*(1073741821-n)-l)<(r=(120>r?120:480>r?480:1080>r?1080:1920>r?1920:3e3>r?3e3:4320>r?4320:1960*zr(r/1960))-r)&&(r=n)),10<r){e.timeoutHandle=A(_l.bind(null,e),r);break}_l(e);break;case jr:if(1073741823!==qr&&null!==Kr){i=qr;var a=Kr;if(0>=(r=0|a.busyMinDurationMs)?r=0:(l=0|a.busyDelayMs,r=(i=qe()-(10*(1073741821-i)-(0|a.timeoutMs||5e3)))<=l?0:l+r-i),10<r){Yl(e,n),e.timeoutHandle=A(_l.bind(null,e),r);break}}_l(e);break;default:throw Error(f(329))}if(hl(e),e.callbackNode===t)return gl.bind(null,e)}}return null}function bl(e){var t=e.lastExpiredTime;if(t=0!==t?t:1073741823,e.finishedExpirationTime===t)_l(e);else {if((Or&(Rr|Ir))!==Nr)throw Error(f(327));if(Rl(),e===Br&&t===Ar||vl(e,t),null!==Hr){var n=Or;Or|=Rr;for(var r=xl();;)try{Sl();break}catch(t){Tl(e,t);}if(ct(),Or=n,Pr.current=r,Lr===Fr)throw n=$r,vl(e,t),Yl(e,t),hl(e),n;if(null!==Hr)throw Error(f(261));e.finishedWork=e.current.alternate,e.finishedExpirationTime=t,Br=null,_l(e),hl(e);}}return null}function yl(e,t){if((Or&(Rr|Ir))!==Nr)throw Error(f(187));var n=Or;Or|=1;try{return Ge(99,e.bind(null,t))}finally{Or=n,Xe();}}function vl(e,t){e.finishedWork=null,e.finishedExpirationTime=0;var n=e.timeoutHandle;if(n!==$&&(e.timeoutHandle=$,L(n)),null!==Hr)for(n=Hr.return;null!==n;){var r=n;switch(r.tag){case 1:var l=r.type.childContextTypes;null!=l&&Ee();break;case 3:Kt(),ke();break;case 5:Yt(r);break;case 4:Kt();break;case 13:case 19:me(Jt);break;case 10:dt(r);}n=n.return;}Br=e,Hr=Al(e.current,null),Ar=t,Lr=Mr,$r=null,Vr=qr=1073741823,Kr=null,Gr=0,Yr=false;}function Tl(e,t){for(;;){try{if(ct(),vn(),null===Hr||null===Hr.return)return Lr=Fr,$r=t,null;e:{var n=e,r=Hr.return,l=Hr,i=t;if(t=Ar,l.effectTag|=2048,l.firstEffect=l.lastEffect=null,null!==i&&"object"==typeof i&&"function"==typeof i.then){var a=i,u=0!=(1&Jt.current),o=r;do{var f;if(f=13===o.tag){var c=o.memoizedState;if(null!==c)f=null!==c.dehydrated;else {var s=o.memoizedProps;f=void 0!==s.fallback&&(!0!==s.unstable_avoidThisFallback||!u);}}if(f){var d=o.updateQueue;if(null===d){var p=new Set;p.add(a),o.updateQueue=p;}else d.add(a);if(0==(2&o.mode)){if(o.effectTag|=64,l.effectTag&=-2981,1===l.tag)if(null===l.alternate)l.tag=17;else {var m=vt(1073741823,null);m.tag=2,xt(l,m);}l.expirationTime=1073741823;break e}i=void 0,l=t;var h=n.pingCache;if(null===h?(h=n.pingCache=new kr,i=new Set,h.set(a,i)):void 0===(i=h.get(a))&&(i=new Set,h.set(a,i)),!i.has(l)){i.add(l);var g=Ql.bind(null,n,a,l);a.then(g,g);}o.effectTag|=4096,o.expirationTime=t;break e}o=o.return;}while(null!==o);i=Error((z(l.type)||"A React component")+" suspended while rendering, but no fallback UI was specified.\n\nAdd a <Suspense fallback=...> component higher in the tree to provide a loading indicator or placeholder to display."+se(l));}Lr!==jr&&(Lr=Qr),i=fr(i,l),o=r;do{switch(o.tag){case 3:a=i,o.effectTag|=4096,o.expirationTime=t,Et(o,Sr(o,a,t));break e;case 1:a=i;var b=o.type,y=o.stateNode;if(0==(64&o.effectTag)&&("function"==typeof b.getDerivedStateFromError||null!==y&&"function"==typeof y.componentDidCatch&&(null===nl||!nl.has(y)))){o.effectTag|=4096,o.expirationTime=t,Et(o,Cr(o,a,t));break e}}o=o.return;}while(null!==o)}Hr=zl(Hr);}catch(e){t=e;continue}break}}function xl(){var e=Pr.current;return Pr.current=Qn,null===e?Qn:e}function El(e,t){e<qr&&2<e&&(qr=e),null!==t&&e<Vr&&2<e&&(Vr=e,Kr=t);}function kl(e){e>Gr&&(Gr=e);}function Sl(){for(;null!==Hr;)Hr=wl(Hr);}function Cl(){for(;null!==Hr&&!Ue();)Hr=wl(Hr);}function wl(e){var t=wr(e.alternate,e,Ar);return e.memoizedProps=e.pendingProps,null===t&&(t=zl(e)),_r.current=null,t}function zl(e){Hr=e;do{var t=Hr.alternate;if(e=Hr.return,0==(2048&Hr.effectTag)){e:{var n=t,r=Ar,l=(t=Hr).pendingProps;switch(t.tag){case 2:case 16:case 15:case 0:case 11:case 7:case 8:case 12:case 9:case 14:case 20:case 21:break;case 1:case 17:xe(t.type)&&Ee();break;case 3:Kt(),ke(),(l=t.stateNode).pendingContext&&(l.context=l.pendingContext,l.pendingContext=null),null===n||n.child,Jn(t);break;case 5:Yt(t);var i=qt($t.current);if(r=t.type,null!==n&&null!=t.stateNode)Xn(n,t,r,l,i),n.ref!==t.ref&&(t.effectTag|=128);else if(l){n=qt(At.current);var a=D(r,l,i,n,t);Yn(a,t,false,false),t.stateNode=a,j(a,r,l,i,n)&&ar(t),null!==t.ref&&(t.effectTag|=128);}else if(null===t.stateNode)throw Error(f(166));break;case 6:if(n&&null!=t.stateNode)Zn(n,t,n.memoizedProps,l);else {if("string"!=typeof l&&null===t.stateNode)throw Error(f(166));n=qt($t.current),i=qt(At.current),t.stateNode=H(l,n,i,t);}break;case 13:if(me(Jt),l=t.memoizedState,0!=(64&t.effectTag)){t.expirationTime=r;break e}l=null!==l,i=false,null===n?t.memoizedProps.fallback:(i=null!==(r=n.memoizedState),l||null===r||null!==(r=n.child.sibling)&&(null!==(a=t.firstEffect)?(t.firstEffect=r,r.nextEffect=a):(t.firstEffect=t.lastEffect=r,r.nextEffect=null),r.effectTag=8)),l&&!i&&0!=(2&t.mode)&&(null===n&&true!==t.memoizedProps.unstable_avoidThisFallback||0!=(1&Jt.current)?Lr===Mr&&(Lr=Dr):(Lr!==Mr&&Lr!==Dr||(Lr=Wr),0!==Gr&&null!==Br&&(Yl(Br,Ar),Jl(Br,Gr)))),(l||i)&&(t.effectTag|=4);break;case 4:Kt(),Jn(t);break;case 10:dt(t);break;case 19:if(me(Jt),null===(l=t.memoizedState))break;if(i=0!=(64&t.effectTag),null===(a=l.rendering)){if(i)ur(l,false);else if(Lr!==Mr||null!==n&&0!=(64&n.effectTag))for(n=t.child;null!==n;){if(null!==(a=Xt(n))){for(t.effectTag|=64,ur(l,false),null!==(n=a.updateQueue)&&(t.updateQueue=n,t.effectTag|=4),null===l.lastEffect&&(t.firstEffect=null),t.lastEffect=l.lastEffect,n=r,l=t.child;null!==l;)r=n,(i=l).effectTag&=2,i.nextEffect=null,i.firstEffect=null,i.lastEffect=null,null===(a=i.alternate)?(i.childExpirationTime=0,i.expirationTime=r,i.child=null,i.memoizedProps=null,i.memoizedState=null,i.updateQueue=null,i.dependencies=null):(i.childExpirationTime=a.childExpirationTime,i.expirationTime=a.expirationTime,i.child=a.child,i.memoizedProps=a.memoizedProps,i.memoizedState=a.memoizedState,i.updateQueue=a.updateQueue,r=a.dependencies,i.dependencies=null===r?null:{expirationTime:r.expirationTime,firstContext:r.firstContext,responders:r.responders}),l=l.sibling;he(Jt,1&Jt.current|2),t=t.child;break e}n=n.sibling;}}else {if(!i)if(null!==(n=Xt(a))){if(t.effectTag|=64,i=true,null!==(n=n.updateQueue)&&(t.updateQueue=n,t.effectTag|=4),ur(l,true),null===l.tail&&"hidden"===l.tailMode){null!==(t=t.lastEffect=l.lastEffect)&&(t.nextEffect=null);break}}else qe()>l.tailExpiration&&1<r&&(t.effectTag|=64,i=true,ur(l,false),t.expirationTime=t.childExpirationTime=r-1);l.isBackwards?(a.sibling=t.child,t.child=a):(null!==(n=l.last)?n.sibling=a:t.child=a,l.last=a);}if(null!==l.tail){0===l.tailExpiration&&(l.tailExpiration=qe()+500),n=l.tail,l.rendering=n,l.tail=n.sibling,l.lastEffect=t.lastEffect,n.sibling=null,l=Jt.current,he(Jt,l=i?1&l|2:1&l),t=n;break e}break;default:throw Error(f(156,t.tag))}t=null;}if(n=Hr,1===Ar||1!==n.childExpirationTime){for(l=0,i=n.child;null!==i;)(r=i.expirationTime)>l&&(l=r),(a=i.childExpirationTime)>l&&(l=a),i=i.sibling;n.childExpirationTime=l;}if(null!==t)return t;null!==e&&0==(2048&e.effectTag)&&(null===e.firstEffect&&(e.firstEffect=Hr.firstEffect),null!==Hr.lastEffect&&(null!==e.lastEffect&&(e.lastEffect.nextEffect=Hr.firstEffect),e.lastEffect=Hr.lastEffect),1<Hr.effectTag&&(null!==e.lastEffect?e.lastEffect.nextEffect=Hr:e.firstEffect=Hr,e.lastEffect=Hr));}else {if(null!==(t=or(Hr)))return t.effectTag&=2047,t;null!==e&&(e.firstEffect=e.lastEffect=null,e.effectTag|=2048);}if(null!==(t=Hr.sibling))return t;Hr=e;}while(null!==Hr);return Lr===Mr&&(Lr=jr),null}function Pl(e){var t=e.expirationTime;return t>(e=e.childExpirationTime)?t:e}function _l(e){var t=Ve();return Ge(99,Nl.bind(null,e,t)),null}function Nl(e,t){if(Rl(),(Or&(Rr|Ir))!==Nr)throw Error(f(327));var n=e.finishedWork,r=e.finishedExpirationTime;if(null===n)return null;if(e.finishedWork=null,e.finishedExpirationTime=0,n===e.current)throw Error(f(177));e.callbackNode=null,e.callbackExpirationTime=0,e.callbackPriority=90,e.nextKnownPendingLevel=0;var l=Pl(n);if(e.firstPendingTime=l,r<=e.lastSuspendedTime?e.firstSuspendedTime=e.lastSuspendedTime=e.nextKnownPendingLevel=0:r<=e.firstSuspendedTime&&(e.firstSuspendedTime=r-1),r<=e.lastPingedTime&&(e.lastPingedTime=0),r<=e.lastExpiredTime&&(e.lastExpiredTime=0),e===Br&&(Hr=Br=null,Ar=0),1<n.effectTag?null!==n.lastEffect?(n.lastEffect.nextEffect=n,l=n.firstEffect):l=n:l=n.firstEffect,null!==l){var i=Or;Or|=Ir,_r.current=null,F(e.containerInfo),Zr=l;do{try{Ul();}catch(e){if(null===Zr)throw Error(f(330));Fl(Zr,e),Zr=Zr.nextEffect;}}while(null!==Zr);Zr=l;do{try{for(var a=e,u=t;null!==Zr;){var o=Zr.effectTag;if(16&o&&q&&re(Zr.stateNode),128&o){var c=Zr.alternate;if(null!==c){var s=c.ref;null!==s&&("function"==typeof s?s(null):s.current=null);}}switch(1038&o){case 2:vr(Zr),Zr.effectTag&=-3;break;case 6:vr(Zr),Zr.effectTag&=-3,xr(Zr.alternate,Zr);break;case 1024:Zr.effectTag&=-1025;break;case 1028:Zr.effectTag&=-1025,xr(Zr.alternate,Zr);break;case 4:xr(Zr.alternate,Zr);break;case 8:var d=a,p=Zr,m=u;q?Tr(d,p,m):gr(d,p,m),br(p);}Zr=Zr.nextEffect;}}catch(e){if(null===Zr)throw Error(f(330));Fl(Zr,e),Zr=Zr.nextEffect;}}while(null!==Zr);Q(e.containerInfo),e.current=n,Zr=l;do{try{for(o=r;null!==Zr;){var h=Zr.effectTag;if(36&h){var g=Zr.alternate;switch(s=o,(c=Zr).tag){case 0:case 11:case 15:mr(16,32,c);break;case 1:var b=c.stateNode;if(4&c.effectTag)if(null===g)b.componentDidMount();else {var y=c.elementType===c.type?g.memoizedProps:it(c.type,g.memoizedProps);b.componentDidUpdate(y,g.memoizedState,b.__reactInternalSnapshotBeforeUpdate);}var v=c.updateQueue;null!==v&&wt(0,v,b);break;case 3:var T=c.updateQueue;if(null!==T){if(a=null,null!==c.child)switch(c.child.tag){case 5:a=R(c.child.stateNode);break;case 1:a=c.child.stateNode;}wt(0,T,a);}break;case 5:var x=c.stateNode;null===g&&4&c.effectTag&&J(x,c.type,c.memoizedProps,c);break;case 6:case 4:case 12:case 19:case 17:case 20:case 21:break;case 13:V&&c.memoizedState;break;default:throw Error(f(163))}}if(128&h){c=void 0;var E=Zr.ref;if(null!==E){var k=Zr.stateNode;c=5===Zr.tag?R(k):k,"function"==typeof E?E(c):E.current=c;}}Zr=Zr.nextEffect;}}catch(e){if(null===Zr)throw Error(f(330));Fl(Zr,e),Zr=Zr.nextEffect;}}while(null!==Zr);Zr=null,Be(),Or=i;}else e.current=n;if(rl)rl=false,ll=e,il=t;else for(Zr=l;null!==Zr;)t=Zr.nextEffect,Zr.nextEffect=null,Zr=t;if(0===(t=e.firstPendingTime)&&(nl=null),1073741823===t?e===ol?ul++:(ul=0,ol=e):ul=0,"function"==typeof Wl&&Wl(n.stateNode,r),hl(e),el)throw el=false,e=tl,tl=null,e;return (Or&Ur)!==Nr||Xe(),null}function Ul(){for(;null!==Zr;){var e=Zr.effectTag;0!=(256&e)&&pr(Zr.alternate,Zr),0==(512&e)||rl||(rl=true,Ye(97,(function(){return Rl(),null}))),Zr=Zr.nextEffect;}}function Rl(){if(90!==il){var e=97<il?97:il;return il=90,Ge(e,Il)}}function Il(){if(null===ll)return  false;var e=ll;if(ll=null,(Or&(Rr|Ir))!==Nr)throw Error(f(331));var t=Or;for(Or|=Ir,e=e.current.firstEffect;null!==e;){try{var n=e;if(0!=(512&n.effectTag))switch(n.tag){case 0:case 11:case 15:mr(128,0,n),mr(0,64,n);}}catch(t){if(null===e)throw Error(f(330));Fl(e,t);}n=e.nextEffect,e.nextEffect=null,e=n;}return Or=t,Xe(),true}function Ml(e,t,n){xt(e,t=Sr(e,t=fr(n,t),1073741823)),null!==(e=pl(e,1073741823))&&hl(e);}function Fl(e,t){if(3===e.tag)Ml(e,e,t);else for(var n=e.return;null!==n;){if(3===n.tag){Ml(n,e,t);break}if(1===n.tag){var r=n.stateNode;if("function"==typeof n.type.getDerivedStateFromError||"function"==typeof r.componentDidCatch&&(null===nl||!nl.has(r))){xt(n,e=Cr(n,e=fr(t,e),1073741823)),null!==(n=pl(n,1073741823))&&hl(n);break}}n=n.return;}}function Ql(e,t,n){var r=e.pingCache;null!==r&&r.delete(t),Br===e&&Ar===n?Lr===Wr||Lr===Dr&&1073741823===qr&&qe()-Jr<Xr?vl(e,Ar):Yr=true:Gl(e,n)&&(0!==(t=e.lastPingedTime)&&t<n||(e.lastPingedTime=n,e.finishedExpirationTime===n&&(e.finishedExpirationTime=0,e.finishedWork=null),hl(e)));}function Dl(e,t){var n=e.stateNode;null!==n&&n.delete(t),0==(t=0)&&(t=sl(t=cl(),e,null)),null!==(e=pl(e,t))&&hl(e);}wr=function(e,t,n){var r=t.expirationTime;if(null!==e){var l=t.pendingProps;if(e.memoizedProps!==l||ye.current)On=true;else {if(r<n){switch(On=false,t.tag){case 3:Gn(t);break;case 5:if(Gt(t),4&t.mode&&1!==n&&null(t.type,l))return t.expirationTime=t.childExpirationTime=1,null;break;case 1:xe(t.type)&&we(t);break;case 4:Vt(t,t.stateNode.containerInfo);break;case 10:st(t,t.memoizedProps.value);break;case 13:if(null!==t.memoizedState)return 0!==(r=t.child.childExpirationTime)&&r>=n?tr(e,t,n):(he(Jt,1&Jt.current),null!==(t=ir(e,t,n))?t.sibling:null);he(Jt,1&Jt.current);break;case 19:if(r=t.childExpirationTime>=n,0!=(64&e.effectTag)){if(r)return lr(e,t,n);t.effectTag|=64;}if(null!==(l=t.memoizedState)&&(l.rendering=null,l.tail=null),he(Jt,Jt.current),!r)return null}return ir(e,t,n)}On=false;}}else On=false;switch(t.expirationTime=0,t.tag){case 2:if(r=t.type,null!==e&&(e.alternate=null,t.alternate=null,t.effectTag|=2),e=t.pendingProps,l=Te(t,be.current),mt(t,n),l=yn(null,t,r,e,l,n),t.effectTag|=1,"object"==typeof l&&null!==l&&"function"==typeof l.render&&void 0===l.$$typeof){if(t.tag=1,vn(),xe(r)){var i=true;we(t);}else i=false;t.memoizedState=null!==l.state&&void 0!==l.state?l.state:null;var a=r.getDerivedStateFromProps;"function"==typeof a&&Nt(t,r,a,e),l.updater=Ut,t.stateNode=l,l._reactInternalFiber=t,Ft(t,r,e,n),t=Kn(null,t,r,true,i,n);}else t.tag=0,Bn(null,t,l,n),t=t.child;return t;case 16:if(l=t.elementType,null!==e&&(e.alternate=null,t.alternate=null,t.effectTag|=2),e=t.pendingProps,function(e){if(-1===e._status){e._status=0;var t=e._ctor;t=t(),e._result=t,t.then((function(t){0===e._status&&(t=t.default,e._status=1,e._result=t);}),(function(t){0===e._status&&(e._status=2,e._result=t);}));}}(l),1!==l._status)throw l._result;switch(l=l._result,t.type=l,i=t.tag=function(e){if("function"==typeof e)return Hl(e)?1:0;if(null!=e){if((e=e.$$typeof)===T)return 11;if(e===k)return 14}return 2}(l),e=it(l,e),i){case 0:t=qn(null,t,l,e,n);break;case 1:t=Vn(null,t,l,e,n);break;case 11:t=Hn(null,t,l,e,n);break;case 14:t=An(null,t,l,it(l.type,e),r,n);break;default:throw Error(f(306,l,""))}return t;case 0:return r=t.type,l=t.pendingProps,qn(e,t,r,l=t.elementType===r?l:it(r,l),n);case 1:return r=t.type,l=t.pendingProps,Vn(e,t,r,l=t.elementType===r?l:it(r,l),n);case 3:if(Gn(t),null===(r=t.updateQueue))throw Error(f(282));if(l=null!==(l=t.memoizedState)?l.element:null,Ct(t,r,t.pendingProps,null,n),(r=t.memoizedState.element)===l)t=ir(e,t,n);else {if((l=t.stateNode.hydrate)&&(l=false),l)for(n=Bt(t,null,r,n),t.child=n;n;)n.effectTag=-3&n.effectTag|1024,n=n.sibling;else Bn(e,t,r,n);t=t.child;}return t;case 5:return Gt(t),r=t.type,l=t.pendingProps,i=null!==e?e.memoizedProps:null,a=l.children,B(r,l)?a=null:null!==i&&B(r,i)&&(t.effectTag|=16),$n(e,t),4&t.mode&&1!==n&&null(r,l)?(t.expirationTime=t.childExpirationTime=1,t=null):(Bn(e,t,a,n),t=t.child),t;case 6:return null;case 13:return tr(e,t,n);case 4:return Vt(t,t.stateNode.containerInfo),r=t.pendingProps,null===e?t.child=Ot(t,null,r,n):Bn(e,t,r,n),t.child;case 11:return r=t.type,l=t.pendingProps,Hn(e,t,r,l=t.elementType===r?l:it(r,l),n);case 7:return Bn(e,t,t.pendingProps,n),t.child;case 8:case 12:return Bn(e,t,t.pendingProps.children,n),t.child;case 10:e:{if(r=t.type._context,l=t.pendingProps,a=t.memoizedProps,st(t,i=l.value),null!==a){var u=a.value;if(0==(i=nt(u,i)?0:0|("function"==typeof r._calculateChangedBits?r._calculateChangedBits(u,i):1073741823))){if(a.children===l.children&&!ye.current){t=ir(e,t,n);break e}}else for(null!==(u=t.child)&&(u.return=t);null!==u;){var o=u.dependencies;if(null!==o){a=u.child;for(var c=o.firstContext;null!==c;){if(c.context===r&&0!=(c.observedBits&i)){1===u.tag&&((c=vt(n,null)).tag=2,xt(u,c)),u.expirationTime<n&&(u.expirationTime=n),null!==(c=u.alternate)&&c.expirationTime<n&&(c.expirationTime=n),pt(u.return,n),o.expirationTime<n&&(o.expirationTime=n);break}c=c.next;}}else a=10===u.tag&&u.type===t.type?null:u.child;if(null!==a)a.return=u;else for(a=u;null!==a;){if(a===t){a=null;break}if(null!==(u=a.sibling)){u.return=a.return,a=u;break}a=a.return;}u=a;}}Bn(e,t,l.children,n),t=t.child;}return t;case 9:return l=t.type,r=(i=t.pendingProps).children,mt(t,n),r=r(l=ht(l,i.unstable_observedBits)),t.effectTag|=1,Bn(e,t,r,n),t.child;case 14:return i=it(l=t.type,t.pendingProps),An(e,t,l,i=it(l.type,i),r,n);case 15:return Ln(e,t,t.type,t.pendingProps,r,n);case 17:return r=t.type,l=t.pendingProps,l=t.elementType===r?l:it(r,l),null!==e&&(e.alternate=null,t.alternate=null,t.effectTag|=2),t.tag=1,xe(r)?(e=true,we(t)):e=false,mt(t,n),It(t,r,l),Ft(t,r,l,n),Kn(null,t,r,true,e,n);case 19:return lr(e,t,n)}throw Error(f(156,t.tag))};var Wl=null,jl=null;function Ol(e,t,n,r){this.tag=e,this.key=n,this.sibling=this.child=this.return=this.stateNode=this.type=this.elementType=null,this.index=0,this.ref=null,this.pendingProps=t,this.dependencies=this.memoizedState=this.updateQueue=this.memoizedProps=null,this.mode=r,this.effectTag=0,this.lastEffect=this.firstEffect=this.nextEffect=null,this.childExpirationTime=this.expirationTime=0,this.alternate=null;}function Bl(e,t,n,r){return new Ol(e,t,n,r)}function Hl(e){return !(!(e=e.prototype)||!e.isReactComponent)}function Al(e,t){var n=e.alternate;return null===n?((n=Bl(e.tag,t,e.key,e.mode)).elementType=e.elementType,n.type=e.type,n.stateNode=e.stateNode,n.alternate=e,e.alternate=n):(n.pendingProps=t,n.effectTag=0,n.nextEffect=null,n.firstEffect=null,n.lastEffect=null),n.childExpirationTime=e.childExpirationTime,n.expirationTime=e.expirationTime,n.child=e.child,n.memoizedProps=e.memoizedProps,n.memoizedState=e.memoizedState,n.updateQueue=e.updateQueue,t=e.dependencies,n.dependencies=null===t?null:{expirationTime:t.expirationTime,firstContext:t.firstContext,responders:t.responders},n.sibling=e.sibling,n.index=e.index,n.ref=e.ref,n}function Ll(e,t,n,r,l,i){var a=2;if(r=e,"function"==typeof e)Hl(e)&&(a=1);else if("string"==typeof e)a=5;else e:switch(e){case m:return $l(n.children,l,i,t);case v:a=8,l|=7;break;case h:a=8,l|=1;break;case g:return (e=Bl(12,n,t,8|l)).elementType=g,e.type=g,e.expirationTime=i,e;case x:return (e=Bl(13,n,t,l)).type=x,e.elementType=x,e.expirationTime=i,e;case E:return (e=Bl(19,n,t,l)).elementType=E,e.expirationTime=i,e;default:if("object"==typeof e&&null!==e)switch(e.$$typeof){case b:a=10;break e;case y:a=9;break e;case T:a=11;break e;case k:a=14;break e;case S:a=16,r=null;break e}throw Error(f(130,null==e?e:typeof e,""))}return (t=Bl(a,n,t,l)).elementType=e,t.type=r,t.expirationTime=i,t}function $l(e,t,n,r){return (e=Bl(7,e,r,t)).expirationTime=n,e}function ql(e,t,n){return (e=Bl(6,e,null,t)).expirationTime=n,e}function Vl(e,t,n){return (t=Bl(4,null!==e.children?e.children:[],e.key,t)).expirationTime=n,t.stateNode={containerInfo:e.containerInfo,pendingChildren:null,implementation:e.implementation},t}function Kl(e,t,n){this.tag=t,this.current=null,this.containerInfo=e,this.pingCache=this.pendingChildren=null,this.finishedExpirationTime=0,this.finishedWork=null,this.timeoutHandle=$,this.pendingContext=this.context=null,this.hydrate=n,this.callbackNode=null,this.callbackPriority=90,this.lastExpiredTime=this.lastPingedTime=this.nextKnownPendingLevel=this.lastSuspendedTime=this.firstSuspendedTime=this.firstPendingTime=0;}function Gl(e,t){var n=e.firstSuspendedTime;return e=e.lastSuspendedTime,0!==n&&n>=t&&e<=t}function Yl(e,t){var n=e.firstSuspendedTime,r=e.lastSuspendedTime;n<t&&(e.firstSuspendedTime=t),(r>t||0===n)&&(e.lastSuspendedTime=t),t<=e.lastPingedTime&&(e.lastPingedTime=0),t<=e.lastExpiredTime&&(e.lastExpiredTime=0);}function Jl(e,t){t>e.firstPendingTime&&(e.firstPendingTime=t);var n=e.firstSuspendedTime;0!==n&&(t>=n?e.firstSuspendedTime=e.lastSuspendedTime=e.nextKnownPendingLevel=0:t>=e.lastSuspendedTime&&(e.lastSuspendedTime=t+1),t>e.nextKnownPendingLevel&&(e.nextKnownPendingLevel=t));}function Xl(e,t){var n=e.lastExpiredTime;(0===n||n>t)&&(e.lastExpiredTime=t);}function Zl(e){var t=e._reactInternalFiber;if(void 0===t){if("function"==typeof e.render)throw Error(f(188));throw Error(f(268,Object.keys(e)))}return null===(e=U(t))?null:e.stateNode}function ei(e,t){null!==(e=e.memoizedState)&&null!==e.dehydrated&&e.retryTime<t&&(e.retryTime=t);}function ti(e,t){ei(e,t),(e=e.alternate)&&ei(e,t);}var ni={createContainer:function(e,t,n){return e=new Kl(e,t,n),t=Bl(3,null,null,2===t?7:1===t?3:0),e.current=t,t.stateNode=e},updateContainer:function(e,t,n,r){var l=t.current,i=cl(),a=Pt.suspense;i=sl(i,l,a);e:if(n){t:{if(P(n=n._reactInternalFiber)!==n||1!==n.tag)throw Error(f(170));var u=n;do{switch(u.tag){case 3:u=u.stateNode.context;break t;case 1:if(xe(u.type)){u=u.stateNode.__reactInternalMemoizedMergedChildContext;break t}}u=u.return;}while(null!==u);throw Error(f(171))}if(1===n.tag){var o=n.type;if(xe(o)){n=Ce(n,o,u);break e}}n=u;}else n=ge;return null===t.context?t.context=n:t.pendingContext=n,(t=vt(i,a)).payload={element:e},null!==(r=void 0===r?null:r)&&(t.callback=r),xt(l,t),dl(l,i),i},batchedEventUpdates:function(e,t){var n=Or;Or|=2;try{return e(t)}finally{(Or=n)===Nr&&Xe();}},batchedUpdates:function(e,t){var n=Or;Or|=1;try{return e(t)}finally{(Or=n)===Nr&&Xe();}},unbatchedUpdates:function(e,t){var n=Or;Or&=-2,Or|=Ur;try{return e(t)}finally{(Or=n)===Nr&&Xe();}},deferredUpdates:function(e){return Ge(97,e)},syncUpdates:function(e,t,n,r){return Ge(99,e.bind(null,t,n,r))},discreteUpdates:function(e,t,n,r){var l=Or;Or|=4;try{return Ge(98,e.bind(null,t,n,r))}finally{(Or=l)===Nr&&Xe();}},flushDiscreteUpdates:function(){(Or&(1|Rr|Ir))===Nr&&(function(){if(null!==al){var e=al;al=null,e.forEach((function(e,t){Xl(t,e),hl(t);})),Xe();}}(),Rl());},flushControlled:function(e){var t=Or;Or|=1;try{Ge(99,e);}finally{(Or=t)===Nr&&Xe();}},flushSync:yl,flushPassiveEffects:Rl,IsThisRendererActing:{current:false},getPublicRootInstance:function(e){return (e=e.current).child?5===e.child.tag?R(e.child.stateNode):e.child.stateNode:null},attemptSynchronousHydration:function(e){switch(e.tag){case 3:var t=e.stateNode;t.hydrate&&function(e,t){Xl(e,t),hl(e),(Or&(Rr|Ir))===Nr&&Xe();}(t,t.firstPendingTime);break;case 13:yl((function(){return dl(e,1073741823)})),t=tt(cl(),150,100),ti(e,t);}},attemptUserBlockingHydration:function(e){if(13===e.tag){var t=tt(cl(),150,100);dl(e,t),ti(e,t);}},attemptContinuousHydration:function(e){if(13===e.tag){cl();var t=et++;dl(e,t),ti(e,t);}},attemptHydrationAtCurrentPriority:function(e){if(13===e.tag){var t=cl();dl(e,t=sl(t,e,null)),ti(e,t);}},findHostInstance:Zl,findHostInstanceWithWarning:function(e){return Zl(e)},findHostInstanceWithNoPortals:function(e){return null===(e=function(e){if(!(e=N(e)))return null;for(var t=e;;){if(5===t.tag||6===t.tag)return t;if(t.child&&4!==t.tag)t.child.return=t,t=t.child;else {if(t===e)break;for(;!t.sibling;){if(!t.return||t.return===e)return null;t=t.return;}t.sibling.return=t.return,t=t.sibling;}}return null}(e))?null:20===e.tag?e.stateNode.instance:e.stateNode},shouldSuspend:function(){return  false},injectIntoDevTools:function(e){var t=e.findFiberByHostInstance;return function(e){if("undefined"==typeof __REACT_DEVTOOLS_GLOBAL_HOOK__)return  false;var t=__REACT_DEVTOOLS_GLOBAL_HOOK__;if(t.isDisabled||!t.supportsFiber)return  true;try{var n=t.inject(e);Wl=function(e){try{t.onCommitFiberRoot(n,e,void 0,64==(64&e.current.effectTag));}catch(e){}},jl=function(e){try{t.onCommitFiberUnmount(n,e);}catch(e){}};}catch(e){}return  true}(l({},e,{overrideHookState:null,overrideProps:null,setSuspenseHandler:null,scheduleUpdate:null,currentDispatcherRef:c.ReactCurrentDispatcher,findHostInstanceByFiber:function(e){return null===(e=U(e))?null:e.stateNode},findFiberByHostInstance:function(e){return t?t(e):null},findHostInstancesForRefresh:null,scheduleRefresh:null,scheduleRoot:null,setRefreshHandler:null,getCurrentFiber:null}))}};i.exports=ni.default||ni;var ri=i.exports;return i.exports=n,ri};var o=r(a.exports);const f=(e,t)=>{const n=Object.keys(e),r=Object.keys(t);if(n.length!==r.length)return  false;for(let r=0;r<n.length;r+=1){const l=n[r];if("render"===l&&!e[l]!=!t[l])return  false;if("children"!==l&&e[l]!==t[l]){if("object"==typeof e[l]&&"object"==typeof t[l]&&f(e[l],t[l]))continue;return  false}if("children"===l&&("string"==typeof e[l]||"string"==typeof t[l]))return e[l]===t[l]}return  true},c={},s=({appendChild:e,appendChildToContainer:t,commitTextUpdate:n,commitUpdate:r,createInstance:l,createTextInstance:i,insertBefore:a,removeChild:u,removeChildFromContainer:s,resetAfterCommit:d})=>o({appendChild:e,appendChildToContainer:t,appendInitialChild:e,createInstance:l,createTextInstance:i,insertBefore:a,commitUpdate:r,commitTextUpdate:n,removeChild:u,removeChildFromContainer:s,resetAfterCommit:d,shouldSetTextContent:()=>false,finalizeInitialChildren:()=>false,getPublicInstance:e=>e,getRootHostContext:()=>c,getChildHostContext:()=>c,prepareForCommit(){},clearContainer(){},resetTextContent(){},prepareUpdate:(e,t,n,r)=>!f(n,r)});
 
-const React$8 = await importShared('react');
+const React$9 = await importShared('react');
 
-const [major, minor] = React$8.version.split('.').map((v) => parseInt(v, 10));
+const [major, minor] = React$9.version.split('.').map((v) => parseInt(v, 10));
 let renderer$1;
 if (major >= 20 || (major === 19 && minor >= 2)) {
     // Use the reconciler built for 19.2, assuming it's compatible with later versions.
@@ -268811,7 +269166,7 @@ else {
 }
 var renderer$1$1 = renderer$1;
 
-const {useRef: useRef$2,useState: useState$b,useEffect: useEffect$9,useCallback: useCallback$2,forwardRef} = await importShared('react');
+const {useRef: useRef$2,useState: useState$c,useEffect: useEffect$a,useCallback: useCallback$2,forwardRef} = await importShared('react');
 const omitNils = (object) => Object.fromEntries(Object.entries(object).filter((_ref) => {
   let [, value] = _ref;
   return value !== void 0;
@@ -269058,13 +269413,13 @@ const usePDF = function(_temp) {
     document
   } = _temp === void 0 ? {} : _temp;
   const pdfInstance = useRef$2(null);
-  const [state, setState] = useState$b({
+  const [state, setState] = useState$c({
     url: null,
     blob: null,
     error: null,
     loading: !!document
   });
-  useEffect$9(() => {
+  useEffect$a(() => {
     const renderQueue = queue$2({
       autostart: true,
       concurrency: 1
@@ -269104,7 +269459,7 @@ const usePDF = function(_temp) {
       pdfInstance.current.removeListener("change", queueDocumentRender);
     };
   }, []);
-  useEffect$9(() => {
+  useEffect$a(() => {
     return () => {
       if (state.url) {
         URL.revokeObjectURL(state.url);
@@ -269127,7 +269482,7 @@ const PDFViewer = (_ref) => {
     ...props
   } = _ref;
   const [instance, updateInstance] = usePDF();
-  useEffect$9(() => updateInstance(children), [children]);
+  useEffect$a(() => updateInstance(children), [children]);
   const src = instance.url ? `${instance.url}#toolbar=${showToolbar ? 1 : 0}` : null;
   return /* @__PURE__ */ jsxRuntimeExports.jsx("iframe", {
     src,
@@ -269261,17 +269616,17 @@ const JobCardDocument = ({ data }) => {
   ] }) });
 };
 
-const React$7 = await importShared('react');
-const {useEffect: useEffect$8,useState: useState$a} = React$7;
+const React$8 = await importShared('react');
+const {useEffect: useEffect$9,useState: useState$b} = React$8;
 const A = (x) => Array.isArray(x) ? x : [];
 function PrintJobCard({ event, section, elements }) {
-  const [openModal, setOpenModal] = useState$a(false);
-  const [formData, setFormData] = useState$a(null);
-  const [loading, setLoading] = useState$a(false);
-  const [downloading, setDownloading] = useState$a(false);
+  const [openModal, setOpenModal] = useState$b(false);
+  const [formData, setFormData] = useState$b(null);
+  const [loading, setLoading] = useState$b(false);
+  const [downloading, setDownloading] = useState$b(false);
   const [presentToast] = useIonToast();
   const isNative = () => typeof Capacitor?.isNativePlatform === "function" ? Capacitor.isNativePlatform() : false;
-  useEffect$8(() => {
+  useEffect$9(() => {
     if (!openModal || !event || !elements || !section?.dataElements) return;
     const prepareData = async () => {
       setLoading(true);
@@ -269423,6 +269778,194 @@ function PrintJobCard({ event, section, elements }) {
   ] });
 }
 
+const React$7 = await importShared('react');
+const {useEffect: useEffect$8,useState: useState$a} = React$7;
+function ActivateMaintenance({
+  event,
+  getEventDetails
+}) {
+  const [openModal, setOpenModal] = useState$a(false);
+  const [saving, setSaving] = useState$a(false);
+  const [hasScheduledMaintenance, setHasScheduledMaintenance] = useState$a(false);
+  const [maintenanceInProgress, setMaintenanceInProgress] = useState$a("");
+  const buttonPositiveName = "Save";
+  const handleSubmit = async () => {
+    if (!maintenanceInProgress) {
+      showToast(
+        "Please confirm whether the maintenance is currently in progress.",
+        "warning"
+      );
+      return;
+    }
+    if (!event) {
+      showToast("Event data missing.", "danger");
+      return;
+    }
+    setSaving(true);
+    try {
+      const teiRes = await dataStore.get(`tracker/trackedEntities/${event.trackedEntity}?program=${event.program}&fields=trackedEntityType,orgUnit`);
+      if (teiRes?.data) {
+        const { trackedEntityType, orgUnit } = teiRes.data;
+        const payload = {
+          trackedEntities: [{
+            trackedEntity: event?.trackedEntity,
+            trackedEntityType,
+            orgUnit,
+            attributes: [{
+              attribute: "rXIdO0bLQvD",
+              value: maintenanceInProgress === "YES" ? "UNDER_REPAIR" : "SCHEDULED_FOR_MAINTENANCE"
+            }]
+          }]
+        };
+        const result = await dataStore.post(
+          "tracker?async=false&importStrategy=UPDATE",
+          payload
+        );
+        if (result?.status === 200) {
+          showToast("Maintenance status activated successfully.", "success");
+          setOpenModal(false);
+          setMaintenanceInProgress("");
+          getEventDetails(
+            event?.event,
+            event?.programStage
+          );
+        }
+      }
+    } catch (err) {
+      showToast(
+        err?.message || "An error occurred while saving.",
+        "danger"
+      );
+    } finally {
+      setSaving(false);
+    }
+  };
+  const checkScheduledMaintenance = async () => {
+    try {
+      const isScheduled = event?.dataValues?.find(
+        (dv) => dv?.dataElement === "vXT4KkXeRus"
+      )?.value;
+      if (!isScheduled) {
+        setHasScheduledMaintenance(false);
+        return;
+      }
+      const teiRes = await dataStore.get(
+        `tracker/trackedEntities/${event.trackedEntity}?program=${event.program}&fields=trackedEntityType,orgUnit,attributes[*]`
+      );
+      if (teiRes?.data) {
+        const {
+          attributes: existingAttributes = []
+        } = teiRes.data;
+        const equipmentState = existingAttributes.find(
+          (attribute) => attribute.attribute === "rXIdO0bLQvD"
+        );
+        setHasScheduledMaintenance(
+          equipmentState?.value === "SCHEDULED_FOR_MAINTENANCE"
+        );
+      } else {
+        setHasScheduledMaintenance(false);
+      }
+    } catch (err) {
+      setHasScheduledMaintenance(false);
+    }
+  };
+  useEffect$8(() => {
+    checkScheduledMaintenance();
+  }, [event]);
+  const handleOpenModal = () => {
+    setMaintenanceInProgress("");
+    setOpenModal(true);
+  };
+  const handleCloseModal = () => {
+    if (saving) return;
+    setMaintenanceInProgress("");
+    setOpenModal(false);
+  };
+  if (!hasScheduledMaintenance) {
+    return null;
+  }
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    "div",
+    {
+      className: "form-section-card ion-padding",
+      style: { marginBottom: 20 },
+      children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(IonButton, { onClick: handleOpenModal, children: "Activate Maintenance" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          CustomModal,
+          {
+            title: "Activate Maintenance",
+            isOpen: openModal,
+            onClose: handleCloseModal,
+            height: "60%",
+            width: "50%",
+            onSave: handleSubmit,
+            positiveButtonText: saving ? /* @__PURE__ */ jsxRuntimeExports.jsxs(
+              "div",
+              {
+                style: {
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "6px"
+                },
+                children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(IonSpinner, { name: "crescent" }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: "Saving..." })
+                ]
+              }
+            ) : buttonPositiveName,
+            children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+              IonContent,
+              {
+                className: "ion-padding",
+                style: {
+                  position: "relative",
+                  minHeight: 300
+                },
+                children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs(IonText, { children: [
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { children: "Confirm Maintenance Status" }),
+                    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Is the maintenance currently in progress?" })
+                  ] }),
+                  /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                    IonRadioGroup,
+                    {
+                      value: maintenanceInProgress,
+                      onIonChange: (e) => setMaintenanceInProgress(e.detail.value),
+                      children: [
+                        /* @__PURE__ */ jsxRuntimeExports.jsxs(IonItem, { lines: "full", children: [
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(
+                            IonRadio,
+                            {
+                              slot: "start",
+                              value: "YES"
+                            }
+                          ),
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(IonLabel, { children: "Yes" })
+                        ] }),
+                        /* @__PURE__ */ jsxRuntimeExports.jsxs(IonItem, { lines: "full", children: [
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(
+                            IonRadio,
+                            {
+                              slot: "start",
+                              value: "NO"
+                            }
+                          ),
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(IonLabel, { children: "No" })
+                        ] })
+                      ]
+                    }
+                  )
+                ] })
+              }
+            )
+          }
+        )
+      ]
+    }
+  );
+}
+
 const {useCallback: useCallback$1,useEffect: useEffect$7,useState: useState$9,useMemo: useMemo$6} = await importShared('react');
 function TeiEvents() {
   const { program, tei, stage, evnt } = useParams();
@@ -269510,13 +270053,14 @@ function TeiEvents() {
     )
   );
   const userCanConfirmMaintenance = (sect) => {
+    console.log({ sect });
     const userRoles = user?.userRoles || [];
     const orgUnits = user?.organisationUnits || [];
     const buttons = maintenanceButtons || [];
     const targetOrgId = event?.dataValues?.find(
-      (dv) => dv?.dataElement === "mxqD92TfUg8"
+      (dv) => dv?.dataElement === "mxqD92TfUg8" || dv?.dataElement === "bGiXZlgMgQU"
     )?.value;
-    console.log({ orgUnits, event, targetOrgId });
+    console.log({ orgUnits, dv: event?.dataValues, event, targetOrgId });
     const hasRoleAccess = userRoles.some(
       (role) => buttons.some(
         (button) => button?.sectionId === sect && (button?.rolesAllowed || []).some(
@@ -269524,7 +270068,7 @@ function TeiEvents() {
         )
       )
     );
-    const belongsToOrg = orgUnits.some((org) => org?.id === targetOrgId);
+    const belongsToOrg = orgUnits.some((org) => org?.id === targetOrgId || org?.name === targetOrgId);
     const authorise = hasRoleAccess && belongsToOrg;
     return { authorise };
   };
@@ -269594,6 +270138,7 @@ function TeiEvents() {
           (prg) => prg?.id === progEvent?.data?.program
         );
         setProgramData(result);
+        console.log({ data: progEventStage?.data });
         setPg(progEventStage?.data);
         setCrmbs({
           label: progEventStage?.data?.name,
@@ -269780,7 +270325,8 @@ function TeiEvents() {
   };
   const buttonGaurd = (sectionId, Wrkflow) => {
     const btn = maintenanceButtons?.find((b) => b?.sectionId === sectionId);
-    if (userHasAllowedRole(user, btn)) {
+    const isAllowed = userHasAllowedRole(user, btn);
+    if (isAllowed) {
       const btns = Wrkflow?.buttons?.filter((e) => e?.section === sectionId);
       const bool = [];
       btns?.forEach((b) => {
@@ -269892,6 +270438,13 @@ function TeiEvents() {
           ]
         }
       ),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+        ActivateMaintenance,
+        {
+          event,
+          getEventDetails
+        }
+      ) }),
       visibleSections.map((section, sectionIndex) => {
         const wf = wfForSections;
         const isFirst = sectionIndex === 0;
@@ -270026,8 +270579,7 @@ function TeiEvents() {
                     getVal
                   }
                 ),
-                getValForButtonGuard() && getVal("AnJ695Tt41W") && // section?.id === "fdK9OHcaIcV" &&
-                userCanConfirmMaintenance(section?.id)?.authorise && /* @__PURE__ */ jsxRuntimeExports.jsx(
+                getValForButtonGuard() && getVal("AnJ695Tt41W") && section?.id === "fdK9OHcaIcV" && userCanConfirmMaintenance(section?.id)?.authorise && /* @__PURE__ */ jsxRuntimeExports.jsx(
                   ConfirmMaintenance,
                   {
                     event,
@@ -270041,17 +270593,17 @@ function TeiEvents() {
                   PrintJobCard,
                   {
                     event,
-                    elements: wf?.dataElements,
+                    elements: section?.dataElements,
                     section,
                     maintenanceCfg,
                     getEventDetails,
                     getVal
                   }
-                ) : buttonGaurd(section?.id, wf) && /* @__PURE__ */ jsxRuntimeExports.jsx(
+                ) : /* @__PURE__ */ jsxRuntimeExports.jsx(
                   JobCardGenerate,
                   {
                     event,
-                    elements: wf?.dataElements,
+                    elements: section?.dataElements?.map((d) => d?.id),
                     section,
                     maintenanceCfg,
                     getEventDetails,

@@ -1,4 +1,4 @@
-import { bI as readTask, bJ as findClosestIonContent, bK as componentOnReady, bL as writeTask, bM as scrollToTop } from './breadCrumb.js';
+import { bJ as readTask, bK as findClosestIonContent, bL as componentOnReady, bM as writeTask, bN as scrollToTop } from './breadCrumb.js';
 
 /*!
  * (C) Ionic http://ionicframework.com - MIT License

@@ -1,4 +1,4 @@
-import { bV as createAnimation, bW as getIonPageElement } from './breadCrumb.js';
+import { bW as createAnimation, bX as getIonPageElement } from './breadCrumb.js';
 
 /*!
  * (C) Ionic http://ionicframework.com - MIT License

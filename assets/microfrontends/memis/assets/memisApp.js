@@ -373,7 +373,7 @@ function MenuProvider({ children }) {
 }
 
 const React$5 = await importShared('react');
-const {useCallback: useCallback$5,useEffect: useEffect$4,useMemo: useMemo$5,useRef,useState: useState$5} = React$5;
+const {useCallback: useCallback$5,useEffect: useEffect$4,useMemo: useMemo$5,useRef: useRef$1,useState: useState$5} = React$5;
 function readActiveProgramIdFromCookie() {
   try {
     const rawPair = document.cookie.split(";").find((c) => c.trim().startsWith("memis_cookie="));
@@ -390,7 +390,7 @@ function ProgramStageProvider({ children }) {
   const [programStages, setProgramStages] = useState$5([]);
   const [loading, setLoading] = useState$5(false);
   const [error, setError] = useState$5(null);
-  const reqSeq = useRef(0);
+  const reqSeq = useRef$1(0);
   const fetchProgramStages = useCallback$5(async (id) => {
     if (!id) {
       setProgramStages([]);
@@ -734,293 +734,492 @@ const DashboardProvider = ({ children }) => {
 };
 
 const React$2 = await importShared('react');
-const {useState: useState$1,useMemo: useMemo$1,useCallback: useCallback$1} = React$2;
-let _inFlightProgramId$1 = null;
+const {useState: useState$1,useMemo: useMemo$1,useCallback: useCallback$1,useRef} = React$2;
+const _inFlightRequests = /* @__PURE__ */ new Set();
 const TrackedEntitiesProvider = ({ children }) => {
   const [isLoading, setIsLoading] = useState$1(false);
   const [error, setError] = useState$1(null);
   const [equipmentList, setEquipmentList] = useState$1([]);
-  const location = useLocation();
-  const queryParams = new URLSearchParams(location.search);
+  const [columns, setColumns] = useState$1([]);
   const [pagination, setPagination] = useState$1({
     page: 1,
     pageSize: 50,
     totalPages: 1
   });
-  const [columns, setColumns] = useState$1([]);
+  const requestIdRef = useRef(0);
+  const location = useLocation();
+  const queryParams = useMemo$1(() => {
+    return new URLSearchParams(location?.search || "");
+  }, [location?.search]);
+  const urlFilters = useMemo$1(() => {
+    const filters = queryParams.get("filters");
+    if (!filters) {
+      return null;
+    }
+    try {
+      return JSON.parse(filters);
+    } catch (error2) {
+      console.warn(
+        "[TrackedEntities] Unable to parse filters query parameter:",
+        error2
+      );
+      return null;
+    }
+  }, [queryParams]);
+  const statusQuery = useMemo$1(() => {
+    const value2 = queryParams.get("status");
+    if (!value2 || value2 === "null" || value2 === "undefined") {
+      return null;
+    }
+    return value2;
+  }, [queryParams]);
+  const statusQueryKey = useMemo$1(() => {
+    const value2 = queryParams.get("statusKey");
+    if (!value2 || value2 === "null" || value2 === "undefined") {
+      return null;
+    }
+    return value2;
+  }, [queryParams]);
+  const pagingQueryKey = useMemo$1(() => {
+    const value2 = queryParams.get("paging");
+    if (!value2 || value2 === "null" || value2 === "undefined") {
+      return null;
+    }
+    return value2;
+  }, [queryParams]);
   const getEquipmentList = useCallback$1(
-    async ({ programId, options = {}, page = 1, pageSize = 50 }) => {
-      if (!programId) return [];
-      if (_inFlightProgramId$1 === programId) {
+    async ({
+      programId,
+      options = {},
+      page = 1,
+      pageSize = 50
+    }) => {
+      if (!programId) {
+        console.warn(
+          "[TrackedEntities] getEquipmentList called without programId"
+        );
         return [];
       }
-      _inFlightProgramId$1 = programId;
-      setIsLoading(true);
+      const requestId = ++requestIdRef.current;
+      setEquipmentList([]);
       setError(null);
-      try {
-        const params = new URLSearchParams();
-        params.append("program", programId);
-        const filters = queryParams?.get("filters");
-        const statusQuery = queryParams?.get("status");
-        let parsed = null;
-        parsed = filters ? JSON.parse(filters) : null;
-        if (parsed) {
-          const { startDate, endDate, department } = parsed;
-          if (department) {
-            options.orgUnit = department;
-          }
-          if (statusQuery && (statusQuery !== null || statusQuery !== "null")) {
-            params.append("filter", `KFZ35H4ZHrk:like:${statusQuery}`);
-          }
-          if (startDate) params.append("updatedAfter", startDate);
-          if (endDate) params.append("updatedBefore", endDate);
+      setIsLoading(true);
+      const filters = urlFilters;
+      const status = statusQuery;
+      const statusKey = statusQueryKey;
+      const urlPaging = pagingQueryKey;
+      const requestOptions = {
+        ...options
+      };
+      if (filters) {
+        const {
+          startDate,
+          endDate,
+          department
+        } = filters;
+        if (department) {
+          requestOptions.orgUnit = department;
         }
-        if (options?.startDate)
-          params.append("updatedAfter", options?.startDate);
-        if (options?.endDate) params.append("updatedBefore", options?.endDate);
-        const fields = [
-          "trackedEntity",
-          "orgUnit",
-          "attributes[attribute,value]",
-          "enrollments[events[programStage,dataValues[dataElement,value]]]"
-        ];
-        if (options.filterType && options?.filterType?.trim() !== "" && options?.filterValue) {
-          params.append(
-            "filter",
-            `${options?.filterType}:like:${options?.filterValue}`
-          );
+        if (startDate) {
+          requestOptions.startDate = startDate;
         }
-        const dStore = await LocalForageServiceInstance.getItem(
-          "dataStore",
-          "dataStore"
+        if (endDate) {
+          requestOptions.endDate = endDate;
+        }
+      }
+      const params = new URLSearchParams();
+      params.append("program", programId);
+      if (status && statusKey) {
+        params.append(
+          "filter",
+          `${statusKey}:like:${status}`
         );
-        const user = await LocalForageServiceInstance.getItem("userRes", "user");
-        const roles = user?.userRoles.map((role) => role?.id);
-        const programAttributesDisplay = dStore?.programAttributesDisplay.configuration?.find(
-          (conf) => conf?.programId === programId
+      }
+      if (requestOptions?.startDate) {
+        params.append(
+          "updatedAfter",
+          requestOptions.startDate
         );
-        const defaultFilters = programAttributesDisplay?.defaultFilters?.filter(
-          (filter) => filter?.roles?.some(
-            (dfr) => roles?.some((role) => role === dfr?.id)
+      }
+      if (requestOptions?.endDate) {
+        params.append(
+          "updatedBefore",
+          requestOptions.endDate
+        );
+      }
+      if (requestOptions?.filterType && requestOptions.filterType.trim() !== "" && requestOptions?.filterValue !== void 0 && requestOptions?.filterValue !== null && String(requestOptions.filterValue).trim() !== "") {
+        params.append(
+          "filter",
+          `${requestOptions.filterType}:like:${requestOptions.filterValue}`
+        );
+      }
+      const dStore = await LocalForageServiceInstance.getItem(
+        "dataStore",
+        "dataStore"
+      );
+      if (requestId !== requestIdRef.current) {
+        return [];
+      }
+      const loggedInUser = await LocalForageServiceInstance.getItem(
+        "userRes",
+        "user"
+      );
+      if (requestId !== requestIdRef.current) {
+        return [];
+      }
+      const roles = loggedInUser?.userRoles?.map(
+        (role) => role?.id
+      ) || [];
+      const programAttributesDisplay = dStore?.programAttributesDisplay?.configuration?.find(
+        (conf) => conf?.programId === programId
+      );
+      const defaultFilters = programAttributesDisplay?.defaultFilters?.filter(
+        (filter) => filter?.roles?.some(
+          (dfr) => roles?.some(
+            (role) => role === dfr?.id
           )
-        );
-        if (defaultFilters?.length) {
-          for (let index = 0; index < defaultFilters?.length; index++) {
-            const element = defaultFilters[index];
-            if (!options?.filterType || options?.filterType !== element?.element) {
+        )
+      ) || [];
+      if (defaultFilters.length) {
+        defaultFilters.forEach((element) => {
+          if (!requestOptions?.filterType || requestOptions.filterType !== element?.element) {
+            if (element?.attribute && element?.value !== void 0 && element?.value !== null) {
               params.append(
                 "filter",
-                `${element?.attribute}:like:${element?.value}`
+                `${element.attribute}:like:${element.value}`
               );
             }
           }
-        }
-        if (options.orgUnit) {
-          params.append("orgUnits", options.orgUnit);
-          params.append("orgUnitMode", "DESCENDANTS");
-        }
-        params.append("fields", fields.join(","));
-        params.append("totalPages", "true");
-        params.append("pageSize", pageSize);
-        params.append("page", page);
-        const serial = options?.searchWithSerialNumber;
-        if (typeof serial === "string" && serial.trim()) {
-          const key = options?.searchKey;
-          if (!key) {
-            console.warn("Missing searchKey in options");
-            return;
-          }
-          const value2 = serial.trim();
-          params.append("filter", `${key}:ilike:${value2}`);
-        }
-        const loggedInUser = await LocalForageServiceInstance.getItem(
-          "userRes",
-          "user"
+        });
+      }
+      if (requestOptions?.orgUnit) {
+        params.append(
+          "orgUnits",
+          requestOptions.orgUnit
         );
-        const useAllocated = loggedInUser.userRoles?.some(
+        params.append(
+          "orgUnitMode",
+          "DESCENDANTS"
+        );
+      }
+      const fields = [
+        "trackedEntity",
+        "orgUnit",
+        "attributes[attribute,value]",
+        "enrollments[events[programStage,dataValues[dataElement,value]]]"
+      ];
+      params.append(
+        "fields",
+        fields.join(",")
+      );
+      const serial = requestOptions?.searchWithSerialNumber;
+      if (typeof serial === "string" && serial.trim()) {
+        const key = requestOptions?.searchKey;
+        if (!key) {
+          console.warn(
+            "[TrackedEntities] Missing searchKey in options"
+          );
+        } else {
+          params.append(
+            "filter",
+            `${key}:ilike:${serial.trim()}`
+          );
+        }
+      }
+      if (urlPaging === "false") {
+        params.append(
+          "paging",
+          "false"
+        );
+      } else {
+        params.append(
+          "totalPages",
+          "true"
+        );
+        params.append(
+          "pageSize",
+          pageSize
+        );
+        params.append(
+          "page",
+          page
+        );
+      }
+      const requestUrl = `tracker/trackedEntities?${params.toString()}`;
+      const requestSignature = requestUrl;
+      if (_inFlightRequests.has(
+        requestSignature
+      )) {
+        return [];
+      }
+      _inFlightRequests.add(
+        requestSignature
+      );
+      try {
+        const useAllocated = loggedInUser?.userRoles?.some(
           (role) => role?.id === "Ec6TZ5N1QeF"
         );
         let response = null;
         if (useAllocated) {
           const newParams = new URLSearchParams({
             program: programId,
-            paging: false,
+            paging: "false",
             fields: "trackedEntity,orgUnit,attributes,enrollments[events,program,orgUnit]"
           });
-          const user2 = await LocalForageServiceInstance.getItem("userRes", "user");
-          if (parsed) {
-            const { startDate, endDate, department } = parsed;
-            if (department) {
-              options.orgUnit = department;
-            }
-            if (statusQuery && (statusQuery !== null || statusQuery !== "null")) {
-              newParams.append("filter", `KFZ35H4ZHrk:like:${statusQuery}`);
-            }
-            if (startDate) newParams.append("updatedAfter", startDate);
-            if (endDate) newParams.append("updatedBefore", endDate);
-            if (options.filterType && options?.filterType?.trim() !== "" && options?.filterValue) {
-              newParams.append(
-                "filter",
-                `${options?.filterType}:like:${options?.filterValue}`
-              );
-            }
-            if (defaultFilters?.length > 0) {
-              response = await renderListByUserRole({
-                user: user2,
-                programId,
-                orgUnit: department,
-                params: newParams
-              });
-            } else {
-              response = await dataStore.get(
-                `tracker/trackedEntities?${params.toString()}`
-              );
-            }
+          if (status && statusKey) {
+            newParams.append(
+              "filter",
+              `${statusKey}:like:${status}`
+            );
+          }
+          if (requestOptions?.startDate) {
+            newParams.append(
+              "updatedAfter",
+              requestOptions.startDate
+            );
+          }
+          if (requestOptions?.endDate) {
+            newParams.append(
+              "updatedBefore",
+              requestOptions.endDate
+            );
+          }
+          if (requestOptions?.filterType && requestOptions.filterType.trim() !== "" && requestOptions?.filterValue !== void 0 && requestOptions?.filterValue !== null && String(
+            requestOptions.filterValue
+          ).trim() !== "") {
+            newParams.append(
+              "filter",
+              `${requestOptions.filterType}:like:${requestOptions.filterValue}`
+            );
+          }
+          if (requestOptions?.orgUnit) {
+            newParams.append(
+              "orgUnits",
+              requestOptions.orgUnit
+            );
+            newParams.append(
+              "orgUnitMode",
+              "DESCENDANTS"
+            );
+          }
+          if (defaultFilters.length > 0) {
+            response = await renderListByUserRole({
+              user: loggedInUser,
+              programId,
+              orgUnit: requestOptions?.orgUnit,
+              params: newParams
+            });
           } else {
-            if (defaultFilters?.length > 0) {
-              response = await renderListByUserRole({
-                user: user2,
-                programId,
-                orgUnit: options?.orgUnit,
-                params: newParams
-              });
-            } else {
-              response = await dataStore.get(
-                `tracker/trackedEntities?${params.toString()}`
-              );
-            }
+            response = await dataStore.get(
+              `tracker/trackedEntities?${newParams.toString()}`
+            );
           }
         } else {
           response = await dataStore.get(
-            `tracker/trackedEntities?${params.toString()}`
+            requestUrl
           );
         }
+        if (requestId !== requestIdRef.current) {
+          return [];
+        }
         const trackedEntities = response?.data?.trackedEntities || [];
-        setPagination((prev) => ({ ...prev, ...response?.data?.pager }));
+        console.log({
+          response,
+          trackedEntities
+        });
+        if (requestId === requestIdRef.current && response?.data?.pager) {
+          setPagination((prev) => ({
+            ...prev,
+            ...response.data.pager
+          }));
+        }
         const optionSetMap = {};
         const columnsMeta = await dataStore.get(
           `programs/${programId}?fields=programTrackedEntityAttributes[trackedEntityAttribute[id,displayName,formName,optionSetValue,optionSet[options[code,name]]]]`
         );
+        if (requestId !== requestIdRef.current) {
+          return [];
+        }
         const programAttributes = columnsMeta?.data?.programTrackedEntityAttributes || [];
-        programAttributes.forEach((attr) => {
-          const a = attr.trackedEntityAttribute;
-          if (a?.optionSetValue && a?.optionSet?.options) {
-            optionSetMap[a.id] = {};
-            a.optionSet.options.forEach((opt) => {
-              optionSetMap[a.id][opt.code] = opt.name;
-            });
+        programAttributes.forEach(
+          (attr) => {
+            const attribute = attr?.trackedEntityAttribute;
+            if (attribute?.optionSetValue && attribute?.optionSet?.options) {
+              optionSetMap[attribute.id] = {};
+              attribute.optionSet.options.forEach(
+                (option) => {
+                  optionSetMap[attribute.id][option.code] = option.name;
+                }
+              );
+            }
           }
-        });
+        );
         const programAttributesResult = await LocalForageServiceInstance.getItem(
           "dataStore",
           "dataStore"
         );
+        if (requestId !== requestIdRef.current) {
+          return [];
+        }
         const navLayout = programAttributesResult;
         const attributesResult = programAttributesResult?.programAttributesDisplay?.configuration;
-        const attributes = attributesResult?.find((att) => att?.programId === programId)?.attributes || [];
+        const attributes = attributesResult?.find(
+          (att) => att?.programId === programId
+        )?.attributes || [];
         const configArray = navLayout?.navigationLayout?.configuration || [];
-        const currentConfig = configArray.find((item) => item.id === programId);
+        const currentConfig = configArray.find(
+          (item) => item.id === programId
+        );
         const excludeStageId = currentConfig?.excludeByStage;
-        const filteredTEIs = trackedEntities.filter((tei) => {
-          if (!excludeStageId) return true;
-          const enrollments = tei.enrollments || [];
-          return !enrollments.some(
-            (enrollment) => (enrollment.events || []).some(
-              (event) => event.programStage === excludeStageId
-            )
-          );
-        });
-        const transformed = filteredTEIs.map((tei) => {
-          const obj = {
-            trackedentity: tei.trackedEntity,
-            orgUnit: tei.orgUnit
-          };
-          tei.attributes?.forEach((attr) => {
-            const key = attr.attribute;
-            if (!attributes.includes(key)) return;
-            let value2 = attr.value;
-            if (optionSetMap[key]) {
-              value2 = optionSetMap[key][value2] ?? value2;
+        const filteredTEIs = trackedEntities.filter(
+          (tei) => {
+            if (!excludeStageId) {
+              return true;
             }
-            obj[key] = value2 === "" || value2 == null ? null : value2;
-          });
-          return obj;
-        });
-        setEquipmentList(transformed);
+            if (!currentConfig?.isStage) {
+              return true;
+            }
+            const enrollments = tei.enrollments || [];
+            return !enrollments.some(
+              (enrollment) => (enrollment.events || []).some(
+                (event) => event.programStage === excludeStageId
+              )
+            );
+          }
+        );
+        const transformed = filteredTEIs.map(
+          (tei) => {
+            const obj = {
+              trackedentity: tei.trackedEntity,
+              orgUnit: tei.orgUnit
+            };
+            tei.attributes?.forEach(
+              (attr) => {
+                const key = attr.attribute;
+                if (!attributes.includes(
+                  key
+                )) {
+                  return;
+                }
+                let value2 = attr.value;
+                if (optionSetMap[key]) {
+                  value2 = optionSetMap[key][value2] ?? value2;
+                }
+                obj[key] = value2 === "" || value2 == null ? null : value2;
+              }
+            );
+            return obj;
+          }
+        );
         const customColumns = currentConfig?.customColumns || [];
         if (customColumns.length > 0) {
-          filteredTEIs.forEach((tei, index) => {
-            customColumns.forEach((customCol) => {
-              const attr = tei.attributes?.find(
-                (a) => a.attribute === customCol.key
-              );
-              if (attr !== void 0) {
-                transformed[index][customCol.key] = attr.value === "" || attr.value == null ? null : attr.value;
-                return;
-              }
-              let dataValue = null;
-              const enrollments = tei.enrollments || [];
-              outer: for (const enrollment of enrollments) {
-                for (const event of enrollment.events || []) {
-                  if (customCol.programStage && event.programStage !== customCol.programStage)
-                    continue;
-                  const dv = event.dataValues?.find(
-                    (d) => d.dataElement === customCol.key
+          filteredTEIs.forEach(
+            (tei, index) => {
+              customColumns.forEach(
+                (customCol) => {
+                  const attr = tei.attributes?.find(
+                    (a) => a.attribute === customCol.key
                   );
-                  if (dv !== void 0) {
-                    dataValue = dv.value === "" || dv.value == null ? null : dv.value;
-                    break outer;
+                  if (attr !== void 0) {
+                    transformed[index][customCol.key] = attr.value === "" || attr.value == null ? null : attr.value;
+                    return;
                   }
+                  let dataValue = null;
+                  const enrollments = tei.enrollments || [];
+                  outer:
+                    for (const enrollment of enrollments) {
+                      for (const event of enrollment.events || []) {
+                        if (customCol.programStage && event.programStage !== customCol.programStage) {
+                          continue;
+                        }
+                        const dv = event.dataValues?.find(
+                          (d) => d.dataElement === customCol.key
+                        );
+                        if (dv !== void 0) {
+                          dataValue = dv.value === "" || dv.value == null ? null : dv.value;
+                          break outer;
+                        }
+                      }
+                    }
+                  transformed[index][customCol.key] = dataValue;
                 }
-              }
-              transformed[index][customCol.key] = dataValue;
-            });
-          });
-        }
-        const dynamicColumns = attributes.map((id) => {
-          const meta = programAttributes.find(
-            (a) => a.trackedEntityAttribute.id === id
-          )?.trackedEntityAttribute;
-          return {
-            key: id,
-            label: meta?.formName || meta?.displayName || id,
-            order: 0,
-            valueType: meta?.valueType || "TEXT"
-          };
-        });
-        customColumns.forEach((customCol) => {
-          const existingIdx = dynamicColumns.findIndex(
-            (c) => c.key === customCol.key
+              );
+            }
           );
-          const targetOrder = customCol.position === "start" ? -100 : 9999;
-          if (existingIdx === -1) {
-            dynamicColumns.push({
-              key: customCol.key,
-              label: customCol.label,
-              order: targetOrder,
-              valueType: "TEXT"
-            });
-          } else {
-            dynamicColumns[existingIdx].order = targetOrder;
-            if (customCol.label) {
-              dynamicColumns[existingIdx].label = customCol.label;
+        }
+        const dynamicColumns = attributes.map(
+          (id) => {
+            const meta = programAttributes.find(
+              (a) => a?.trackedEntityAttribute?.id === id
+            )?.trackedEntityAttribute;
+            return {
+              key: id,
+              label: meta?.formName || meta?.displayName || id,
+              order: 0,
+              valueType: meta?.valueType || "TEXT"
+            };
+          }
+        );
+        customColumns.forEach(
+          (customCol) => {
+            const existingIdx = dynamicColumns.findIndex(
+              (column) => column.key === customCol.key
+            );
+            const targetOrder = customCol.position === "start" ? -100 : 9999;
+            if (existingIdx === -1) {
+              dynamicColumns.push({
+                key: customCol.key,
+                label: customCol.label,
+                order: targetOrder,
+                valueType: "TEXT"
+              });
+            } else {
+              dynamicColumns[existingIdx].order = targetOrder;
+              if (customCol.label) {
+                dynamicColumns[existingIdx].label = customCol.label;
+              }
             }
           }
-        });
-        dynamicColumns.sort((a, b) => a.order - b.order);
-        setColumns(dynamicColumns);
+        );
+        dynamicColumns.sort(
+          (a, b) => a.order - b.order
+        );
+        if (requestId !== requestIdRef.current) {
+          return [];
+        }
+        setColumns(
+          dynamicColumns
+        );
+        setEquipmentList(
+          transformed
+        );
         return transformed;
       } catch (e) {
-        console.log("[TrackedEntities] fetch error:", e);
-        setError(e);
-        setEquipmentList([]);
+        console.log(
+          "[TrackedEntities] fetch error:",
+          e
+        );
+        if (requestId === requestIdRef.current) {
+          setError(e);
+          setEquipmentList([]);
+        }
         return [];
       } finally {
-        setIsLoading(false);
-        _inFlightProgramId$1 = null;
+        _inFlightRequests.delete(
+          requestSignature
+        );
+        if (requestId === requestIdRef.current) {
+          setIsLoading(false);
+        }
       }
     },
-    []
+    [
+      location?.search,
+      urlFilters,
+      statusQuery,
+      statusQueryKey,
+      pagingQueryKey
+    ]
   );
   const value = useMemo$1(
     () => ({
@@ -1038,11 +1237,16 @@ const TrackedEntitiesProvider = ({ children }) => {
       isLoading,
       error,
       getEquipmentList,
-      pagination,
-      setPagination
+      pagination
     ]
   );
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(MEMISContext.TrackedEntitiesContext.Provider, { value, children });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(
+    MEMISContext.TrackedEntitiesContext.Provider,
+    {
+      value,
+      children
+    }
+  );
 };
 
 const React$1 = await importShared('react');

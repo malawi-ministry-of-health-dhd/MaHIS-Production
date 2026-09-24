@@ -1,4 +1,4 @@
-import { bG as doc, bH as pointerCoord } from './breadCrumb.js';
+import { bH as doc, bI as pointerCoord } from './breadCrumb.js';
 
 /*!
  * (C) Ionic http://ionicframework.com - MIT License
