@@ -1,0 +1,1 @@
+const e=e=>{const t=String(e??"").trim().toLowerCase();return t?t.startsWith("positive")||t.includes("new positive")||t.includes("known positive")||"reactive"===t||"yes"===t?"reactive":t.startsWith("negative")||t.includes("recent negative")||t.includes("new negative")||"non-reactive"===t||"non reactive"===t||"no"===t?"non-reactive":"default":"default"};export{e as g};

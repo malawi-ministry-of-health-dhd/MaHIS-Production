@@ -1,0 +1,1 @@
+const e=/failed to fetch|networkerror|network error|load failed|^\s*$/i,r=(r,s)=>{const t="string"==typeof r?.message?r.message.trim():"";return!t||e.test(t)||s.includes(t)?s:`${s.replace(/[.\s]*Please try again[.\s]*$/i,"").replace(/[.\s]+$/,"")}: ${t}`};export{r as f};

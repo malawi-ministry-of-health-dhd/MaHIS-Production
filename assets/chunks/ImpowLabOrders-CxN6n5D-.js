@@ -1,0 +1,1 @@
+import s from"./LabOrdersList-BGiYoiGv.js";import{H as t,o,f as a}from"../index-byIGYZZA.js";const e=t({__name:"ImpowLabOrders",setup:t=>(t,e)=>(o(),a(s,{"show-add-test-button":!0,"show-send-to-lab-button":!1}))});export{e as default};

@@ -1,0 +1,1 @@
+import s from"./LabOrdersList-BGiYoiGv.js";import{H as t,o,f as r}from"../index-byIGYZZA.js";const a=t({__name:"ArtLabOrders",setup:t=>(t,a)=>(o(),r(s,{"show-add-test-button":!0,"show-send-to-lab-button":!1}))});export{a as _};

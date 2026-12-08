@@ -1,0 +1,1 @@
+import{L as a}from"./location_service-BQK51c4e.js";import{l as r}from"./lodash-B_6FHzFS.js";async function t(t=""){const e=await a.getFacilities({name:t});return(e?.data||e?.records||(Array.isArray(e)?e:[])||[]).filter(a=>!r.isEmpty(a)&&""!=a.name.trim()).map(a=>({label:a.name,value:a.location_id,other:a}))}export{t as g};

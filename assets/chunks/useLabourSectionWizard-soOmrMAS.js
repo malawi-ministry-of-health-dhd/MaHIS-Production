@@ -1,0 +1,1 @@
+import{u as e}from"./useAncSectionWizard-BCUEH1n1.js";function t(t){return e({...t,homeButtonText:t.homeButtonText??"Return to Labour Home",reviewOnlyWhenSaved:t.reviewOnlyWhenSaved??!0,allowSavedSectionEdit:t.allowSavedSectionEdit??!1,preserveDraftsOnReopen:t.preserveDraftsOnReopen??!0,resumeAfterSaveAndLeave:t.resumeAfterSaveAndLeave??!0})}export{t as u};

@@ -1,0 +1,1 @@
+const t=t=>`${t??""}`.trim().toLowerCase(),i=(i,n)=>{const r=t(n);if(r)return(i||[]).find(i=>t(i?.name)===r)},n=async(i,n)=>{if(t(i?.county_district)||!i?.location_id)return i;const r=Number(i.location_id);if(!Number.isFinite(r)||r<=0)return i;const o=await n(r);return o?{...i,...o}:i};export{i as f,n as w};

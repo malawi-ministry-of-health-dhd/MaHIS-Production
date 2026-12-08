@@ -1,0 +1,1 @@
+import{useDemographicsStore as t}from"./DemographicStore-BNLMiOa8.js";import{E as r}from"../index-byIGYZZA.js";const o=o=>{const e=t();r(()=>{return t=e.patient,`${t?.ID||t?.patientID||""}`.trim();var t},(t,r)=>{t!==r&&o()})};export{o as u};

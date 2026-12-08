@@ -1,0 +1,1 @@
+import{b as r}from"./observation_service-D8appRns.js";let t=[];const e=async()=>{if(t.length)return t;try{const e=await r.getAllPrograms(),o=Array.isArray(e)?e:e?.records??[];o.length&&(t=o)}catch(e){console.warn("Could not read the program list:",e)}return t};export{e as l};

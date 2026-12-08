@@ -1,0 +1,1 @@
+import{d as o}from"./workerStore-ChbwObyZ.js";import{S as t,au as e}from"../index-byIGYZZA.js";function l(l,n=300){let i=null,r=null;t(()=>{i=o(o=>{const t=o?.detail||{};"mnh_stats"===`${t?.dbName||""}`.trim().toLowerCase()&&(r&&window.clearTimeout(r),r=window.setTimeout(()=>{r=null,l()},n))})}),e(()=>{i?.(),i=null,r&&(window.clearTimeout(r),r=null)})}export{l as u};

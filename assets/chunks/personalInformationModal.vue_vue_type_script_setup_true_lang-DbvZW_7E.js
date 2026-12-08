@@ -1,0 +1,1 @@
+import{R as o}from"./Registration-Dmk8vTrw.js";import{H as s,o as a,f as t}from"../index-byIGYZZA.js";const e=s({__name:"personalInformationModal",setup:s=>(s,e)=>(a(),t(o,{editMode:!0}))});export{e as _};
