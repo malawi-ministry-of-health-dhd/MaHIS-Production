@@ -1,0 +1,1 @@
+import{L as a}from"./location_service-Cfz_rGew.js";import{l as r}from"./lodash-Dusppno6.js";async function t(t=""){const i=await a.getFacilities({name:t});return(i?.data||i?.records||(Array.isArray(i)?i:[])||[]).filter(a=>!r.isEmpty(a)&&""!=a.name.trim()).map(a=>({label:a.name,value:a.location_id,other:a}))}export{t as g};

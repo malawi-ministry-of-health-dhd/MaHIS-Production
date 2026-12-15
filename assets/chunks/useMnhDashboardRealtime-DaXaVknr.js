@@ -1,0 +1,1 @@
+import{a6 as l,a$ as t,aZ as a}from"../index-DQJRaleU.js";function e(e,n=300){let o=null,i=null;l(()=>{o=t(l=>{const t=l?.detail||{};"mnh_stats"===`${t?.dbName||""}`.trim().toLowerCase()&&(i&&window.clearTimeout(i),i=window.setTimeout(()=>{i=null,e()},n))})}),a(()=>{o?.(),o=null,i&&(window.clearTimeout(i),i=null)})}export{e as u};

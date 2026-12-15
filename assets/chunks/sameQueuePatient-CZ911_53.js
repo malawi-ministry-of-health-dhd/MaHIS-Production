@@ -1,0 +1,1 @@
+const t=(t,i)=>{const n=t?.patient_id||t?.patientID,e=i?.patient_id||i?.patientID,r=t?.identifier||t?.ID,a=i?.identifier||i?.ID;return n&&e?String(n)===String(e):!!r&&String(r)===String(a)};export{t as s};
