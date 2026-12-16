@@ -1,0 +1,1 @@
+import{_ as t}from"./MonitoringChart.vue_vue_type_script_setup_true_lang-C2g2bjQn.js";import{O as o,o as e,i}from"../index-Co0dBmWw.js";const r=o({__name:"MonitoringChart",setup:o=>(o,r)=>(e(),i(t,{"completion-route":"/patient-profile","allow-medication-entry":""}))});export{r as default};

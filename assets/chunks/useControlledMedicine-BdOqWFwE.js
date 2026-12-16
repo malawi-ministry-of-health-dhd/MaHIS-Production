@@ -1,1 +1,0 @@
-import{a6 as e,t as s}from"../index-DQJRaleU.js";import{l as o,a as r,b as a,i as t}from"./controlled_medicine_service-4MnFcxvc.js";const l=()=>{e(()=>{o()});return{allowDrug:e=>{const o=r({...e,controlled:t(e)},a());return!o||(s(o.message,8e3),o.allowed)}}};export{l as u};

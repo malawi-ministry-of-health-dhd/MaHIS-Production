@@ -1,1 +1,0 @@
-import{R as o}from"./Registration-BpaDo4rK.js";import{O as s,o as a,i as t}from"../index-DQJRaleU.js";const e=s({__name:"personalInformationModal",setup:s=>(s,e)=>(a(),t(o,{editMode:!0}))});export{e as _};
