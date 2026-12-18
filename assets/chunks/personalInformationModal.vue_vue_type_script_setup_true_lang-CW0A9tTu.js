@@ -1,0 +1,1 @@
+import{R as o}from"./Registration-BCEyPO1z.js";import{Q as s,o as a,j as t}from"../index-0lMyBwfa.js";const e=s({__name:"personalInformationModal",setup:s=>(s,e)=>(a(),t(o,{editMode:!0}))});export{e as _};

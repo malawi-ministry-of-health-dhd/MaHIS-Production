@@ -1,0 +1,1 @@
+import{a8 as l,b3 as t,b0 as e}from"../index-0lMyBwfa.js";function n(n,o=300){let a=null,i=null;l(()=>{a=t(l=>{const t=l?.detail||{};"mnh_stats"===`${t?.dbName||""}`.trim().toLowerCase()&&(i&&window.clearTimeout(i),i=window.setTimeout(()=>{i=null,n()},o))})}),e(()=>{a?.(),a=null,i&&(window.clearTimeout(i),i=null)})}export{n as u};

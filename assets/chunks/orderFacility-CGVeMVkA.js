@@ -1,1 +1,0 @@
-import{S as r}from"../index-Co0dBmWw.js";const t="Ordered at another facility",e=(t,e=r.getUserLocationId())=>{const o=Number(t?.location_id),a=Number(e);return o>0&&a>0&&o!==a};export{t as O,e as i};

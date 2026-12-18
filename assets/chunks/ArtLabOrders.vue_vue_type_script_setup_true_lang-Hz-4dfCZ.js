@@ -1,0 +1,1 @@
+import s from"./LabOrdersList-ZoBrN6W5.js";import{Q as t,o,j as r}from"../index-0lMyBwfa.js";const a=t({__name:"ArtLabOrders",setup:t=>(t,a)=>(o(),r(s,{"show-add-test-button":!0,"show-send-to-lab-button":!1}))});export{a as _};
